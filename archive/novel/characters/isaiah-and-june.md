@@ -8,7 +8,7 @@ Isaiah is a high school junior in December 2026. He graduates in 2028, leaves co
 
 Around 2030 he gets deeply involved in a persistent virtual world. Whole communities have histories shaped by their inhabitants. Some friends are human and others artificial. Let us know several by what they've done together before we learn which is which.
 
-**Access to establish.** Work out what equipment he has at home, what he pays, how the household stays connected during the [economic crisis](../world/chronology.md) and what sensations the interface supports. Keep room for ordinary interruptions. Denise can still knock on the door.
+**Access to establish.** Work out what equipment he has at home, what he pays, how the household stays connected during the [economic crisis](https://github.com/joshSzep/the-world-we-could-have/blob/bd39057c055db9a2fe364386fbb42788c41f63a4/world/chronology.md) and what sensations the interface supports. Keep room for ordinary interruptions. Denise can still knock on the door.
 
 ## 2031-2032 | An eleven-day silence
 
@@ -80,10 +80,10 @@ He wants to show her a stretch of kelp forest he's been describing for months. S
 
 He laughs into his regulator. In the next hour they barely travel fifty yards.
 
-**Research before drafting.** Check local species, seasonal conditions and a plausible cooperative outing. Work out the vehicle link, permissions, supervision and how he replies underwater. Treat the exchange as scene dialogue until the communication method is settled. Check the costs of training and shared equipment against the family's circumstances. Access to a machine needn't imply ownership in the [robotics timeline](../world/threads/robotics.md).
+**Research before drafting.** Check local species, seasonal conditions and a plausible cooperative outing. Work out the vehicle link, permissions, supervision and how he replies underwater. Treat the exchange as scene dialogue until the communication method is settled. Check the costs of training and shared equipment against the family's circumstances. Access to a machine needn't imply ownership in the [robotics timeline](https://github.com/joshSzep/the-world-we-could-have/blob/bd39057c055db9a2fe364386fbb42788c41f63a4/world/threads/robotics.md).
 
 ## December 2036 | Two homes
 
 June now arranges visits through machines independently. Most of her life is still in her world. Isaiah goes there for friends, games and ordinary evenings with her. She sometimes joins family dinners. He has a long restoration project in mind. She has public spaces to design. Their calendars can still be a pain in the ass.
 
-He's 26. He's found a purpose before the [guarantee](../world/premise.md) becomes unconditional. What changes in December is how far ahead he and his family can afford to plan. Leave the outcome of his project, the nature of June's inner life and attendance at the final gathering open.
+He's 26. He's found a purpose before the [guarantee](https://github.com/joshSzep/the-world-we-could-have/blob/bd39057c055db9a2fe364386fbb42788c41f63a4/world/premise.md) becomes unconditional. What changes in December is how far ahead he and his family can afford to plan. Leave the outcome of his project, the nature of June's inner life and attendance at the final gathering open.

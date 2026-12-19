@@ -1,6 +1,6 @@
 # The world on December 18, 2026
 
-Research notes for *The World We Could Have*. These notes establish what was publicly knowable when the novel opens. Check what each character would actually know. The dates below belong to the observations. A report published in 2026 can still be looking at a household in 2022. The links lead to real sources, some of which update in place. The italicized questions are ours.
+Research notes for *The World We Could Have*. These notes establish the historical starting point for the imagined account of 2046. The dates below belong to the observations. A report published in 2026 can still be looking at a household in 2022. The links lead to real sources, some of which update in place. The italicized questions are ours.
 
 ## A Friday in December
 
@@ -88,7 +88,7 @@ A robot can wash the bedding while someone still has to be within earshot all ni
 
 The [WMO's November 9 update][climate] anticipated that 2015 through 2026 would be the twelve warmest years recorded. The year was still in progress. The [2026 UN food security report][food] estimated that 7.8% of humanity, around 645 million people, experienced hunger in 2025. The global rate fell for a third year while regional disparities persisted.
 
-That improvement is worth keeping. Some trends can continue improving through the opening chapters. A guarantee tested only in a good harvest year will tell us little about the next drought.
+That improvement is worth keeping. Some trends can continue improving during the transition. A guarantee tested only in a good harvest year will tell us little about the next drought.
 
 *Which district gets deliveries when two regions that usually insure one another lose a harvest together?*
 
@@ -112,7 +112,7 @@ The right column contains proposed tests for the story. None of those events has
 
 ## Limits of this pass
 
-Global estimates hide local variation. Before choosing settings, research local reporting on rent, care, wages and utilities in each place, including evidence from informal workers. We still need primary material on chip supply, scientific automation, non-Catholic perspectives and disability-led design. Check publication dates again before letting a character cite a statistic. Preserve the edition used if a live page changes.
+Global estimates hide local variation. Before choosing settings, research local reporting on rent, care, wages and utilities in each place, including evidence from informal workers. We still need primary material on chip supply, scientific automation, non-Catholic perspectives and disability-led design. Check publication dates again before citing a statistic. Preserve the edition used if a live page changes.
 
 Source links are embedded in the text.
 

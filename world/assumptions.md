@@ -71,4 +71,4 @@ These are fictional checks for 2037-2046. Keep accounts for the household, the p
 | Participation | Follow a household from a human-administered region to one relying on superintelligences. Count time to recover access after a failed transfer. | Equating signature of the guarantee with delegation of political power. |
 | Space | Track a tonne accepted in orbit from extraction through refining, transport, rejection and reuse. Compare with delivery to the same orbit from Earth. | Counting all ore as usable metal or claiming a saving on Earth for a structure nobody would have launched. |
 
-Before saying a category has become abundant, compare the two men's experience with somebody who lacks a permanent address, someone who needs an accessible interface and someone who declined data sharing. Record the last item each paid for and the first request each was refused.
+Before saying a category has become abundant, compare a typical household's experience with somebody who lacks a permanent address, someone who needs an accessible interface and someone who declined data sharing. Record the last item each paid for and the first request each was refused.

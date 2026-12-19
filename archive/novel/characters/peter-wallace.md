@@ -54,7 +54,7 @@ She worries she'll have to help him through his grief. He knows how to have a ba
 
 ## A future he hadn't counted on
 
-As [medicine changes](../world/threads/medicine.md), Peter is glad of anything that will make it easier to get up off the ground. He's considerably less enthusiastic when Grace starts imagining another fifty years together.
+As [medicine changes](https://github.com/joshSzep/the-world-we-could-have/blob/bd39057c055db9a2fe364386fbb42788c41f63a4/world/threads/medicine.md), Peter is glad of anything that will make it easier to get up off the ground. He's considerably less enthusiastic when Grace starts imagining another fifty years together.
 
 He's been keeping an odd piece of arithmetic to himself. There could come a day when he's been remembering Margaret for longer than he knew her. He's afraid of what will be left of her by then. He has no idea how to say this to a woman who's just told him how much she'd like to keep living with him.
 

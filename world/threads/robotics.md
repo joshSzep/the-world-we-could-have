@@ -168,7 +168,7 @@ By 2046 many ordinary goods can be made on demand. The second decade follows ins
 
 **2037-2039, proposed.** Keep a fleet ledger. Begin with working machines, add commissioned units and subtract retirements. Separately count downtime, hours on the right task and repair capacity. A district takes delivery of a hundred units and gets fewer completed visits because it lost the only technician who could service the lifts. The new maintenance contract pays for a replacement pool.
 
-**2040-2043.** Residents order a full-size accessible bathroom for inspection before approving forty homes. The factory can change the wall dimensions overnight. Moving the drain in an occupied building needs a different crew. A resident who uses the room asks to move the door, and a second prototype arrives before the hearing. Let Marcus see the [stairwell experiment](../../manuscript/01.md) become physical.
+**2040-2043.** Residents order a full-size accessible bathroom for inspection before approving forty homes. The factory can change the wall dimensions overnight. Moving the drain in an occupied building needs a different crew. A resident who uses the room asks to move the door, and a second prototype arrives before the hearing.
 
 **2044-2046.** A mobile line builds the first eight homes at the edge of the block. The same equipment then dismantles empty structures, sorts salvage and moves to the next group. Test the [sequence](../assumptions.md) against rain, foundations, inspections and one household that won't move. Count cranes and certified parts separately from generalists. Ship a repaired machine back to the clinic rather than treating it as a permanent addition to the project.
 

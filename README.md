@@ -1,35 +1,26 @@
 # The World We Could Have
 
+*An account of human civilization in 2046*
+
+By Joshua Szepietowski
+
+> One of the more entertaining exercises you can undertake in 2046 is attempting to spend a hundred dollars.
+
+Suppose we got through the technological singularity and things went extraordinarily well. What would you notice on your first Tuesday here?
+
+This is a work of speculative fiction written as a visitor's guide. The narrator takes the world of 2046 for granted and occasionally has to explain some peculiar things people did in 2026.
+
+## Read the account
+
+1. [How Much Does Anything Cost?](essays/01-cost.md) Try buying a piano. Then try hiring a carpenter who already has plans for Thursday.
+2. [What Do People Do All Day?](essays/02-ambition.md) Follow the carpenter to Pasadena and find out why a theater with forty-six members and ninety seats has a serious problem.
+
+## Behind the essays
+
+The [working contents](creative/experience.md) sketch the questions ahead. The [premise](world/premise.md) and [chronology](world/chronology.md) describe how this particular future came about. The [2026 research notes](research/baseline-2026.md) separate the historical starting point from the imagined events.
+
+[Creative direction](creative/manifesto.md) | [Editorial principles](creative/editorial-principles.md) | [Earlier novel drafts](archive/novel/README.md)
+
 <p align="center">
   <a href="creative/cover.png"><img src="creative/cover.png" width="360" alt="The World We Could Have by Joshua Szepietowski. Friends picnic under an oak overlooking Los Angeles."></a>
 </p>
-
-*Optimistic near-future science fiction by Joshua Szepietowski. Los Angeles, December 2026 to December 2046.*
-
-Over a poker game, Marcus Reed asks how fast an AI could improve its own successor. His boss, David Bennett, has an answer to a more immediate question. He gives Marcus two years before a machine can do his job.
-
-Twenty years later, what can an ordinary person do with the resources of an industrial civilization and a Monday of their own?
-
-## Writing the novel
-
-[Read Chapter 1](manuscript/01.md) (first draft). A request from Marcus's son makes the stakes of the poker game painfully clear.
-
-The notes below contain spoilers.
-
-- [Manifesto](creative/manifesto.md) describes the optimism we want the novel to earn.
-- [Narrative design](creative/experience.md) sets out the two viewpoints, four parts and the choices still open.
-- [Chapter outline](creative/outline.md) follows Marcus and David through 50 chapters, from the poker game to their Monday lunch in Griffith Park. Only Chapter 1 has been drafted.
-- [Character studies](characters/README.md) follow Marcus and David through both decades and preserve the supporting cast. Spoilers.
-- [Editorial principles](creative/editorial-principles.md) guide character, point of view and scene work.
-- [Ending](creative/ending.md) preserves the final scene and exact closing line. Spoilers.
-
-## The world behind the characters
-
-The story notes below contain spoilers. The twelve threads are material to draw from as the characters develop. No one has to live through every event.
-
-- [Premise](world/premise.md) separates agreed history from proposals.
-- [Working chronology](world/chronology.md) traces both decades across the twelve [worldbuilding threads](world/threads/).
-- [The ultimatum](world/ultimatum.md) follows the political choice at the heart of the 2036 settlement.
-- [Research baseline](research/baseline-2026.md) and [economic tests](world/assumptions.md) ground the opening and test the path from scarcity to abundance.
-
-[Notes for AI collaborators](AGENTS.md)

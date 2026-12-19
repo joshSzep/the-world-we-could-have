@@ -119,6 +119,6 @@ The booking is for January. Let someone try to read the score. We never hear the
 
 **2040-2043.** The workshop teaches residents to inspect a full-size prototype. Someone who left school early notices that the accessibility test starts with the bathroom door open. She books the room again, this time with a chair, a bag of groceries and the door shut. The resulting film changes a production order. Give her a decision about whether to publish it.
 
-**2044-2046.** Caleb can commission sensors and borrow a public instrument as easily as he once borrowed a laptop. Try a citywide sound project assembled by musicians, students and people who miss a street that no longer exists. Separate consent to record from permission to build a commercial product. A former resident asks for a copy with one voice removed.
+**2044-2046.** A student can commission sensors and borrow a public instrument as easily as he once borrowed a laptop. Try a citywide sound project assembled by musicians, students and people who miss a street that no longer exists. Separate consent to record from permission to build a commercial product. A former resident asks for a copy with one voice removed.
 
 For a scientific project, distinguish access to the archive from control of a telescope. Let a group without academic credentials compete on a prediction and wait its turn for a scarce observation. Follow [the old library telescope](space.md) into a different kind of classroom.

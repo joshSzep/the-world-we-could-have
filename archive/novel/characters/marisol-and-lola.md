@@ -1,6 +1,6 @@
 # Marisol, Lola and the Reyes family | Shared timeline
 
-[Marisol Reyes](marisol-reyes.md), [Lola](lola.md) and [the family](reyes-family.md) from December 2026 to December 2036. Keep the business success and collapse, the decision to become a mother, Lola's preference and the round trip to Guadalajara. The practical arrangements below are proposals to test against the [world chronology](../world/chronology.md).
+[Marisol Reyes](marisol-reyes.md), [Lola](lola.md) and [the family](reyes-family.md) from December 2026 to December 2036. Keep the business success and collapse, the decision to become a mother, Lola's preference and the round trip to Guadalajara. The practical arrangements below are proposals to test against the [world chronology](https://github.com/joshSzep/the-world-we-could-have/blob/bd39057c055db9a2fe364386fbb42788c41f63a4/world/chronology.md).
 
 ## 2026-2028 | Leaving the hotel
 
@@ -14,7 +14,7 @@ At 32 she has several employees, regular clients and her own place. Let the recu
 
 **The vacation problem.** She wants to take Patricia on vacation. They won't see each other in person until 2036. Try Marisol paying for a trip Patricia has wanted for years. Patricia takes a friend. They call from the room to show Marisol the view and take so long getting the camera turned around that she sees much more of the friend than anybody intended.
 
-Follow [robotics](../world/threads/robotics.md) into the easiest spaces first. A contractor offers floor cleaning in a building with wide, empty corridors. The cost looks good if Marisol can move enough work onto one contract. She begins calculating how many paid hours she'd save. She tells the crew she's trying to keep the account. She means it.
+Follow [robotics](https://github.com/joshSzep/the-world-we-could-have/blob/bd39057c055db9a2fe364386fbb42788c41f63a4/world/threads/robotics.md) into the easiest spaces first. A contractor offers floor cleaning in a building with wide, empty corridors. The cost looks good if Marisol can move enough work onto one contract. She begins calculating how many paid hours she'd save. She tells the crew she's trying to keep the account. She means it.
 
 ## 2032-2033 | What she signs
 
@@ -22,7 +22,7 @@ Try cutting the commercial shift in 2032. Show who loses hours and how much noti
 
 Then the property manager hires the equipment directly. Household customers cancel visits as their own incomes fall. The remaining jobs cost more to reach and the lease still comes due. By 2033 the company has collapsed. Lola knows how little is left.
 
-At 36 Marisol decides to pursue motherhood alone. She tells Patricia while the economy is still in crisis. She's interested in what [reproductive medicine](../world/threads/medicine.md) might make possible. She doesn't know how long she can afford to wait.
+At 36 Marisol decides to pursue motherhood alone. She tells Patricia while the economy is still in crisis. She's interested in what [reproductive medicine](https://github.com/joshSzep/the-world-we-could-have/blob/bd39057c055db9a2fe364386fbb42788c41f63a4/world/threads/medicine.md) might make possible. She doesn't know how long she can afford to wait.
 
 ## 2034-2035 | Making room
 
@@ -36,7 +36,7 @@ Sofia arrives in spring 2035. Marisol is 38. Valeria holds up the phone. Let med
 
 Sofia says Lola before Mama. Marisol hears herself call Lola family. On a Tuesday evening she reads the migration agreement and asks [what Lola wants](lola.md#the-upgrade--possible-scene-2036). She declines the upgrade. Give the household enough ordinary days afterward for the reader to see that Lola is still there.
 
-**Travel is a separate political decision.** Establish the ability to leave and return before November. One possibility is a fictional US reform granting longtime residents a route to permanent status. Show who fought for it, when Marisol applied and the moment she gets confirmation she can come back. Leave the precise measure and documents open for research. The [December agreement](../world/premise.md) guarantees five material necessities. It comes too late to explain this trip and settles no question of entry.
+**Travel is a separate political decision.** Establish the ability to leave and return before November. One possibility is a fictional US reform granting longtime residents a route to permanent status. Show who fought for it, when Marisol applied and the moment she gets confirmation she can come back. Leave the precise measure and documents open for research. The [December agreement](https://github.com/joshSzep/the-world-we-could-have/blob/bd39057c055db9a2fe364386fbb42788c41f63a4/world/premise.md) guarantees five material necessities. It comes too late to explain this trip and settles no question of entry.
 
 ## November 2036 | Guadalajara
 

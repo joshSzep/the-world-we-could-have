@@ -18,7 +18,7 @@ Try a square she loves that everybody hurries through. For weeks she changes the
 
 ## What Isaiah can know
 
-She knows she's artificial. She's tired of being asked about it. Give her a vocabulary for what she experiences without appointing her to settle [the consciousness question](../world/threads/consciousness.md).
+She knows she's artificial. She's tired of being asked about it. Give her a vocabulary for what she experiences without appointing her to settle [the consciousness question](https://github.com/joshSzep/the-world-we-could-have/blob/bd39057c055db9a2fe364386fbb42788c41f63a4/world/threads/consciousness.md).
 
 When Isaiah describes a dive, she asks what cold is like. He reminds her she's been in snow.
 
@@ -38,7 +38,7 @@ He can tell her where he first felt it and how long his hands took to warm up af
 
 **Possible arrangement before 2036.** A cooperative running the world reserves computing capacity for its residents under a pooled hosting contract. Funding comes from multiple sources, including visitor subscriptions and commissions for shared projects. An individual visitor has no power over a resident's allocation. June holds her own access credentials. A shared apartment gives each partner a key to a place, never access to the other person's records.
 
-Show the arrangement working by 2035, when June asks for time apart. Decide who funds the reserve during the crisis, what limits exist on costly projects and what recourse residents have if the operator fails. Keep practical autonomy distinct from legal personhood. The [captioner's petition](../world/threads/consciousness.md) concerns a different service and jurisdictional questions still under dispute. The December guarantee comes too late to explain June's earlier independence.
+Show the arrangement working by 2035, when June asks for time apart. Decide who funds the reserve during the crisis, what limits exist on costly projects and what recourse residents have if the operator fails. Keep practical autonomy distinct from legal personhood. The [captioner's petition](https://github.com/joshSzep/the-world-we-could-have/blob/bd39057c055db9a2fe364386fbb42788c41f63a4/world/threads/consciousness.md) concerns a different service and jurisdictional questions still under dispute. The December guarantee comes too late to explain June's earlier independence.
 
 ## A world of inconvenient materials
 

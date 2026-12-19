@@ -4,7 +4,7 @@
 
 [Daniel Park](daniel-park.md) and [Elena Vasquez](elena-vasquez.md) get a lasting love story. They meet in 2029, move in together in 2031 and marry in 2034. They choose a life without children. Daniel remains sober. They reach the end of the decade together and happy. Keep infidelity, relapse, a tragic death and a last-minute separation out of their arc.
 
-The scenes, gestures, dialogue and financial arrangements below are proposals. For the wider setting, see the [chronology](../world/chronology.md).
+The scenes, gestures, dialogue and financial arrangements below are proposals. For the wider setting, see the [chronology](https://github.com/joshSzep/the-world-we-could-have/blob/bd39057c055db9a2fe364386fbb42788c41f63a4/world/chronology.md).
 
 ## Why this particular person?
 

@@ -16,7 +16,7 @@ Let some industries grow and some fortunes survive. Let other firms with perfect
 
 ### Count the missing hours
 
-One possible check on the scale, for a hard-hit industrial district. Use a fixed population of 100 working-age adults for the arithmetic. The novel will need separate accounts of migration, informal work and unpaid care. These figures are invented and local.
+One possible check on the scale, for a hard-hit industrial district. Use a fixed population of 100 working-age adults for the arithmetic. The example needs separate accounts of migration, informal work and unpaid care. These figures are invented and local.
 
 | Year | Employed | Available and seeking work | Outside the labor force | Average weekly hours per employed person | Total paid hours |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -122,6 +122,6 @@ Let the parent have an ordinary argument about the crossing on the walk home in 
 
 **2040-2043.** Shared fleets, public capacity purchases and longer product lives bring routine travel, clothing, household energy and ordinary manufacturing within reach without a checkout. A local workshop starts lending tools it used to sell. Buyers still compete for a particular lot, a handmade instrument or the attention of a teacher. Track whether a waiting list favors people who have hours to spend on it.
 
-**2044-2046.** Compare the two men for a week. Both can see a clinician, take a trip and commission a prototype without paying. David can buy ocean frontage and an exclusive production slot. He cannot compel the machinist he wants to take his commission. Marcus asks her when the next class meets.
+**2044-2046.** Compare a billionaire and a former factory worker for a week. Both can see a clinician, take a trip and commission a prototype without paying. The billionaire can buy ocean frontage and an exclusive production slot. He cannot compel the machinist he wants to take his commission. The former worker asks her when the next class meets.
 
 Keep the direction toward less reliance on money open-ended. A ration that can be resold or inherited can function like money. Test for proxy markets, queue jumping and the public cost of replacing worn equipment in the [accounts](../assumptions.md).

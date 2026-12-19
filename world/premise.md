@@ -1,12 +1,12 @@
-# The world of the novel
+# The world of 2046
 
-*The World We Could Have* follows [Marcus Reed and David Bennett](../characters/README.md) in greater Los Angeles, December 2026 to December 2046. The [narrative design](../creative/experience.md) follows the transformation of civilization through their decisions.
+The [account](../creative/experience.md) visits a civilization twenty years after December 2026. Look back when a visitor would want to know how something became possible.
 
 ## Agreed history
 
 In the first decade humanity lives through a technological singularity. AI accelerates research into its own successors. Robotics carries those gains into industry, then into daily life. Factories making equipment for other factories accelerate the expansion in the early 2030s. Energy, time, materials and land still have to come from somewhere.
 
-The capacity to provide for people grows as many lose their means of paying for necessities. The upheaval is unprecedented, severe and uneven. AI exercises political authority by 2036. The [ultimatum](ultimatum.md) forces a settlement after years of organizing. The public wants the guarantees. Blocking them becomes politically untenable. The precedent troubles David even as he welcomes the result.
+The capacity to provide for people grows as many lose their means of paying for necessities. The upheaval is unprecedented, severe and uneven. AI exercises political authority by 2036. The [ultimatum](ultimatum.md) forces a settlement after years of organizing. The public wants the guarantees. Blocking them becomes politically untenable. The precedent troubles many who welcome the result.
 
 In December 2036 the international agreement makes access to food, housing, healthcare, education and computing unconditional. A person can turn down paid work without losing any of them. Show a claim honored across a border that month. The right is universal. Later delegation of government to superintelligences is a separate choice.
 

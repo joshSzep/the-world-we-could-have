@@ -66,7 +66,7 @@ A senior nurse invites her to sit at the desk the next afternoon and take the ca
 
 ### 2029-2031 | The part she gets wrong
 
-She meets Daniel in 2029. Meanwhile a few people she used to see regularly in the department are doing well on treatments that seemed an impossible distance away during her training. She follows the [medical research](../world/threads/medicine.md) with the particular greed of someone who already knows whom she'd call.
+She meets Daniel in 2029. Meanwhile a few people she used to see regularly in the department are doing well on treatments that seemed an impossible distance away during her training. She follows the [medical research](https://github.com/joshSzep/the-world-we-could-have/blob/bd39057c055db9a2fe364386fbb42788c41f63a4/world/threads/medicine.md) with the particular greed of someone who already knows whom she'd call.
 
 **Proposed professional mistake.** Elena agrees to judge a follow-up program by the percentage of people who return for scheduled visits. The number improves. She presents it at a staff meeting. A clerk asks how they should count patients whose phones have been disconnected. Elena says to put them in a separate column. The clerk tells her that column disappeared two software revisions ago.
 
@@ -82,7 +82,7 @@ Let her ask for help at work too. One possibility is that she gives up a prestig
 
 ### 2033 | The supply cupboard
 
-The [crisis](../world/threads/economics.md) reaches a hospital with extraordinary diagnostic tools and intermittent shortages of ordinary supplies. Pick a specific shortage after researching the setting. Keep the insulin stranded at the port in its own country. Elena cannot know the contents of that pharmacist's stock book during the crisis.
+The [crisis](https://github.com/joshSzep/the-world-we-could-have/blob/bd39057c055db9a2fe364386fbb42788c41f63a4/world/threads/economics.md) reaches a hospital with extraordinary diagnostic tools and intermittent shortages of ordinary supplies. Pick a specific shortage after researching the setting. Keep the insulin stranded at the port in its own country. Elena cannot know the contents of that pharmacist's stock book during the crisis.
 
 A patient needs somewhere to go after discharge. The housing desk closes at four. Elena gets through at three fifty-eight and uses a personal favor to secure the last place. A resident asks what to do for the next person. Let Elena be angry at the question before she admits how often she's depended on a private list of numbers nobody else has.
 

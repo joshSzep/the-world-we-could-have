@@ -84,7 +84,7 @@ He starts playing weekday afternoons while the kids are at school. He calls it n
 
 After enough applications and offers he considers insulting, Marcus largely stops looking for engineering work. He studies hands and tracks his hourly earnings. For several months the income makes his decision look reasonable. Give him a good day when he buys groceries, makes a payment and gets home in time to listen to Caleb's latest track.
 
-Then the regulars who used to play after work disappear. One tells him why. Others just stop coming. The same professionals sit passing money around while the house takes its cut. The [employment crisis](../world/threads/economics.md) has followed him into the card room.
+Then the regulars who used to play after work disappear. One tells him why. Others just stop coming. The same professionals sit passing money around while the house takes its cut. The [employment crisis](https://github.com/joshSzep/the-world-we-could-have/blob/bd39057c055db9a2fe364386fbb42788c41f63a4/world/threads/economics.md) has followed him into the card room.
 
 **Proposed turn.** He stops showing Natalie the spreadsheet in which he records hours. He still shows her the winning sessions. Decide when she first learns that poker has become his main source of income. Her knowledge of that choice and her knowledge of the debt are separate questions.
 
@@ -108,7 +108,7 @@ His first attempt at an apology is an excellent account of what happened to the 
 
 ### December 2036 | Bottom pair
 
-The [guarantee](../world/premise.md) means Marcus can decline work without risking the essentials. It cannot make Natalie trust him or give the kids back the years they spent worrying. His hardest adjustment may be believing his family still wants him around when he has nothing to bring them.
+The [guarantee](https://github.com/joshSzep/the-world-we-could-have/blob/bd39057c055db9a2fe364386fbb42788c41f63a4/world/premise.md) means Marcus can decline work without risking the essentials. It cannot make Natalie trust him or give the kids back the years they spent worrying. His hardest adjustment may be believing his family still wants him around when he has nothing to bring them.
 
 **Possible family evening in 2036.** Patricia and the grown children are at the kitchen table. No money, no stakes. Caleb has become a dangerous opponent. Marcus tries a ridiculous bluff. Patricia calls with bottom pair. Everybody laughs.
 

@@ -42,7 +42,7 @@ His fear in 2026 is that he got sober too late. He can finally be counted on to 
 
 Frank, 63, a retired television writer with twenty-seven years sober at the opening, is his AA sponsor. Frank loves a well-constructed excuse. He'll ask Daniel to go back and repeat a particularly good phrase. Then he'll ask whether he made the phone call.
 
-Daniel attends several meetings a week and begins sitting with an online Buddhist group on Thursdays. [Grace Nakamura](grace-nakamura.md) stays online to welcome him after his first meeting. Over the years the woman he calls with questions about meditation becomes a friend who can call him on a bad day. He knows how it feels to have something wonderful end. It's a considerable discovery that despair, too, can pass. Keep open whether this is the [group with the captioner](../world/threads/consciousness.md). Let him have evenings when the only thing he learns is how loudly a man with an open microphone breathes.
+Daniel attends several meetings a week and begins sitting with an online Buddhist group on Thursdays. [Grace Nakamura](grace-nakamura.md) stays online to welcome him after his first meeting. Over the years the woman he calls with questions about meditation becomes a friend who can call him on a bad day. He knows how it feels to have something wonderful end. It's a considerable discovery that despair, too, can pass. Keep open whether this is the [group with the captioner](https://github.com/joshSzep/the-world-we-could-have/blob/bd39057c055db9a2fe364386fbb42788c41f63a4/world/threads/consciousness.md). Let him have evenings when the only thing he learns is how loudly a man with an open microphone breathes.
 
 ## Voice and interior life
 
@@ -84,7 +84,7 @@ He moves in with Elena in 2031. He misses his apartment more fiercely than he ex
 
 ### 2032-2033 | The person with the key
 
-The [economic collapse](../world/threads/economics.md) strips people of routines Daniel spent years rebuilding. He knows who will answer a late call and how to ask for a ride before he's desperate. He still needs to do both.
+The [economic collapse](https://github.com/joshSzep/the-world-we-could-have/blob/bd39057c055db9a2fe364386fbb42788c41f63a4/world/threads/economics.md) strips people of routines Daniel spent years rebuilding. He knows who will answer a late call and how to ask for a ride before he's desperate. He still needs to do both.
 
 **Possible connection with [Marcus Reed](marcus-reed.md).** They meet through a shared community service commitment. Marcus assumes Daniel has made peace with unemployment. Daniel assumes a man who can fix a laptop in twelve minutes must still have people calling him for work.
 

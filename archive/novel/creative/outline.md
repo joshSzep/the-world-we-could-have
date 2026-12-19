@@ -1,6 +1,6 @@
 # The World We Could Have | Chapter outline
 
-**Working outline. Full spoilers.** [Chapter 1](../manuscript/01.md) exists. The remaining titles, dates within years, events and viewpoint assignments are proposals. Preserve the [dramatic decisions](experience.md), [two histories](../characters/README.md) and [world boundaries](../world/premise.md). Follow the [chronology](../world/chronology.md) when a character knows less than we do.
+**Working outline. Full spoilers.** [Chapter 1](../manuscript/01.md) exists. The remaining titles, dates within years, events and viewpoint assignments are proposals. Preserve the [dramatic decisions](experience.md), [two histories](../characters/README.md) and [world boundaries](https://github.com/joshSzep/the-world-we-could-have/blob/bd39057c055db9a2fe364386fbb42788c41f63a4/world/premise.md). Follow the [chronology](https://github.com/joshSzep/the-world-we-could-have/blob/bd39057c055db9a2fe364386fbb42788c41f63a4/world/chronology.md) when a character knows less than we do.
 
 | Part | Chapters | Period | Words | What carries us forward |
 | --- | --- | --- | ---: | --- |
@@ -213,7 +213,7 @@ The old eye clinic invites participants back after twenty years. At a public reu
 
 ### 49. Two predictions | December 2046 | David
 
-An independent instrument returns a result that could distinguish two explanations for a decades-old observation. The intelligences agree on the measurement. They disagree about what to try next. David finds a third test proposed by the group that lost its booking in 2042. The sky was already photographed during calibration. Nobody needed to book the instrument again. Check the proposed observation against the [science thread](../world/threads/space.md) before committing to a mechanism. He starts sending Marcus the link, then decides he wants to see his face.
+An independent instrument returns a result that could distinguish two explanations for a decades-old observation. The intelligences agree on the measurement. They disagree about what to try next. David finds a third test proposed by the group that lost its booking in 2042. The sky was already photographed during calibration. Nobody needed to book the instrument again. Check the proposed observation against the [science thread](https://github.com/joshSzep/the-world-we-could-have/blob/bd39057c055db9a2fe364386fbb42788c41f63a4/world/threads/space.md) before committing to a mechanism. He starts sending Marcus the link, then decides he wants to see his face.
 
 ### 50. Monday | December 17, 2046 | Marcus
 
@@ -223,6 +223,6 @@ At lunch in Griffith Park, David takes too long explaining the expensive tests. 
 
 - **4-6.** The firing lands only if we have seen the men choose each other's company when the work is over. Give the family dinner time. Let Marcus's absence at lunch do more than a farewell speech.
 - **9-16.** Distinguish the old debt, poker losses, the loss of the house and the failure of the labor market. Build the household ledger before the sale. Give Marcus an early reason to return to the distribution group even after he embarrasses himself.
-- **18-25.** These chapters risk becoming consecutive hearings. Stage 20 inside a failing effort to place an order, 21 on the shop floor, 22 at commissioning, 23 in a crowd and 25 with a person free to leave. Keep the sequence in [the ultimatum](../world/ultimatum.md). One public intervention cannot explain the later democratic mandates.
+- **18-25.** These chapters risk becoming consecutive hearings. Stage 20 inside a failing effort to place an order, 21 on the shop floor, 22 at commissioning, 23 in a crowd and 25 with a person free to leave. Keep the sequence in [the ultimatum](https://github.com/joshSzep/the-world-we-could-have/blob/bd39057c055db9a2fe364386fbb42788c41f63a4/world/ultimatum.md). One public intervention cannot explain the later democratic mandates.
 - **28-38.** Don't make ten chapters of waiting for David's answer. Let the revived friendship be enjoyable on its own. Their first lunch can be awkward. By the time Marcus asks, the waiter should already be bringing two coffees.
 - **39-50.** Reach the park without a countdown. The alternate experiment needs a credible observational design. If it fails the science check, let the invitation to investigate survive the proposed mechanism. The outcome can wait. Their time is their own.

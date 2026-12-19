@@ -1,6 +1,6 @@
 # Consciousness, philosophy and religion
 
-**Proposal for review.** In December 2036, one jurisdiction recognizes a small set of civil rights that an artificial intelligence can exercise in its own name. Whether any machine has ever felt anything remains open. Let the disagreement outlive the novel.
+**Proposal for review.** In December 2036, one jurisdiction recognizes a small set of civil rights that an artificial intelligence can exercise in its own name. Whether any machine has ever felt anything remains open. Let the disagreement continue beyond 2046.
 
 The dates, community, cases and law below are working fiction. The [premise](../premise.md) and [ending](../../creative/ending.md) stand.
 

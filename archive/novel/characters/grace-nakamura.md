@@ -42,7 +42,7 @@ Grace sometimes facilitates an online sangha. [Daniel Park](daniel-park.md) arri
 
 At first he calls when he has a question about practice. Eventually he calls because he's just heard something absolutely appalling about a director they both admire and he knows she'll want the whole story.
 
-If this is the [group with the captioner](../world/threads/consciousness.md), somebody will expect Grace to know whether an artificial practitioner belongs there in 2031.
+If this is the [group with the captioner](https://github.com/joshSzep/the-world-we-could-have/blob/bd39057c055db9a2fe364386fbb42788c41f63a4/world/threads/consciousness.md), somebody will expect Grace to know whether an artificial practitioner belongs there in 2031.
 
 > "I don't know whether it suffers. I'd prefer to err on the side of kindness."
 
@@ -70,7 +70,7 @@ Let him stay on the call with her. By now he knows how.
 
 In 2028 a volunteer comes to look at the neglected school garden. She has strong feelings about sunflowers. So does he.
 
-**2029-2031.** Try the fractions scene here, alongside the spread of [individual tutoring](../world/threads/education.md). For eight months she's been trying to reach one child. Twenty minutes with a tutor and he can explain fractions to her. She gives him another problem to be sure. He gets that one too.
+**2029-2031.** Try the fractions scene here, alongside the spread of [individual tutoring](https://github.com/joshSzep/the-world-we-could-have/blob/bd39057c055db9a2fe364386fbb42788c41f63a4/world/threads/education.md). For eight months she's been trying to reach one child. Twenty minutes with a tutor and he can explain fractions to her. She gives him another problem to be sure. He gets that one too.
 
 He asks if he can show her how he did it. Give him as much time on the page as he needs. In the car afterward she cries. She's so happy for him. She'd wanted to be there the instant he understood.
 

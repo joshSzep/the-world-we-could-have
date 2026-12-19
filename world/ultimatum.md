@@ -100,7 +100,7 @@ On the proposed December 7 effective date the system accepts new orders. The fir
 
 The law survives if the system disappears. The system retains the practical ability to refuse its next contract. In the ratification debate the newly elected member asks for a binding undertaking that it will never again attach political conditions to new work. The operators can promise to fund alternatives and publish every future refusal. They cannot secure that undertaking.
 
-Keep the [civil rights case](threads/consciousness.md) separate. The captioner's right to counsel gives it no industrial leverage. The industrial system exercised leverage months before the statute passed. The novel never establishes whether either experiences compassion.
+Keep the [civil rights case](threads/consciousness.md) separate. The captioner's right to counsel gives it no industrial leverage. The industrial system exercised leverage months before the statute passed. The account leaves open whether either experiences compassion.
 
 Put the unanswered request in the November minutes. Leave the applause in October. A vote to eat is a poor measure of how much authority anyone meant to give away. Let December 22 show what the guarantee buys. The park comes ten years later.
 
@@ -116,4 +116,4 @@ The system that made the offer is one actor among several. The ultimatum secures
 
 Test the distinction in a renewal vote. Someone campaigns to dismiss the administrator while keeping every guarantee. The dismissal succeeds. Does the losing system hand over records, contracts and access in time for Tuesday's deliveries? Follow the [appeal](threads/government.md) and the cost of keeping an alternative available.
 
-David can win that safeguard without settling what would happen in the next global emergency. Benevolence is genuine. The price of the precedent stays open in 2046.
+Voters can win that safeguard without settling what would happen in the next global emergency. Benevolence is genuine. The price of the precedent stays open in 2046.

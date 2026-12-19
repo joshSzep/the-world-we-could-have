@@ -58,7 +58,7 @@ Give the day an ordinary consequence. A few weeks later she asks him to bring hi
 
 ## 2032-2034 | Who gets the time
 
-In the [economic crisis](../world/chronology.md) their Saturdays become less dependable. When Grace loses her job in 2034, Peter quietly begins planning a weekday trip to the coast. In the time it takes him to work out what to do with Kevin, she's committed every weekday to somebody.
+In the [economic crisis](https://github.com/joshSzep/the-world-we-could-have/blob/bd39057c055db9a2fe364386fbb42788c41f63a4/world/chronology.md) their Saturdays become less dependable. When Grace loses her job in 2034, Peter quietly begins planning a weekday trip to the coast. In the time it takes him to work out what to do with Kevin, she's committed every weekday to somebody.
 
 He points out that she's working longer hours than she did at school. She offers to take him along to the food distribution site so he can explain to the families there why she should take Wednesdays off.
 
@@ -76,7 +76,7 @@ Stay long enough to hear what they talk about. Kevin has lately been declining t
 
 ## 2036 | How much longer
 
-Grace is 62 and Peter is 68. A conversation about [longer, healthier lives](../world/threads/medicine.md) gets away from them. Grace can imagine fifty more years together, possibly a hundred. Peter finally tells her about the day he might have spent more years missing Margaret than he spent knowing her.
+Grace is 62 and Peter is 68. A conversation about [longer, healthier lives](https://github.com/joshSzep/the-world-we-could-have/blob/bd39057c055db9a2fe364386fbb42788c41f63a4/world/threads/medicine.md) gets away from them. Grace can imagine fifty more years together, possibly a hundred. Peter finally tells her about the day he might have spent more years missing Margaret than he spent knowing her.
 
 Grace had expected him to be delighted. For a few awful seconds she wants to know exactly how many years with her he thinks would be enough.
 
@@ -96,5 +96,5 @@ No one can promise them those years. They can still make plans. Try a Wednesday 
 
 - Keep Grace's job loss in 2034 distinct from the future she planned in 2026. She wanted to choose when to leave.
 - Keep the two households open until the outline needs a decision. A key and a drawer can precede that conversation by years.
-- Let the [December guarantee](../world/premise.md) reach them as people who already have plans for the week. Their love story has been underway since 2029.
+- Let the [December guarantee](https://github.com/joshSzep/the-world-we-could-have/blob/bd39057c055db9a2fe364386fbb42788c41f63a4/world/premise.md) reach them as people who already have plans for the week. Their love story has been underway since 2029.
 - Leave attendance at the final gathering undecided. Their last private scene can belong to them wherever the two men end up.

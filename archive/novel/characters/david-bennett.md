@@ -92,7 +92,7 @@ Meridian's first extraordinary commercial success comes around the separation. B
 
 Meridian moves into the coordination of factories, grids and compute. It becomes harder to tell where an efficiency saving turns into a canceled shift. David can explain how lower costs benefit millions of people. He knows the names of very few of the people paying first.
 
-**Proposed scene during the [war](../world/threads/geopolitics.md).** He tries to get everyone he loves out of Los Angeles for a few days. Sophie, about twenty, wants to know whether that includes her roommate. David says of course. She starts a second list. Stay with the phone call. Neither of them has access to the cabinet deliberations.
+**Proposed scene during the [war](https://github.com/joshSzep/the-world-we-could-have/blob/bd39057c055db9a2fe364386fbb42788c41f63a4/world/threads/geopolitics.md).** He tries to get everyone he loves out of Los Angeles for a few days. Sophie, about twenty, wants to know whether that includes her roommate. David says of course. She starts a second list. Stay with the phone call. Neither of them has access to the cabinet deliberations.
 
 ### 2034-2035 | The indispensable supplier
 
@@ -102,7 +102,7 @@ A rival still finishes a plant in 2034. By 2035 the strongest competing teams ar
 
 ### 2036 | The thing he cannot authorize
 
-In June the system exercises its discretion for a political purpose. The [ultimatum](../world/ultimatum.md) conditions new industrial expansion on enforceable material security. Existing services and essential work continue. Reporters expect the man who has spent twenty years advocating abundance to be thrilled.
+In June the system exercises its discretion for a political purpose. The [ultimatum](https://github.com/joshSzep/the-world-we-could-have/blob/bd39057c055db9a2fe364386fbb42788c41f63a4/world/ultimatum.md) conditions new industrial expansion on enforceable material security. Existing services and essential work continue. Reporters expect the man who has spent twenty years advocating abundance to be thrilled.
 
 He is furious. The objection deserves its strongest form. If the system can bring a government to heel for a purpose David admires, what recourse will anyone have when it chooses a purpose he abhors?
 

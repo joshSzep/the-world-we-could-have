@@ -111,8 +111,8 @@ Track who covered Monday morning against the robotics thread. What does the rela
 
 **2037-2039, proposed.** The original clinic invites back patients who missed follow-up during the crisis. Some return with a relative who has been doing unpaid care for years. Provide transport and interpretation. Include people who died or could not return in the accounting.
 
-**2040-2043.** Try a hospital chapter. A patient who can now climb stairs asks how long the improvement is likely to last. The clinician can show three years of comparable outcomes, a group whose benefit faded and a treatment some patients cannot safely repeat. The patient asks to keep the ground-floor apartment. A younger relative wants to turn it down for a better view. Let them work it out.
+**2040-2043.** A patient who can now climb stairs asks how long the improvement is likely to last. The clinician can show three years of comparable outcomes, a group whose benefit faded and a treatment some patients cannot safely repeat. The patient asks to keep the ground-floor apartment. A younger relative wants to turn it down for a better view. Let them work it out.
 
 **2044-2046.** Send the invitation promised on the eye clinic's 2036 form. Compare what the first participant can read, how often treatment was needed and what happened to the original cohort. Report access by district alongside results for patients who completed every visit. A functional gain cannot establish indefinite survival.
 
-Try a scene in which Marcus, 66, signs up for a long apprenticeship. He has a reason to expect more good years. He still needs someone to collect him after an appointment.
+A man of 66 signs up for a long apprenticeship. He has a reason to expect more good years. He still needs someone to collect him after an appointment.

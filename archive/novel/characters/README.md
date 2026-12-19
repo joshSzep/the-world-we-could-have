@@ -1,6 +1,6 @@
 # Marcus, David and the people around them
 
-Working notes for the novel. Spoilers throughout. The [narrative design](../creative/experience.md) follows two protagonists through December 2046. Ages here are for December 2026. The [world chronology](../world/chronology.md) governs the timing of public events.
+Working notes for the novel. Spoilers throughout. The [narrative design](../creative/experience.md) follows two protagonists through December 2046. Ages here are for December 2026. The [world chronology](https://github.com/joshSzep/the-world-we-could-have/blob/bd39057c055db9a2fe364386fbb42788c41f63a4/world/chronology.md) governs the timing of public events.
 
 | Character | Home | What they want | What they have trouble admitting |
 | --- | --- | --- | --- |
@@ -63,7 +63,7 @@ One day after the announcement, somebody calls Marcus to ask where the instructi
 | 2029-2030 | Rebecca asks for a divorce. Meridian's valuation climbs. Marcus tries to earn a living at poker just as the player pool starts shrinking. | Let each household experience a good evening amid the damage. Neither man has a reliable picture of the other's marriage. |
 | 2031-2033 | Natalie discovers the deception. The Reeds lose the house in the ensuing crisis. Meridian expands into industrial coordination. | Keep the consequences close to the Reeds. A national employment figure cannot tell Natalie when Marcus first lied. |
 | 2034-2035 | Meridian helps develop the industrial system. Marcus begins accounting for what he did. | Marcus brings his figures into public debate. Make their first argument in years a pleasure despite the stakes. |
-| 2036 | David opposes the [ultimatum](../world/ultimatum.md). The [guarantee](../world/premise.md) changes what both families can count on. | Marcus supports the intervention. Both men want the five guarantees. |
+| 2036 | David opposes the [ultimatum](https://github.com/joshSzep/the-world-we-could-have/blob/bd39057c055db9a2fe364386fbb42788c41f63a4/world/ultimatum.md). The [guarantee](https://github.com/joshSzep/the-world-we-could-have/blob/bd39057c055db9a2fe364386fbb42788c41f63a4/world/premise.md) changes what both families can count on. | Marcus supports the intervention. Both men want the five guarantees. |
 | 2037-2039 | A guarantee becomes a dependable service, then voters begin delegating administration. | A discovery prompts a long call. They start making plans for Monday again. |
 | 2040-2043 | An ordinary group can direct industrial resources. | Let Marcus make a commitment David cannot hire him away from. Test their friendship against a genuine conflict of priorities. |
 | 2044-2046 | Their children have plans neither father controls. The men still disagree about the layoff. | Give the outcome time to change ordinary life. Keep their Monday lunch in Griffith Park. |

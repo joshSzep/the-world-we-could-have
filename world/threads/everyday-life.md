@@ -112,7 +112,7 @@ One application for a renewal includes a photograph of the menu. The four friend
 
 The reply gives them the shelf number and asks them to put a rubber band around the box.
 
-Keep this game separate from David's. By 2046 an old score sheet can show how long the players have had a regular afternoon together.
+By 2046 an old score sheet can show how long the players have had a regular afternoon together.
 
 ## What to check as the threads come together
 
@@ -129,6 +129,6 @@ Keep this game separate from David's. By 2046 an old score sheet can show how lo
 
 Give an intentional community a working arrangement for members who limit automation. A resident can get treatment, keep private correspondence and leave with a continuing right to housing under the guarantee. Check the choice from the perspective of a teenager and of the person asked to do the extra washing.
 
-**2044-2046.** A couple planning for many more active years disagree about where to spend them. Someone tries an immersive trip and still wants to take the train with a particular person. Keep bodies present, including the one that has to get up at night. Let Marcus discover how hard it is to ask for company once he runs out of errands to offer.
+**2044-2046.** A couple planning for many more active years disagree about where to spend them. Someone tries an immersive trip and still wants to take the train with a particular person. Keep bodies present, including the one that has to get up at night. Explore how hard it is to ask for company once someone runs out of errands to offer.
 
 Give the [last Monday](../../creative/ending.md) the weight of ordinary habit. The people in the park can have plans for Tuesday.

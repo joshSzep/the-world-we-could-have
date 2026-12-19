@@ -1,11 +1,9 @@
 # Working on The World We Could Have
 
-This is optimistic near-future science fiction for adults, set in greater Los Angeles from December 2026 to December 2046. Marcus Reed and David Bennett are the two viewpoints. The December 2036 guarantee is the midpoint in time. Give its consequences a full second decade.
+Joshua Szepietowski is writing a short account of civilization after the technological singularity. Write from 2046 for a visitor who knows 2026. The account is speculative fiction in the voice of an observant, occasionally amused reporter.
 
-Read the [manifesto](creative/manifesto.md) and [premise](world/premise.md) before substantial work. Read [narrative design](creative/experience.md) and [editorial principles](creative/editorial-principles.md) before developing characters, outlining or drafting prose. Treat the [ending](creative/ending.md) as a spoiler. Preserve the exact closing question and leave it the last word.
+Read the [manifesto](creative/manifesto.md), [premise](world/premise.md), [working contents](creative/experience.md) and [editorial principles](creative/editorial-principles.md) before drafting. Read the [first essay](essays/01-cost.md) aloud for pace. Put reader-facing sections in essays/ and link them from the README and the preceding section. Preserve the exact last question in the [ending notes](creative/ending.md).
 
-Keep proposals separate from agreed history. Label unresolved details in working notes. Raise contradictions and explain their consequences. Check the [chronology](world/chronology.md) and relevant worldbuilding threads for dates, dependencies and what each person could know. Preserve the difference between what happened and what a character believes.
+Check the [chronology](world/chronology.md) and relevant threads for dependencies. The premise records settled choices. Label new possibilities in planning notes and flag contradictions for Josh. Verify historical claims against sources and keep invented events distinct from research. Protect personal privacy. Josh's life is never blanket permission to publish identifying details.
 
-Follow civilization's transformation through the two men. Keep other character studies available for supporting roles. Let the men experience what becomes possible when expertise, equipment and time come within ordinary reach. Give each character desires, relationships and obligations beyond the worldbuilding. Keep the protagonists based in Los Angeles. Trace distant events through credible connections to their lives. Protect Josh's privacy when drawing on personal experience. Never assume permission to use identifying details.
-
-Verify real-world claims and keep research references separate from invented sources. Use plain English, straight quotes and ordinary punctuation. Avoid em dashes.
+The novel archive is historical. Its cast, plot and instructions have no authority over the essays. Use straight quotes, ordinary punctuation and no em dashes.

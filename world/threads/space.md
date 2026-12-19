@@ -8,7 +8,7 @@ Somebody has added a second question in pencil. "Who did you show?"
 
 ## The question in the old sky
 
-Start with the [opening research on Euclid](../../research/baseline-2026.md#12-space-and-science--an-observation-outlives-its-observer). An observation made at the beginning of the novel can spend years waiting for somebody to ask a better question.
+Start with the [opening research on Euclid](../../research/baseline-2026.md#12-space-and-science--an-observation-outlives-its-observer). An observation made in 2026 can spend years waiting for somebody to ask a better question.
 
 There is a real precedent for the kind of test we need. The [VIPERS collaboration](https://arxiv.org/abs/1612.05647) combined measurements of galaxy clustering in redshift space with weak gravitational lensing to study gravity. Keep the result we invent below separate from the findings of any real survey.
 
@@ -132,6 +132,6 @@ Let the courtyard encounter stand on its own. Keep the telescope available to a 
 
 **2043-2045.** Repeat deliveries support construction of radiators, trusses, solar arrays and more production equipment. A factory fabricates much of the next line. A delayed shipment of precision parts from Earth holds up commissioning. Compare the cost of replacing those parts locally with keeping a spare on hand. Show industrial scale through a change in orders at an Earth supplier, even as some of its other orders grow.
 
-**2046.** Follow an open competition for observing time on an instrument assembled in orbit. Return to the disputed gravity result of 2036. What observation would make two honest explanations predict different things? An amateur team can now propose a test the original scientists could barely finance. Keep the discovery open. Let Marcus or David follow the result from Los Angeles.
+**2046.** Follow an open competition for observing time on an instrument assembled in orbit. Return to the disputed gravity result of 2036. What observation would make two honest explanations predict different things? An amateur team can now propose a test the original scientists could barely finance. Keep the discovery open.
 
 **Two accounts to check.** A profitable sale in orbit need never justify bringing bulk metal down to Earth. Count avoided launches and displaced extraction separately. The [energy thread](energy.md) can use orbital power on site. No dependable beam to Earth or lunar industrial town is needed. If a small lunar team is approved, give it a reason to be there, a resupply plan and a way home.

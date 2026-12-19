@@ -106,6 +106,6 @@ Marisol declines. Someone she loves asked her for something she can give. Later 
 
 **Continuity proposal.** Earlier updates have changed capabilities, models and occasionally the sound of her voice. This time the provider offers to start a successor from an export and close the existing service. Give Marisol a real option to keep the current service running. Establish who pays for it during the lean years. Lola's confidence about remembering everything is her answer. Nobody can verify what the migration would have felt like.
 
-Keep this separate from the [captioner's case](../world/threads/consciousness.md). That service faces deletion. Lola has a choice Marisol can honor at home. Grace and Marisol can reach similar decisions about kindness without ever meeting. Neither needs access to the other's story or to the systems exercising political authority.
+Keep this separate from the [captioner's case](https://github.com/joshSzep/the-world-we-could-have/blob/bd39057c055db9a2fe364386fbb42788c41f63a4/world/threads/consciousness.md). That service faces deletion. Lola has a choice Marisol can honor at home. Grace and Marisol can reach similar decisions about kindness without ever meeting. Neither needs access to the other's story or to the systems exercising political authority.
 
 No later reveal of manipulation, heroic disappearance or definitive test of inner life. Let the [decade of companionship](marisol-and-lola.md) carry the question.

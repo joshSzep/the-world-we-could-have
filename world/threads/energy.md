@@ -108,7 +108,7 @@ The credit covers actual eligible charges up to the household's entitlement. Add
 
 **2037-2039, proposed.** Follow the old apartment account. The dispute between districts finally closes. At the next outage, the clinic keeps its service and a workshop loses a shift. A public ledger shows who chose the order. Compare hours of service and the ability to challenge an interruption alongside the household bill.
 
-**2040-2043.** The cooling plan for the block competes with a factory order and a computing reservation. The district can move two loads into daylight. People still need cool bedrooms after sunset. Fund shade, insulation, local storage and a second connection before promising service in a hot week. Give the supplier of David's long-delayed transformer a full order book even after its new line opens.
+**2040-2043.** The cooling plan for the block competes with a factory order and a computing reservation. The district can move two loads into daylight. People still need cool bedrooms after sunset. Fund shade, insulation, local storage and a second connection before promising service in a hot week. Give the supplier of a long-delayed transformer a full order book even after its new line opens.
 
 **2044-2046.** Try an orbital solar installation serving factories in orbit. Keep any experiment delivering power to Earth separate from dependable terrestrial supply. Test each proposal against storage, transmission losses, replacement parts and a missed delivery. Neither a commercial fusion breakthrough nor power beamed from space is required for the guarantee.
 
