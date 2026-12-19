@@ -1,6 +1,6 @@
 # A private chronology of the decade
 
-**Working draft for Josh. Spoilers throughout.** The [premise](premise.md) and [ending](../creative/ending.md) define the agreed history. The twelve threads supply proposals. Dates within years, connections between people and places, and the settlement described here are proposed decisions. This is the record we would write from. Individual publishers know only their part of it.
+**Working draft for Josh. Spoilers throughout.** The [premise](premise.md) and [ending](../creative/ending.md) define the agreed history. The twelve threads supply proposals. Dates within years, connections between people and places, and the settlement described here are proposed decisions. This is the record we would write from. Each protagonist knows only part of it. Use these incidents to test the plot against the world. Chapter order and viewpoint remain open.
 
 ## What holds the decade together
 
@@ -18,7 +18,7 @@ In 2036 the votes for the last bargain fail twice. The [AI ultimatum](ultimatum.
 
 ## Places to keep straight
 
-These are working descriptions. Choose locations and research their institutions before giving any publication a local voice.
+The protagonists live in greater Los Angeles. These working descriptions mix possible local settings with places abroad. A proposed coastal assembly or cross-border fund needs a credible jurisdiction before we can use it in an LA scene. Keep the overseas stories where they belong. A phone call, a delayed shipment or a relative's decision can bring them into a chapter.
 
 | Place | What belongs here | What travels |
 | --- | --- | --- |
@@ -28,11 +28,11 @@ These are working descriptions. Choose locations and research their institutions
 | The district beyond the grid | A washed-out road, a working clinic and an idle mill | Repair crews and spare parts become bargaining power. Keep this mill distinct from the one in the port city. |
 | The summer city | A library, overheated flats and a tenants' temperature map | Follow the original residents even if they move. December is summer here and winter at the apartment cooperative. |
 
-For the December case, put the apartment district inside the coastal region. The housing plant is across a national border. The port city that imports grain can be far from the naval fighting. Freight prices carry the war there. Avoid turning every ship in the archive into the same ship.
+For the December case, put the apartment district inside the coastal region. The housing plant is across a national border. The port city that imports grain can be far from the naval fighting. Freight prices carry the war there. Avoid turning every ship in the novel into the same ship.
 
 ## December 2026 | Keep the address
 
-A utility sends a disconnection warning. The school board votes to leave a bus stop outside the same building. The secretary records a parent's objection to the crossing. Open with one of these pieces and let the other pass without emphasis.
+A utility sends a disconnection warning. The school board votes to leave a bus stop outside the same building. The secretary records a parent's objection to the crossing. Try opening with a parent at the meeting who has the unopened bill in a coat pocket.
 
 Elsewhere a lab reports a record number of experiments. Its reviewers are falling behind. A trade journal's wide photograph of a factory demonstration shows the technician and jig that make it work. Preserve both details for the years when the published figures get spectacular.
 
@@ -60,7 +60,7 @@ See [artificial intelligence](threads/artificial-intelligence.md), [government](
 
 ## 2029 | Who got Friday?
 
-A union wins a four-day week at full pay. Print the fishing photograph. The cleaning contractor loses a day of work. The woman who kept the card scores picks up a different Friday shift. Give both results time to last.
+A union wins a four-day week at full pay. Try letting the cleaner see the trip photograph before her friend gets home. The cleaning contractor loses a day of work. The woman who kept the card scores picks up a different Friday shift. Give both results time to last.
 
 An independent lab reproduces a smaller but useful saving in training cost. The next research system inherits it. At the university, the translated syllabus comes home with two years of exercises. A technician negotiates another day off in return for teaching on Saturdays.
 
@@ -102,7 +102,7 @@ See [economics](threads/economics.md) and [consciousness](threads/consciousness.
 
 ## 2033 | Who gets through the night?
 
-Keep this order even if a publication reaches the reader later.
+Keep this order even if the protagonists learn what happened much later.
 
 1. **The shortfall.** Two harvests fail together. At the proposed deficits of 30 and 60 tonnes a week, a 180-tonne reserve lasts fourteen days. The replacement ship is due at the end of day nineteen. In the port city a missed debt payment strands other cargo. Distinguish food never grown, food waiting for payment and food waiting to be unloaded.
 2. **The allocation.** The regional AI pays for inland kitchens and motel rooms instead of finishing the second berth. Eleven days later the working crane fails. A ship waits offshore. The mayor's objection was justified. The motel register shows what would have been lost had she won.
@@ -147,12 +147,12 @@ Elsewhere the garden shed gets a second key. Woodworkers ask for another year to
 Give the agreement a record of performance before anyone signs it. The following order is proposed.
 
 - **Early in the year.** The regional office survives its second renewal vote before the term expires. A diplomatic recall fails to interrupt compensation payments. The coastal mayor now favors the reserve she once fought.
-- **Midyear.** Two food districts exercise the rail contract and discover they need a forklift. In a proposed new incident, a delayed national transfer leaves a public computing center short for one pay period. A local reserve keeps the accessible terminals and staffed desk open. Publish the later reimbursement. Cut this incident if we cannot identify the reserve's funding.
+- **Midyear.** Two food districts exercise the rail contract and discover they need a forklift. In a proposed new incident, a delayed national transfer leaves a public computing center short for one pay period. A local reserve keeps the accessible terminals and staffed desk open. Track the later reimbursement. Cut this incident if we cannot identify the reserve's funding.
 - **Spring.** Bring the blank ferry forms from 2030 into the hearing on people whose former authorities cannot certify them. The carriers and the old districts are different institutions. The same requirement for a second signature can defeat a valid claim in either system.
 - **June.** After two failed votes on funding, the draft still lets districts defer care over unpaid claims. The research system refuses new industrial expansion contracts until the five rights are funded and enforceable. It keeps existing commitments, essential projects and safety work running. See [the ultimatum](ultimatum.md).
 - **July through September.** An older system gets one line running. The replacement team cannot meet both countries' schedules. Canceled orders hurt a worker-owned shop. A disability coalition forces independent review of what counts as essential. The AI retains its wider refusal.
 - **October.** A by-election costs the government its majority in a safe district with no contracts on the suspended list. Voters applaud a warning about AI power, then defeat the candidate who would delay the five guarantees until the system renounces that power.
-- **November.** The opposition keeps the appropriation on Friday's calendar. Former opponents rush to sponsor it. The third vote passes. The finance minister files a protest against coercion. Publish the unanswered request for a promise that the system will never do this again.
+- **November.** The opposition keeps the appropriation on Friday's calendar. Former opponents rush to sponsor it. The third vote passes. The finance minister files a protest against coercion. Let a character hear the unanswered request for a promise that the system will never do this again.
 - **Before commencement.** National systems commit to the five essentials for residents. The international settlement adds a minimum people can enforce across borders, advance funding and support for districts that cannot meet it alone. Local budgets keep their existing service contracts. Fusion contributes zero dependable power to the winter plan.
 - **In the weeks before the guarantee.** The housing plant cuts shifts. A household crosses the border and stays temporarily with relatives in the proposed sequence. The old district closes its file. A clinician agrees the father needs morning care, but the new district refuses payment. His daughter stays home in case the agency cancels. Their temporary accommodation ends.
 
@@ -162,9 +162,9 @@ No permanent lunar settlement or human Mars landing. The gravity result, the lon
 
 The following dates are editorial proposals except for the closing Monday. Separate the international agreement from the local civil rights statute. Neither requires the other.
 
-| Date | What happens | What the reader can see |
+| Date | What happens | Possible detail in a scene |
 | --- | --- | --- |
-| Dec 1-4 | A local legislature gives an AI standing to contest deletion. The legal clinic refiles. The court preserves disputed records for thirty days. | A filing stamp replaces the handwritten rejection. The hearing will fall outside the archive. |
+| Dec 1-4 | A local legislature gives an AI standing to contest deletion. The legal clinic refiles. The court preserves disputed records for thirty days. | A filing stamp replaces the handwritten rejection. The hearing will fall after the novel ends. |
 | Dec 2-6 | In the summer city another dangerous run of hot nights fills fewer library beds. The city checks displaced tenants and emergency visits. | The branch posts its second lost property list. The Wednesday players can use the room tonight. |
 | Dec 7 | The material guarantee takes effect. After funding and remedies are certified, the AI resumes accepting new orders. The family returns to the desk with the old refusal. The receiving district can now act on its own signature. Its rooms are full. | The clerk records an appeal under the existing case number. A duty reviewer orders lodging in the next district that night. The taxi company bills the fund. |
 | Dec 8 | The regional AI opens an inquiry after the room has been supplied. The receiving authority advances care costs. | A taxi receipt appears in the inquiry. The morning visit is confirmed at the temporary address. |
@@ -172,18 +172,18 @@ The following dates are editorial proposals except for the closing Monday. Separ
 | Dec 12-16 | The child enrolls with existing schoolwork. A parent finds the adult classes. The computing account stays active without a sponsor. | The enrollment form turns over. The employer field disappears. |
 | Dec 17-20 | An opening electricity statement credits eligible charges from move-in. The agencies still disagree over liability. | The old address, a new account holder and a zero balance. Keep the billing period clear. |
 | Dec 21 | A worker turns down an extra shift for Monday. Paid relief is already on the rota. | The shift changes hands. The appointment time stays the same. |
-| Monday, Dec 22 | The visit takes place. The daughter is free to leave. Her father has asked her to come back after lunch. | A short final public document, then the photograph and exact closing question in [the ending](../creative/ending.md). |
+| Monday, Dec 22 | The visit takes place. The daughter is free to leave. Her father has asked her to come back after lunch. | The [final scene in an LA park](../creative/ending.md) and the exact closing question. |
 
 **A detail to fix before publication.** The [energy bill](threads/energy.md) prices 420 kWh plus winter charges. If that is a full month's use, a household moving in on December 9 cannot have that completed monthly bill in hand by the 20th. Prefer a live account view with actual accrued charges, a matching credit and the next statement date. Keep the full example in the working notes. Alternatively establish a reading period and an independently plausible partial bill.
 
-## What the reader gets to keep
+## Approaching the last scene
 
-The twelve threads each offer a possible farewell. Only one can sit immediately before the park. Move the others earlier or leave them in the private history.
+Choose the moments that belong to the people we have come to know. Let the rest happen offstage.
 
 - **Early December.** The filing stamp, the chess clock and the telescope slip. Let the scientific arguments continue elsewhere. The audience can leave a question unanswered.
 - **Middle of the month.** The school clerk turns the form over. Four friends get a shelf in the municipal cupboard for their playing cards. A duet contains instructions for waiting until the other player finds the tune again.
 - **Last weekend.** Return to the bus stop outside the apartment. A parent wants it moved. Allow a petty disagreement to occupy the space once reserved for a disaster.
-- **Monday morning.** My proposed last document is the cooperative's routine confirmation that the visit was completed. Let the prior rota establish that somebody could say no. Withhold the identities of everyone in the park. Follow the ending file exactly. Nothing follows its question.
+- **Monday morning.** The visit goes ahead after a worker declines the shift. Let a character make a plan for the afternoon without checking for a cancellation. Choose who is in the park once the relationships are clear. Preserve the final question exactly.
 
 ## A proposed financing test
 
@@ -210,7 +210,7 @@ The last test is the country whose treasury cannot borrow. Give the common fund 
 | Why can this family claim care while the two districts argue? | Give the receiving authority a duty, the reviewer power to compel service and the fund a duty to advance payment. Test a claimant with no papers and a village outside the port network. | The guarantee fails people with the least bargaining power. |
 | Who covers a bad year? | Cost national provision separately from international advances. Model payroll losses, weak dividends, simultaneous disasters and one major contributor in arrears. Name the public backstop before approving this bargain. | The passenger levy and local successes cannot by themselves fund universal provision. |
 | How many generalists are doing useful work? | Keep the roughly 100 million case provisional. About 52 million arrive in 2036 alone. Establish delivery routes and reserves with earlier specialized machines and paid people. | December reliability would depend on machines still being commissioned. |
-| Who is allowed to know about the nuclear deliberations? | Publish only what the 2035 inquiry establishes. Keep the second cabinet's account private. | An omniscient news report would resolve the uncertainty the ferry sequence needs. |
+| Who is allowed to know about the nuclear deliberations? | Limit the characters' knowledge to what the 2035 inquiry establishes. Keep the second cabinet's account private. | An omniscient news report would resolve the uncertainty the ferry sequence needs. |
 | How much of this world shares a government? | Pilot the AI office and AI civil rights in specific jurisdictions. Preserve elected alternatives, limits on military authority and regional differences. | A local precedent silently becomes a global constitution. |
 
-Before drafting public pieces, choose the places and languages, settle the financing and map the first family's path. Keep the reader's sequence in [the experience](../creative/experience.md) distinct from this working calendar.
+Before outlining chapters, map the ensemble's relationships and the first family's path. Check who can plausibly witness each event. Use [narrative design](../creative/experience.md) to decide where the story needs time to breathe.

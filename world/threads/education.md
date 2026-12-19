@@ -1,6 +1,6 @@
 # Education, culture and creativity
 
-**Proposal for review.** The desire to learn, make things and get good at difficult work flourishes through the decade. The institutions, dates and documents below are provisional fiction. Keep the [economic crisis](economics.md) and the December 2036 [guarantee](../premise.md) in view.
+**Proposal for review.** The desire to learn, make things and get good at difficult work flourishes through the decade. The institutions, dates and scene ideas below are provisional fiction. Keep the [economic crisis](economics.md) and the December 2036 [guarantee](../premise.md) in view.
 
 A municipal music school has a box on its application form for the last grade of music the applicant completed. In 2026 a man of fifty-eight writes "None" and adds in the margin that he can read a little if the notes are far enough apart.
 
@@ -14,7 +14,7 @@ Add a third. Who comes back once the course is over, the certificate has been is
 
 Follow the room bookings. A city can give every resident a tireless tutor and still have only one place where thirty people can play badly together at full volume.
 
-## The decade in documents
+## Possible scenes and background events
 
 ### 2026 | Adult beginners
 
@@ -74,7 +74,7 @@ The city keeps the classes. The next contract pays instructors for small groups,
 
 The sports hall on the [second school bus sheet](economics.md) is now sleeping accommodation. A notice asks musicians to collect the instruments stored under the bleachers by Friday. After that the doors will be locked during the day so families can leave their things safely.
 
-Publish the loan ledger. Some instruments come back. Some are sold. Four are still in the building when the deadline passes. The city suspends replacement charges.
+Let the caretaker go through the loan ledger. Some instruments come back. Some are sold. Four are still in the building when the deadline passes. The city suspends replacement charges.
 
 Resist the temptation to put on a concert here. People have asked for somewhere quiet to sleep.
 
@@ -104,11 +104,11 @@ The municipal music school hires a caretaker and opens its rehearsal rooms to ad
 
 An application for a rehearsal room includes a handwritten score. The man who filled in the margin ten years ago has written a duet for two beginners. The notes are very far apart. Whenever one player loses the place, the other has a short passage to repeat until they find each other again.
 
-The booking is for January. Place the score before the [closing sequence](../../creative/ending.md). We never hear the piece played.
+The booking is for January. Let someone try to read the score. We never hear the piece played.
 
 ## What still needs deciding
 
 - **How much does the guarantee cover?** Settle the claim to adult tuition, tools, transport, childcare and accessible instruction. When forty people want eleven instruments, give the other twenty-nine a credible way to begin.
 - **Who gets to teach?** Price a year of the repair table once the mechanic wants his Saturdays back. Follow a student far enough to see whether she can supervise a repair safely when the tutor is unavailable.
-- **Who gets paid for the arrangement?** Decide what permission the teenager had to use the dance and its parts. Give a musician who refuses permission a life in the archive after the dispute.
+- **Who gets paid for the arrangement?** Decide what permission the teenager had to use the dance and its parts. Give a musician who refuses permission a life beyond the dispute.
 - **Whose afternoon is it?** Leave room for somebody to give the viola back, decline the course and go home. The [ending](../../creative/ending.md) makes the same promise to that person.

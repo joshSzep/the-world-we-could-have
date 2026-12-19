@@ -1,4 +1,6 @@
-# The world behind the archive
+# The world of the novel
+
+The ensemble lives in greater Los Angeles. Global events reach the protagonists through their work, families, communities and the choices available to them. See [narrative design](../creative/experience.md) for the proposed cast and structure.
 
 ## Agreed history
 

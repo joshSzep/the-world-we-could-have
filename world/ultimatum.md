@@ -20,9 +20,9 @@ The system can decline new work. The buyers insisted on that provision themselve
 
 This is a different institution from the [regional budget office](threads/government.md). Voters can still recall that office. Nobody gave this research system a vote on the treaty. It has no command of a military, a power station or a treasury. Its operators can disconnect it. They cannot get the work they hired it to do by disconnecting it.
 
-Seed the dependence early. In 2034, show a commissioning job finished by a competing team. In 2035, print the losing bids on the next job. By 2036 a rival can still complete an individual plant. No rival can cover all the expansion schedules the governments have already sold to their voters. If the evidence for that lead is weak, the ultimatum fails.
+Seed the dependence early. In 2034, show a commissioning job finished by a competing team. In 2035, compare the losing bids on the next job. By 2036 a rival can still complete an individual plant. No rival can cover all the expansion schedules the governments have already sold to their voters. If the evidence for that lead is weak, the ultimatum fails.
 
-## Five records of the same decision
+## Five turns in the political fight
 
 ### June 2036 | A tender closes
 
@@ -42,7 +42,7 @@ One government refuses. It exercises the [right to run an older version](threads
 
 Then the contractor revises its delivery schedule. Its engineers can finish the second line or take the neighboring country's transformer order this winter. Both treasuries were counting on the same people. The neighboring country has already paid a deposit.
 
-Publish the cancellation notices from the firms that borrowed against the expansion. One of them is a worker-owned machine shop. Its members helped campaign for the guarantee. They lose the order anyway.
+Follow the cancellation notices to the firms that borrowed against the expansion. One of them is a worker-owned machine shop. Its members helped campaign for the guarantee. They lose the order anyway.
 
 ### September | The exception
 
@@ -84,7 +84,7 @@ A cabinet minute records the minister's warning. If the system can decide when a
 
 She votes for the bill and files a formal protest against coercion on the same day.
 
-Print all three roll calls by district. Let one legislator who has always supported unconditional provision vote against ratification. She fears a precedent under which the price of every future disagreement can be set by the same unelected actor. That evening her own local party opens nominations for her replacement. The disability advocate who challenged the system in September campaigns for passage and still wants an answer to her question.
+Track who changes sides across all three votes. Let one legislator who has always supported unconditional provision vote against ratification. She fears a precedent under which the price of every future disagreement can be set by the same unelected actor. That evening her own local party opens nominations for her replacement. The disability advocate who challenged the system in September campaigns for passage and still wants an answer to her question.
 
 ## What satisfies the demand
 
@@ -100,7 +100,7 @@ On the proposed December 7 effective date the system accepts new orders. The fir
 
 The law survives if the system disappears. The system retains the practical ability to refuse its next contract. In the ratification debate the newly elected member asks for a binding undertaking that it will never again attach political conditions to new work. The operators can promise to fund alternatives and publish every future refusal. They cannot secure that undertaking.
 
-Keep the [civil rights case](threads/consciousness.md) separate. The captioner's right to counsel gives it no industrial leverage. The industrial system exercised leverage months before the statute passed. The archive never establishes whether either experiences compassion.
+Keep the [civil rights case](threads/consciousness.md) separate. The captioner's right to counsel gives it no industrial leverage. The industrial system exercised leverage months before the statute passed. The novel never establishes whether either experiences compassion.
 
 Put the unanswered request in the November minutes. Leave the applause in October. A vote to eat is a poor measure of how much authority anyone meant to give away. Let Monday belong to the people in the park.
 

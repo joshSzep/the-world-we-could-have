@@ -12,7 +12,7 @@ By December 2036 an ordinary household can cook dinner, keep food cold, heat or 
 - [The IEA's grid survey](https://www.iea.org/news/rising-component-prices-and-supply-chain-pressures-are-hindering-the-development-of-transmission-grid-infrastructure) found procurement times for critical transmission equipment had nearly doubled since 2021. A delivery date on a purchase order can matter more than a panel efficiency record.
 - [Livermore's account of ignition](https://annual.llnl.gov/fy-2022/national-ignition-facility-2022) records 2.05 MJ of laser energy delivered to a target and 3.15 MJ of fusion energy released in December 2022. For the decade ahead, keep track of where each team puts the meter. A target, a generating station and the grid have different accounts.
 
-## The decade in documents
+## Possible scenes and background events
 
 ### 2026 | Please disregard if already paid
 
@@ -52,7 +52,7 @@ The housing plant's finished wall panels are still waiting for connections at th
 
 The first big orders for machines that can install solar racks and lay cable go to sites with identical rows and easy road access. A crew finishes one field in time to take a second contract that season. The manufacturer starts selling maintenance by the hectare. A local contractor loses its largest account.
 
-At the overseas drive factory in the robotics thread, the promised transformer slips again. The plant can run a repair bench. Its new production line sits under dust covers. Print the interest payment on the idle equipment.
+At the overseas drive factory in the robotics thread, the promised transformer slips again. The plant can run a repair bench. Its new production line sits under dust covers. Who has to cover the interest on the idle equipment?
 
 ### 2033 | The long way round
 
@@ -72,7 +72,7 @@ A proposed electricity allowance grants every meter the same monthly credit. One
 
 The tenants win individual entitlements and a way to claim them without a lease in their own name. A home ventilation user wins a separate medical allowance. The utility agrees to keep essential service on during appeals after the public purchaser agrees to advance payment. Give the decision a losing party. Large customers challenge the levy that pays for the advances.
 
-Back at the pilot, a test sends electricity out through the site meter for the first time. Publish the signed interval reading. A month later the station pays for more electricity than it sold. Let the people who got it running have their celebration.
+Back at the pilot, a test sends electricity out through the site meter for the first time. Let an apprentice keep a copy of the signed interval reading. A month later the station pays for more electricity than it sold. Let the people who got it running have their celebration.
 
 ### 2036 | Please retain for your records
 
@@ -90,7 +90,7 @@ Return to the service address from 2026. The family has moved into the apartment
 | Universal residential energy allowance | -$84.37 |
 | **Amount due** | **$0.00** |
 
-The credit covers actual eligible charges up to the household's entitlement. Additional discretionary use is billed. The figures belong to this one apartment in this one winter. Place the bill before the [closing sequence](../../creative/ending.md).
+The credit covers actual eligible charges up to the household's entitlement. Additional discretionary use is billed. The figures belong to this one apartment in this one winter. For a household moving in midmonth, use accrued charges and the matching credit as described in the [chronology](../chronology.md).
 
 ## What has to hold up behind the bill?
 

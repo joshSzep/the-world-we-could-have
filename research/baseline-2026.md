@@ -1,6 +1,6 @@
 # The world on December 18, 2026
 
-Research notes for *The World We Could Have*. These are the things a careful editor could know at the opening of the archive. The dates below belong to the observations. A report published in 2026 can still be looking at a household in 2022. The links lead to real sources, some of which update in place. The italicized questions are ours.
+Research notes for *The World We Could Have*. These notes establish what was publicly knowable when the novel opens. Check what each character would actually know. The dates below belong to the observations. A report published in 2026 can still be looking at a household in 2022. The links lead to real sources, some of which update in place. The italicized questions are ours.
 
 ## A Friday in December
 
@@ -112,7 +112,7 @@ The right column contains proposed tests for the story. None of those events has
 
 ## Limits of this pass
 
-Global estimates hide local variation. Before choosing settings, research local reporting on rent, care, wages and utilities in each place, including evidence from informal workers. We still need primary material on chip supply, scientific automation, non-Catholic perspectives and disability-led design. Check publication dates again before placing a statistic in an earlier clipping. Preserve the edition used if a live page changes.
+Global estimates hide local variation. Before choosing settings, research local reporting on rent, care, wages and utilities in each place, including evidence from informal workers. We still need primary material on chip supply, scientific automation, non-Catholic perspectives and disability-led design. Check publication dates again before letting a character cite a statistic. Preserve the edition used if a live page changes.
 
 Source links are embedded in the text.
 

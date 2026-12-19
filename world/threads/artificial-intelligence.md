@@ -1,6 +1,6 @@
 # Artificial intelligence
 
-**Working proposal for Josh's review.** The dates, incidents and documents below are inventions after the opening date. The [premise](../premise.md) fixes the destination. This thread proposes one route. See also the [assumptions](../assumptions.md) and [December baseline](../../research/baseline-2026.md).
+**Working proposal for Josh's review.** The dates, incidents and scene ideas below are inventions after the opening date. The [premise](../premise.md) fixes the destination. This thread proposes one route. See also the [assumptions](../assumptions.md) and [December baseline](../../research/baseline-2026.md).
 
 What if the first convincing sign of the singularity is a lab cancelling an experiment?
 
@@ -8,7 +8,7 @@ For years, the surest way to get time on a large computing cluster has been to p
 
 That trust is the turning point of this proposal. It can be misplaced.
 
-## What an editor could know on December 18, 2026
+## What was publicly known on December 18, 2026
 
 - **A machine has already helped train a machine.** DeepMind's 2025 [AlphaEvolve paper](https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/AlphaEvolve.pdf) reports an average 23% speedup for the affected kernels, translating into roughly 1% less Gemini training time. Both numbers describe the same intervention. The smaller one matters to the lab calendar.
 - **A published paper supplies a destination.** [PaperBench](https://openai.com/index/paperbench/) asks agents to reproduce twenty selected ICML 2024 papers from scratch. Even perfect reproduction would leave open how well a system chooses a question when nobody has published the answer.
@@ -19,7 +19,7 @@ That trust is the turning point of this proposal. It can be misplaced.
 
 **2029, independent research within a mandate.** People supply a broad problem, a fixed budget and rules for using the lab. The system identifies an unanswered question, selects controls, changes course after a failure and produces a result that changes how a frontier model is built. An outside team reproduces the gain on a different model family. Publish the intervention log. If a person supplied the decisive insight halfway through, the milestone moves.
 
-**2031, compounding improvement.** A successor using the 2029 method helps discover another improvement. Its successor does so again. Compare the descendants with a frozen copy of the original research system given the same total compute, tools, data access and human assistance. Independent teams judge discoveries on fresh problems, including failures and the cost of checking them. The descendants reliably get more accepted work through review per month. This is where the archive can credibly claim the process is feeding back on itself.
+**2031, compounding improvement.** A successor using the 2029 method helps discover another improvement. Its successor does so again. Compare the descendants with a frozen copy of the original research system given the same total compute, tools, data access and human assistance. Independent teams judge discoveries on fresh problems, including failures and the cost of checking them. The descendants reliably get more accepted work through review per month. This is where the researchers can credibly claim the process is feeding back on itself.
 
 Humans still control capital, deployment and the choice of broad goals. Whether a machine experiences any of this remains open.
 
@@ -66,7 +66,7 @@ A government suspends automated denials. Applications pile up. The old appeals c
 
 An academic consortium publishes the frozen-system comparison. The first successor found a way to screen out weak experiments cheaply. The next learned which discarded candidates deserved a full run. In combination they beat the original system, even after charging the programme for dead ends and external review.
 
-The study almost failed because its budget committee wanted to retire the old system. Print the dissenting vote beside the result. Readers can see how close the world came to having only the vendors' word for it.
+The study almost failed because its budget committee wanted to retire the old system. Find the colleague who cast the dissenting vote. Readers can see how close the world came to having only the vendors' word for it.
 
 ### 2032 | The price of a second opinion
 
@@ -96,7 +96,7 @@ Leave the financing dispute to the economics thread. Show at least one service o
 
 The agreement takes effect. In a routine revision to the public computing service's enrolment form, the field for an employer or sponsoring institution disappears. A person can keep their tools, records and means of communication after walking away from a job.
 
-Place this small change before the [closing sequence](../../creative/ending.md). The park gets the last word.
+Try the first morning after someone quits. Their account still works.
 
 ## Handoffs to the other eleven threads
 
@@ -117,7 +117,7 @@ Place this small change before the [closing sequence](../../creative/ending.md).
 ## Where this version could break
 
 - If the 2029 gain disappears outside the originating lab, let that become a failed claim. Move the milestone and revisit every dependent date.
-- If the frozen system performs just as well with the new tools, the evidence supports better infrastructure. Keep the stronger claim out of the archive until the comparison changes.
+- If the frozen system performs just as well with the new tools, the evidence supports better infrastructure. Withhold the stronger claim until the comparison changes.
 - If verification remains expensive, the same acceleration could entrench a small group of owners. The public consortium needs a funding source and a concrete political victory. Neither is settled.
 - If the last form loses the employer field while access still depends on private hardware or a fixed address, the promise is hollow. Test it with someone leaving both a job and a home.
 

@@ -1,15 +1,15 @@
 # The ending
 
-December 2036. The universal material guarantee takes effect. By now the reader knows what it covers, what it cost to win and why people can rely on it. The final public document can be brief.
+**Spoilers.** In December 2036 the universal material guarantee takes effect. By now the reader has seen what it cost to win and why someone can rely on it. The political question of what the AI could demand next remains open.
 
-Then a photograph.
+Monday, December 22, 2036. A public park in Los Angeles. Griffith Park is a possibility. The exact location and viewpoint remain open.
 
-A public park on a weekday afternoon. Children playing. Friends sharing a meal. An elderly couple sitting together. Someone painting. Someone asleep beneath a tree.
+Children play. Friends share a meal. An elderly couple sit together. Someone paints. Someone sleeps beneath a tree.
 
-Give the photograph room. The detail that matters is the day of the week.
+Let the reader recognize a person by a familiar habit. A place beside them might carry the weight of an absence. Resist the urge to assemble the whole cast or account for everyone's future.
 
-*Monday, December 22, 2036.*
+The detail that matters is the day of the week. By now we know what it used to take for these people to spend an afternoon together.
 
-The closing question stands alone. No epilogue, invitation to share or explanation follows it. Keep credits accessible elsewhere. The exact photograph and the document preceding it are still open.
+End the novel with the question standing alone. No epilogue or explanation follows it.
 
 **What would you do with your time if it were entirely your own?**

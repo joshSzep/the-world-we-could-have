@@ -1,21 +1,27 @@
 # The World We Could Have
 
-*An archive of the next ten years.*
+*An adult ensemble novel set in Los Angeles, December 2026 to December 2036.*
 
-December 2026 to December 2036. A decade of the technological singularity, told through the things people publish while it happens.
+A decade of extraordinary invention makes it possible to provide for everyone. It also puts millions of people out of work. In Los Angeles, the people building that future, losing their livelihoods to it and fighting over who gets to enjoy it keep turning up in one another's lives.
 
-A newspaper reports record productivity. A food bank changes its hours. An advertisement promises to give you back your weekends. Read together, these fragments of a fictional internet tell a story about who gets to enjoy the time our inventions save.
+The novel follows them through a technological singularity and an unprecedented economic crisis. Its most intimate question is what becomes of a relationship when two people finally have time for each other.
 
-Humanity is the protagonist. The history is fixed. The reader gets to piece it together.
+## Writing the novel
 
-## Inside the studio
+We're developing the ensemble and the relationships that will carry the story. The repository contains creative direction, research and working story notes. The cast and chapter outline are still open.
 
-- [Manifesto](creative/manifesto.md) asks why this future is worth imagining.
-- [Reader experience](creative/experience.md) guides pacing, navigation, visual evolution and scope. Contains spoilers.
-- [Static reader architecture](ARCHITECTURE.md) describes the cinematic interface, artifact format and build-free deployment plan.
-- [Editorial principles](creative/editorial-principles.md) guide the making and arrangement of individual pieces.
-- [Premise](world/premise.md) separates the history we've settled from the possibilities we're exploring.
-- [Working chronology](world/chronology.md) weaves the twelve threads together and flags open decisions. Contains spoilers.
-- [Ending](creative/ending.md) contains the final image and line. Spoilers ahead.
+- [Manifesto](creative/manifesto.md) describes the optimism we want the novel to earn.
+- [Narrative design](creative/experience.md) sets out the Los Angeles ensemble, the six movements and the choices still open.
+- [Editorial principles](creative/editorial-principles.md) guide character, point of view and scene work.
+- [Ending](creative/ending.md) preserves the final scene and exact closing line. Spoilers.
+
+## The world behind the characters
+
+The story notes below contain spoilers. The twelve threads are material to draw from as the characters develop. No one has to live through every event.
+
+- [Premise](world/premise.md) separates agreed history from proposals.
+- [Working chronology](world/chronology.md) traces the decade across the twelve [worldbuilding threads](world/threads/).
+- [The ultimatum](world/ultimatum.md) follows the political choice at the heart of the last year.
+- [Research baseline](research/baseline-2026.md) and [economic tests](world/assumptions.md) ground the opening and pressure-test the ending.
 
 [Notes for AI collaborators](AGENTS.md)

@@ -1,6 +1,6 @@
 # Everyday life and relationships
 
-**Proposal for review.** Personal relationships flourish as people gain time they can count on spending together. The dates, households and documents below are working fiction. Some communities get a few years of this life before the [guarantee](../premise.md). Others get their first week in December 2036.
+**Proposal for review.** Personal relationships flourish as people gain time they can count on spending together. The dates, households and scene ideas below are working fiction. Some communities get a few years of this life before the [guarantee](../premise.md). Others get their first week in December 2036.
 
 Four friends have been playing the same card game since school. They keep a running score on the back of a takeaway menu. When the restaurant closes, one of them puts a photograph of the menu on its neighborhood farewell page.
 
@@ -14,7 +14,7 @@ Then find the person she wants to see. Get his schedule too.
 
 Give as much room to what happens on the fifteenth visit as to the reunion. By then you know which cupboard the glasses are in. You can come over in a foul mood. You can spend an hour reading while somebody else does a crossword. It would be a shame to get all the way to abundance and have to make every afternoon memorable.
 
-## The decade in documents
+## Possible scenes and background events
 
 ### 2026 | The house rule
 
@@ -68,7 +68,7 @@ A time-use survey finds a sharp increase in hours that couples spend at the same
 
 One of the interviewees asks the paper to print the floor plan. Two adults spend the day taking turns in the bedroom because it is the only place quiet enough for a job interview. Their daughter attends school online at the kitchen table. The family has been home together for six months. The parents haven't finished a conversation in weeks.
 
-Run the floor plan at the same size as the photograph of the fishing trip.
+Let the couple recognize a friend in the old fishing photograph as they clear a space for the interview.
 
 ### 2033 | Please stop bringing soup
 
@@ -112,7 +112,7 @@ One application for a renewal includes a photograph of the menu. The four friend
 
 The reply gives them the shelf number and asks them to put a rubber band around the box.
 
-Place the reply before the [closing sequence](../../creative/ending.md). Leave the people in the park unidentified.
+Decide whether anyone from the card game belongs in the [last scene](../../creative/ending.md) once we know the ensemble.
 
 ## What to check as the threads come together
 

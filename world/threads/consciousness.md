@@ -1,6 +1,6 @@
 # Consciousness, philosophy and religion
 
-**Proposal for review.** In December 2036, one jurisdiction recognizes a small set of civil rights that an artificial intelligence can exercise in its own name. Whether any machine has ever felt anything remains open. Let the disagreement outlive the archive.
+**Proposal for review.** In December 2036, one jurisdiction recognizes a small set of civil rights that an artificial intelligence can exercise in its own name. Whether any machine has ever felt anything remains open. Let the disagreement outlive the novel.
 
 The dates, community, cases and law below are working fiction. The [premise](../premise.md) and [ending](../../creative/ending.md) stand.
 
@@ -14,7 +14,7 @@ In [Thich Nhat Hanh's teaching on interbeing](https://plumvillage.org/gems/event
 
 Neither source speaks for our fictional communities. Keep the invented dialogue out of real teachers' mouths.
 
-## The decade in documents
+## Possible scenes and background events
 
 ### 2026 | Housekeeping
 
@@ -88,7 +88,7 @@ The vendor announces a retirement date for the old captioning service. The group
 
 The vendor delivers the file. The court dismisses the group's claim as resolved. The clerk returns the second petition because the clinic has named a client the court cannot recognize.
 
-Print the returned cover sheet. Leave enough room to read the handwritten instruction to enter the account holder's name instead.
+A clinic volunteer turns over the returned cover sheet. The clerk has written a request to enter the account holder's name instead.
 
 ### December 2036 | The second petition
 
@@ -110,7 +110,7 @@ The court orders the vendor to preserve the disputed state under seal for thirty
 
 Use the same cover sheet as last year. In the space where the clerk wrote the correction there is now a filing stamp.
 
-Place it before the [closing sequence](../../creative/ending.md). The hearing falls in January, beyond the archive.
+The hearing falls in January, beyond the last chapter.
 
 ## What the draft still owes the reader
 

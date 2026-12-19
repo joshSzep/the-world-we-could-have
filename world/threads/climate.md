@@ -12,7 +12,7 @@ Keep both lost property lists.
 - [WHO Europe's 2026 guidance on heat](https://www.who.int/europe/publications/i/item/9789289062930) treats preparation, protection and the response of health services as parts of the same job. Before choosing a city, look up its own warning system, housing, summer calendar and history of hot nights.
 - The [opening research on food](../../research/baseline-2026.md#11-climate-and-food--an-improving-average) asks what happens when two regions that insure one another lose a harvest together. Let both have a valid claim on the same grain.
 
-## The decade in documents
+## Possible scenes and background events
 
 ### December 2026 | Items left at the library
 
@@ -76,7 +76,7 @@ The [war and debt crisis](geopolitics.md) have already made replacement cargo ha
 
 For a provisional test, each district needs 100 tonnes of grain a week. One can supply 70 and the other 40. A shared reserve holds 180 tonnes. At a combined shortfall of 90 tonnes a week, the reserve buys fourteen days before losses. The first replacement ship is due at the end of day nineteen.
 
-The two districts draw 30 and 60 tonnes a week respectively. The inland district contributed more to the reserve and gets less back. Publish the losing side's motion to withdraw. Follow the five days before the ship arrives in the school menus, the price of flour and the [clinic register](medicine.md). The grain that comes off the ship still has to be milled.
+The two districts draw 30 and 60 tonnes a week respectively. The inland district contributed more to the reserve and gets less back. Who moves to withdraw, and who has to live with the result? Follow the five days before the ship arrives in the school menus, the price of flour and the [clinic register](medicine.md). The grain that comes off the ship still has to be milled.
 
 ### 2034 | The miller's copy
 
@@ -112,7 +112,7 @@ The branch posts a photograph of a bicycle helmet, a pair of swimming goggles an
 
 The librarian replies that they can have it tonight. The people staying over would like to play.
 
-Place the exchange before the [closing sequence](../../creative/ending.md). Leave the weather in the park unremarkable.
+Keep the summer library in its own city. In Los Angeles, leave the weather in the [park](../../creative/ending.md) unremarkable.
 
 ## What still has to work in a bad year
 

@@ -12,7 +12,7 @@ It can open an inquiry on its own initiative, decide which competing public need
 
 The interesting ballot is the one held after people have seen it make a bad decision.
 
-## The decade in documents
+## Possible scenes and background events
 
 ### 2026 | Any other business
 
@@ -54,7 +54,7 @@ A winter storm leaves two districts with lawful claims on the remaining reserve.
 
 A citizens' assembly drawn by lot proposes abolishing the committee. Its majority report would give the AI a two-year term to weigh urgency, past neglect and the cost of delay. The authors refuse to prescribe how much one consideration should count against another.
 
-Print the minority report alongside it. The daughter who brought the dispatch recording signs it. She wants to know who will come to her town to defend the next refusal.
+The daughter who brought the dispatch recording signs the minority report. She wants to know who will come to her town to defend the next refusal.
 
 ### 2032 | The election
 
@@ -72,7 +72,7 @@ The AI opens a competing application on behalf of inland districts that have sto
 
 This is the meeting from the opening. The mayor asks the clerk to put her objection in the minutes. She is right about the berth. A crane fails eleven days later. A ship carrying flour waits offshore.
 
-Give the mayor the harbor log. Give the inland paper the motel register with the names covered. Leave both in the archive.
+Give the mayor the harbor log. Give the inland paper the motel register with the names covered. Both accounts can be accurate.
 
 ### 2034 | An appeal in person
 
@@ -102,7 +102,7 @@ At the first desk the [family from the housing plant](economics.md) is told ther
 
 The next morning the AI opens an inquiry into the shortage. Its notice invites evidence from anyone turned away overnight. One submission is a taxi receipt.
 
-Place the notice before the [closing sequence](../../creative/ending.md).
+Decide who kept the taxi receipt and why.
 
 ## Limits to settle before publication
 

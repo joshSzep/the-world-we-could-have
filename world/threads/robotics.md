@@ -1,6 +1,6 @@
 # Robotics and manufacturing
 
-**Proposal for review.** The opening evidence is real. All subsequent events, figures and artifacts are working fiction. Keep the [agreed destination](../premise.md), [economic tests](../assumptions.md) and [AI timeline](artificial-intelligence.md) in view.
+**Proposal for review.** The opening evidence is real. All subsequent events, figures and examples are working fiction. Keep the [agreed destination](../premise.md), [economic tests](../assumptions.md) and [AI timeline](artificial-intelligence.md) in view.
 
 A block of apartments gets a robot before anyone in it can afford one. For the first year the machine never leaves the laundry room.
 
@@ -69,7 +69,7 @@ For scale, [IEA](https://www.iea.org/reports/global-ev-outlook-2026/electric-veh
 
 At just ten minutes of remote rescue per machine each week, the smaller fleet still consumes about 17 million human hours weekly. Find those workers before declaring a factory empty.
 
-## The decade in documents
+## Possible scenes and background events
 
 ### 2026 | A demonstration with a floor plan
 
@@ -81,7 +81,7 @@ A retailer offers a premium home machine. Its service agreement permits remote a
 
 ### 2028 | The price of a crate
 
-A growers' cooperative standardizes reusable crates. Machines can now follow fruit from packing shed to cold store without handling each piece twice. Bruising falls. Small farms face a deposit they cannot afford. Print the minutes of the vote to finance a shared pool. Leave delicate picking stubbornly seasonal.
+A growers' cooperative standardizes reusable crates. Machines can now follow fruit from packing shed to cold store without handling each piece twice. Bruising falls. Small farms face a deposit they cannot afford. Follow a grower trying to win the vote to finance a shared pool. Leave delicate picking stubbornly seasonal.
 
 ### 2029 | A laundry room in a tender notice
 
@@ -123,7 +123,7 @@ A disability-led testing group publishes the first useful buying guide. One colu
 
 Carry over the [AI thread's motor trial](artificial-intelligence.md). The controller saves electricity on a clean bench. Under a variable load in a hot, dusty mill, the cooling margin disappears and the drive repeatedly slows itself down. The factory reverts to the old settings. A replacement filter and a less aggressive control policy spend another season in field tests.
 
-Publish the maintenance log long after the discovery has vanished from the technology pages.
+Let a mechanic find the entry in the maintenance log long after the discovery has vanished from the technology pages.
 
 ### 2034 | The right to keep an old machine
 
@@ -151,7 +151,7 @@ Changing a fitted sheet around someone who cannot leave the bed still takes judg
 
 On the rota for Monday, December 22, a worker declines an extra shift. The relief worker was already on the clock. The appointment time stays the same.
 
-Place the rota before the closing sequence. Leave the afternoon to the photograph.
+The settled rota makes the [Monday afternoon in the park](../../creative/ending.md) possible. Follow the worker who can finally make plans.
 
 ## Continuity decisions
 

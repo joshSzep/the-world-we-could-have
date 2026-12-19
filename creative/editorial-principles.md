@@ -1,28 +1,32 @@
 # Editorial principles
 
-## Give every document a reason to exist
+## Give each person a private life
 
-Who made it, for whom, and why today? A recall notice needs a model number. A union ballot needs a deadline. A sermon needs a congregation. If a piece exists only to explain the future to someone in 2026, find a better source.
+A character should be interesting on a day when the technology works exactly as advertised. Know what makes them laugh, which friend they avoid calling and what they would hate to have someone notice about their apartment. Distribute personal influences across the ensemble. Give each person an imagination and a history of their own.
 
-## Keep two records
+## Write for adults
 
-The private chronology records what happened. The published archive records what people believed, feared, concealed or misunderstood. An honest reporter can get the story wrong. A company can publish accurate numbers and leave out the denominator that matters. Keep enough evidence elsewhere for the reader to notice.
+Profanity, sex, addiction, infidelity, suicide, violence and moral ambiguity are available when the story calls for them. Follow the consequences into ordinary life. A protagonist can die. No death is required to prove how serious the crisis was. Preserve humor, desire and bad taste even in the hardest years.
 
-## Edit the space between pieces
+## Stay close to what someone can know
 
-Try placing a record harvest beside a school's appeal for lunch money. Then take out the sentence explaining the irony. Check whether both documents still make sense to their original audiences. This pairing is an exercise, not a scheduled event.
+The private chronology records what happened. A character can be wrong, a company can tell a selective truth and an honest reporter can miss the point. Track when each fact becomes knowable. A cabinet discussion in 2033 may reach Los Angeles through an inquiry in 2035. A person waiting for news that night has only a phone and the last thing somebody told them.
 
-## Follow consequences across borders
+## Put the world in the room
 
-When a technology travels, look for the local publication that would cover its arrival. Let discoveries, policy experiments and criticism originate in many places. Preserve differences in language, humor, units and political assumptions. Identify translations. Research the place before borrowing its voice.
+A bill belongs in a scene when someone hides it, translates it or decides which part to pay. A scientific result matters differently to the researcher, the patient and the relative who has to drive. Background notes contain possible notices, photographs and headlines. Use them when they change what a character does next.
 
-## Make room for ordinary days
+## Respect the distance between places
 
-A crossword clue can tell us when a technical term entered common speech. An apology for late deliveries can tell us what people now take for granted. Leave room for pleasure, boredom and bad taste.
+Check routes, travel times, work schedules, housing costs and local institutions for the year in question. Give people outside Los Angeles agency. An overseas relative can have a plan the protagonist knows nothing about. Let the consequences of that plan reach home.
 
-## Check before publication
+## Let people disagree
 
-- Can the source know this yet? Does it have a reason to care?
-- Do dates, quantities and dependencies agree with the private chronology? Is any discrepancy deliberate?
-- Is the fictional framing clear to someone arriving through a direct link?
-- What can we cut and still trust the reader to discover?
+Explore interdependence, impermanence, compassion and attachment through choices. Two people in the same meditation group can come to opposite conclusions. A wealthy character can be generous and frightened of becoming unimportant. No one owes the reader a verdict on the [ultimatum](../world/ultimatum.md).
+
+## Before keeping a scene
+
+- Whose experience shapes the language? What do they want before the scene begins?
+- What changes between people? What will someone have to do about it?
+- Does the scene agree with the dates, obligations and physical limits in the [world notes](../world/premise.md)?
+- Which explanation can we cut because the reader has already understood?

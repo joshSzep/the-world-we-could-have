@@ -11,7 +11,7 @@ Keep two appointments in view. One is a research visit ten years from now. The o
 - [A review of aging biomarkers](https://pubmed.ncbi.nlm.nih.gov/38355974/) lays out the work of validating a measurement against outcomes people care about. Every time a clinic advertises years taken off a patient's biological age, look for a second record of what the patient can do.
 - The [opening research](../../research/baseline-2026.md#5-medicine--the-route-to-a-bed) follows a sickle cell treatment through a specialist facility. Keep the travel allowance in the story. A vacant bed can be six hundred miles away.
 
-## The decade in documents
+## Possible scenes and background events
 
 ### 2026 | Permission to get in touch
 
@@ -23,7 +23,7 @@ Keep this fictional clinic separate from the real trial above. We will need its 
 
 An [AI research team](artificial-intelligence.md) publishes the time it took to go from a disease target to a promising compound. The lab manager advertises a second shift to clear the backlog of compounds waiting for independent testing. By winter the lab can repeat a year's worth of experiments in a few weeks.
 
-The hospital starts a long trial of combinations drawn from medicines with years of safety records. The first participant's follow-up calendar runs well past the last date in the archive.
+The hospital starts a long trial of combinations drawn from medicines with years of safety records. The first participant's follow-up calendar runs well past the end of the novel.
 
 ### 2028 | Who answers at night?
 
@@ -59,7 +59,7 @@ A municipal buyer asks what it would cost to offer the regimen through neighborh
 
 ### 2033 | The refrigerator
 
-A transplant center reports that an experimental repair technique has restored enough function in some donated kidneys for surgeons to use organs they would once have declined. Its waiting list has shortened. Publish the number transplanted beside the number who died or became too ill to stay on the list.
+A transplant center reports that an experimental repair technique has restored enough function in some donated kidneys for surgeons to use organs they would once have declined. Its waiting list has shortened. Have someone check how many patients received organs and how many died or became too ill to stay on the list.
 
 In the [port city](economics.md), the children's clinic borrows refrigerator space from a grocer during a power interruption. The insulin stays cold. The next shipment never clears the dock. A pharmacist's stock book gives the date of the last vial dispensed. A later inquiry has to reconstruct how many people went without it.
 
@@ -97,7 +97,7 @@ Under the proposed agreement, the receiving service has to honor the care plan w
 
 The family's copy of the booking used to say "Please ensure a responsible adult is present." On the new copy that instruction applies only to visits the patient has asked a relative to attend.
 
-Let the rota in the robotics thread confirm who covered Monday morning. Leave the afternoon to the [closing sequence](../../creative/ending.md).
+Track who covered Monday morning against the robotics thread. What does the relative do with the time before the [final scene](../../creative/ending.md)?
 
 ## Decisions still open
 

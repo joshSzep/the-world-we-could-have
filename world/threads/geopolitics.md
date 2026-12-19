@@ -14,7 +14,7 @@ One power has grain, fuel and a government willing to insure ships when private 
 
 Give the coastal states time to learn what they can ask for together.
 
-## The decade in documents
+## Possible scenes and background events
 
 ### 2026 | People meeting the boat
 
@@ -70,9 +70,9 @@ A harbor in a neighboring state posts the signed sheet. The ferry diverted there
 
 At the height of the crisis one cabinet considers authorizing nuclear use. The head of government defers the decision until the next briefing. The other side is preparing for the possibility that it has already been taken. Nobody in either room knows how close the other came.
 
-**What the archive can establish later.** Release the cabinet agenda during a 2035 inquiry. A surviving minister says the discussion lasted four minutes. A parliamentary transcript records the question put to him three times. How long was it until the next briefing? Keep the second government's record sealed unless we give somebody a credible reason to release it.
+**What the characters can learn later.** Release the cabinet agenda during a 2035 inquiry. A surviving minister says the discussion lasted four minutes. A parliamentary transcript records the question put to him three times. How long was it until the next briefing? Keep the second government's record sealed unless we give somebody a credible reason to release it.
 
-The ferry arrived. Other ships did go down. Print the repair yard's revised seniority list after the ceasefire.
+The ferry arrived. Other ships did go down. Let a worker look for a familiar name on the yard's revised seniority list after the ceasefire.
 
 ### 2034 | The first refusal
 
@@ -102,7 +102,7 @@ In December the receiving district's signature is enough to release an advance. 
 
 The ferry route has a new operator. On the arrivals page somebody has finally updated the map.
 
-Place the page before the [closing sequence](../../creative/ending.md).
+Who still checks the arrivals page out of habit after the war?
 
 ## What could still break the agreement?
 

@@ -16,7 +16,7 @@ Let some industries grow and some fortunes survive. Let other firms with perfect
 
 ### Count the missing hours
 
-One possible check on the scale, for a hard-hit industrial district. Use a fixed population of 100 working-age adults for the arithmetic. The archive will need separate accounts of migration, informal work and unpaid care. These figures are invented and local.
+One possible check on the scale, for a hard-hit industrial district. Use a fixed population of 100 working-age adults for the arithmetic. The novel will need separate accounts of migration, informal work and unpaid care. These figures are invented and local.
 
 | Year | Employed | Available and seeking work | Outside the labor force | Average weekly hours per employed person | Total paid hours |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -29,7 +29,7 @@ The local unemployment rate falls from 43% in 2033 to 35% in 2035. The district 
 
 Ask everyone who stopped looking what happened. One person gave up after the last employer left. Another would take a shift tomorrow if someone could sit with her father. A third has secure housing for the first time and wants a year to study. We need all three answers before calling the decline a recovery.
 
-## The decade in documents
+## Possible scenes and background events
 
 ### 2026 | A route map
 
@@ -77,7 +77,7 @@ Elsewhere, a missed sovereign debt payment interrupts grain imports. A dockworke
 
 In a third country, police fire on a crowd outside a closed benefits office. A general strike brings down the cabinet. The successor government pays the security services first. Months later a public inquiry is still taking evidence from families trying to establish who died in custody.
 
-Keep these places distinct. Choose and research their settings before drafting the public documents. Allow the losses to stand. Nobody in the inquiry room knows how the decade ends.
+Keep these places distinct. Choose and research their settings before drafting scenes. Allow the losses to stand. Nobody in the inquiry room knows how the decade ends.
 
 ### 2034 | What the city bought
 
@@ -101,11 +101,11 @@ Until December a household that crosses a border can lose its place in both syst
 
 Under the proposed settlement the receiving district must provide essentials immediately. A common fund advances the cost and pursues the dispute itself. A household can appeal a refusal in person. An emergency order can put the family in a room that night. The first desk has no rooms left. A night clerk uses the emergency order to book a room in the next district and charge the ride to the fund. The taxi receipt bears the same case number as the appeal.
 
-Follow this household from the housing plant into the apartment in the [electricity statement](energy.md). The home visit is booked. School enrollment and [computing access](artificial-intelligence.md) survive the move. The reimbursement case is still open when the archive ends.
+Follow this household from the housing plant into the apartment in the [electricity statement](energy.md). The home visit is booked. School enrollment and [computing access](artificial-intelligence.md) survive the move. The reimbursement case is still open when the novel ends.
 
 Return once to the school route. The stop is still outside the building. A parent wants it moved two blocks because the crossing has got worse.
 
-Leave room between the minutes and the [closing sequence](../../creative/ending.md).
+Let the parent have an ordinary argument about the crossing before the [last afternoon](../../creative/ending.md).
 
 ## Before fixing the history
 

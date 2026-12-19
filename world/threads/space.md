@@ -1,6 +1,6 @@
 # Space and fundamental science
 
-**Proposal for review.** December 2036 arrives without a permanent settlement on the Moon or a human landing on Mars. Whether the decade has produced a fundamental discovery depends on which physicist you ask. The people, observations, findings and documents below are provisional fiction.
+**Proposal for review.** December 2036 arrives without a permanent settlement on the Moon or a human landing on Mars. Whether the decade has produced a fundamental discovery depends on which physicist you ask. The people, observations, findings and scene ideas below are provisional fiction.
 
 A public observatory lends telescopes through the library. The case contains a laminated card showing how to find the Moon, a spare battery and a slip of paper headed "What did you see?"
 
@@ -8,7 +8,7 @@ Somebody has added a second question in pencil. "Who did you show?"
 
 ## The question in the old sky
 
-Start with the [opening research on Euclid](../../research/baseline-2026.md#12-space-and-science--an-observation-outlives-its-observer). An observation made at the beginning of the archive can spend years waiting for somebody to ask a better question.
+Start with the [opening research on Euclid](../../research/baseline-2026.md#12-space-and-science--an-observation-outlives-its-observer). An observation made at the beginning of the novel can spend years waiting for somebody to ask a better question.
 
 There is a real precedent for the kind of test we need. The [VIPERS collaboration](https://arxiv.org/abs/1612.05647) combined measurements of galaxy clustering in redshift space with weak gravitational lensing to study gravity. Keep the result we invent below separate from the findings of any real survey.
 
@@ -18,7 +18,7 @@ In our draft, a system trained to find places where predictions fail spots a pec
 
 Keep three possibilities alive. We have misunderstood something about the observations. We have misunderstood how visible galaxies trace the matter around them. We have misunderstood gravity.
 
-## The decade in documents
+## Possible scenes and background events
 
 ### December 2026 | Overdue
 
@@ -38,7 +38,7 @@ A student asks whether the class can keep the rejected images. Storage is the sm
 
 A robotic mission sends home a panorama. A newspaper offers a foldout for the cost of postage. The picture is too wide for the press, so the production editor puts a narrow strip of the horizon on the back.
 
-Print the letters from people who ordered a second copy so they could hang the whole thing on the wall.
+A reader orders a second copy to hang the whole thing on the wall.
 
 A reporter asks the mission team when someone will stand there. A wheel engineer gives the date when the afternoon light should be right for another photograph.
 
@@ -92,7 +92,7 @@ The first night is cloudy.
 
 The independent survey finds an excess in the predicted direction and on roughly the predicted scales. The effect is smaller than the original team expected. One of the comparison ranges that should have been quiet shows a weaker version of it too.
 
-Publish the 2031 prediction beside the new figure. Use the same axes. The collaboration releases its promised statement withdrawing the original quantitative claim. That afternoon it applies for more time.
+Have a researcher compare the 2031 prediction with the new figure. Use the same axes. The collaboration releases its promised statement withdrawing the original quantitative claim. That afternoon it applies for more time.
 
 A skeptical team finds that the two catalogs, built independently, used simulations from the same family to estimate how often overlapping galaxies get missed. The old college folder comes out again. This time the instructors get paid.
 
@@ -114,7 +114,7 @@ A borrower returns number four with a note about the Moon. He had set the telesc
 
 Under "Who did you show?" he has written "I only knew two of them when we started."
 
-Place the slip before the [closing sequence](../../creative/ending.md). Keep the last photograph in daylight.
+Let the courtyard encounter stand on its own. The [novel ends](../../creative/ending.md) in daylight.
 
 ## Before committing to the discovery
 
