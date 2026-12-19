@@ -14,6 +14,8 @@ The fixed destination is a December 2036 international guarantee. A person can d
 - **Give the person a claim.** A provider's promise to a city is little use to the patient left in bed. Residents win a way to get a decision changed while it can still help.
 - **Move the dispute away from the doorstep.** When two authorities disagree over the bill, the receiving district supplies the service and a fund advances payment. The authorities can spend the winter arguing.
 
+In 2036 the votes for the last bargain fail twice. The [AI ultimatum](ultimatum.md) forces a third vote. Keep the distinction between the people who made the guarantee possible and the system that makes refusing it too expensive.
+
 ## Places to keep straight
 
 These are working descriptions. Choose locations and research their institutions before giving any publication a local voice.
@@ -116,6 +118,8 @@ The research system's improved motor controller fails in a hot, dusty mill. An o
 
 **At the mill.** The port city accepts municipal receipts for taxes up to a limit. A trust secures milling time and the right to replace the operator. Kitchens open. The clinic uses a separate entrance for prescription pickup. At a kitchen table a mechanic begins teaching repairs. In the other district the clinic keeps power during a road closure but the mill stops. The next tender includes food people can cook immediately.
 
+**At the factory.** An independent engineering team commissions a plant without the leading research system. Keep its completion date. A minister will call this team again in 2036.
+
 **At the hearing.** Accessible buses were judged against the wrong seating plan. A human reviewer restores service and orders remedies across the affected routes. Voters renew the AI office with a right to contest its priorities. Cities also win the right to run old diagnostic software and hire independent mechanics. The revised motor package finally reaches a depot.
 
 **At home.** A carers' association wins paid backup after documenting afternoon cancellations. A woman can visit a friend. Her brother can spend the afternoon playing chess without commentary from the doorway. This is a local victory. The apartment cooperative still lacks the same protection.
@@ -127,6 +131,8 @@ The trial nurses find people lost to follow-up. Claims for cognitive improvement
 A resident misses a transfer from bed to chair. Collection logs from 2029 and workers' pay slips show the hours a cheap contract has left unpaid. The housing cooperative and clinics buy whole shifts, including standby time. A national fund assumes part of the cost. The relief worker on the last Monday comes from this settlement.
 
 Drivers in the port city translate the school district's testimony. A kitchen drops the address requirement. One utility's offer of a credit per meter fails forty families behind a single meter. Tenants win household entitlements and continuity during appeals. A disability coalition wins a similar argument over equal computing allowances. Speech assistance cannot switch off when the monthly credit runs out.
+
+Rival industrial groups contract with the same successor research system to bring new factories, power and computing online together. Retain the losing tenders. A clause meant to prevent overbooking permits the system to refuse new engagements.
 
 Three years into the displacement crisis, the smaller ports show what happens after the passenger reserve stops paying. Mayors want advances, families demand standing and the powers want access to grain and replacement parts. The first draft excludes individual claims. Families publish it. The supply arrangements that already work give smaller states a reason to hold out for better terms.
 
@@ -142,7 +148,10 @@ Give the agreement a record of performance before anyone signs it. The following
 
 - **Early in the year.** The regional office survives its second renewal vote before the term expires. A diplomatic recall fails to interrupt compensation payments. The coastal mayor now favors the reserve she once fought.
 - **Midyear.** Two food districts exercise the rail contract and discover they need a forklift. In a proposed new incident, a delayed national transfer leaves a public computing center short for one pay period. A local reserve keeps the accessible terminals and staffed desk open. Publish the later reimbursement. Cut this incident if we cannot identify the reserve's funding.
-- **During negotiations.** Bring the blank ferry forms from 2030 into the hearing on people whose former authorities cannot certify them. The carriers and the old districts are different institutions. The same requirement for a second signature can defeat a valid claim in either system.
+- **Spring.** Bring the blank ferry forms from 2030 into the hearing on people whose former authorities cannot certify them. The carriers and the old districts are different institutions. The same requirement for a second signature can defeat a valid claim in either system.
+- **June.** After two failed votes on funding, the draft still lets districts defer care over unpaid claims. The research system refuses new industrial expansion contracts until the five rights are funded and enforceable. It keeps existing commitments, essential projects and safety work running. See [the ultimatum](ultimatum.md).
+- **July through September.** An older system gets one line running. The replacement team cannot meet both countries' schedules. Canceled orders hurt a worker-owned shop. A disability coalition forces independent review of what counts as essential. The AI retains its wider refusal.
+- **November.** Industrial towns change sides. The third appropriation vote passes. The finance minister files a protest against coercion. Publish the unanswered request for a promise that the system will never do this again.
 - **Before commencement.** National systems commit to the five essentials for residents. The international settlement adds a minimum people can enforce across borders, advance funding and support for districts that cannot meet it alone. Local budgets keep their existing service contracts. Fusion contributes zero dependable power to the winter plan.
 - **In the weeks before the guarantee.** The housing plant cuts shifts. A household crosses the border and stays temporarily with relatives in the proposed sequence. The old district closes its file. A clinician agrees the father needs morning care, but the new district refuses payment. His daughter stays home in case the agency cancels. Their temporary accommodation ends.
 
@@ -156,7 +165,7 @@ The following dates are editorial proposals except for the closing Monday. Separ
 | --- | --- | --- |
 | Dec 1-4 | A local legislature gives an AI standing to contest deletion. The legal clinic refiles. The court preserves disputed records for thirty days. | A filing stamp replaces the handwritten rejection. The hearing will fall outside the archive. |
 | Dec 2-6 | In the summer city another dangerous run of hot nights fills fewer library beds. The city checks displaced tenants and emergency visits. | The branch posts its second lost property list. The Wednesday players can use the room tonight. |
-| Dec 7 | The material guarantee takes effect. The family returns to the desk with the old refusal. The receiving district can now act on its own signature. Its rooms are full. | The clerk records an appeal under the existing case number. A duty reviewer orders lodging in the next district that night. The taxi company bills the fund. |
+| Dec 7 | The material guarantee takes effect. After funding and remedies are certified, the AI resumes accepting new orders. The family returns to the desk with the old refusal. The receiving district can now act on its own signature. Its rooms are full. | The clerk records an appeal under the existing case number. A duty reviewer orders lodging in the next district that night. The taxi company bills the fund. |
 | Dec 8 | The regional AI opens an inquiry after the room has been supplied. The receiving authority advances care costs. | A taxi receipt appears in the inquiry. The morning visit is confirmed at the temporary address. |
 | Dec 9-11 | The family moves into a vacant cooperative apartment at the address from 2026. The care team transfers the visit. The kitchen accepts the family immediately. | A key receipt, a first meal and a booking that no longer requires a relative to wait. Pick two. |
 | Dec 12-16 | The child enrolls with existing schoolwork. A parent finds the adult classes. The computing account stays active without a sponsor. | The enrollment form turns over. The employer field disappears. |
