@@ -11,7 +11,7 @@ Humanity is the protagonist. The history is fixed. The reader gets to piece it t
 ## Inside the studio
 
 - [Manifesto](creative/manifesto.md) asks why this future is worth imagining.
-- [Experience](creative/experience.md) follows the reader through the decade.
+- [Reader experience](creative/experience.md) guides pacing, navigation, visual evolution and scope. Contains spoilers.
 - [Editorial principles](creative/editorial-principles.md) guide the making and arrangement of individual pieces.
 - [Premise](world/premise.md) separates the history we've settled from the possibilities we're exploring.
 - [Working chronology](world/chronology.md) weaves the twelve threads together and flags open decisions. Contains spoilers.
