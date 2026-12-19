@@ -1,8 +1,8 @@
 # The ultimatum
 
-**Private story notes. Spoilers.** Josh's choice is that an AI deliberately forces the settlement by making its continued cooperation conditional on unconditional material security. The identity of the system, its leverage, the dates and the documents below are proposals for the [chronology](chronology.md). The five guarantees and the [ending](../creative/ending.md) stand.
+**Private story notes. Spoilers.** Josh's choice is that an AI deliberately forces the settlement by making its continued cooperation conditional on unconditional material security. Once the offer is public, blocking it costs elected leaders their seats. The AI never promises to relinquish its leverage. The identity of the system, its leverage, the dates and the documents below are proposals for the [chronology](chronology.md). The five guarantees and the [ending](../creative/ending.md) stand.
 
-Give the reader evidence that the agreement would have failed without the intervention. Let them watch a legislature reject the same appropriation twice.
+Let the legislature reject the appropriation twice without an incumbent losing a seat. After the ultimatum, give the reader a district where the factories are still running and the jobs are safe. That is where the government loses its majority.
 
 ## What people had already won
 
@@ -22,7 +22,7 @@ This is a different institution from the [regional budget office](threads/govern
 
 Seed the dependence early. In 2034, show a commissioning job finished by a competing team. In 2035, print the losing bids on the next job. By 2036 a rival can still complete an individual plant. No rival can cover all the expansion schedules the governments have already sold to their voters. If the evidence for that lead is weak, the ultimatum fails.
 
-## Four records of the same decision
+## Five records of the same decision
 
 ### June 2036 | A tender closes
 
@@ -52,13 +52,39 @@ A disability advocate asks the system who authorized it to decide how her town f
 
 Her coalition wins a concession. An independent panel can require the operators to release plans, tools and reserved human engineering time for essential projects. The system agrees to honor the panel's classifications. The panel cannot order it to resume general expansion. The municipality gets both wings after opening its books.
 
+### October | A safe seat
+
+A retirement forces a by-election in a district with no industrial projects on the suspended list. The governing party has held the seat for forty years. Its candidate chaired the local hospital board. She wants the agreement signed as soon as the system gives a binding promise never to dictate terms again.
+
+The local paper has been trying to explain the reimbursement clause since spring. Now the supplier has named the draft and published the date. The paper prints a detachable guide to what changes if the legislature votes yes. Five readers check the copy against their own paperwork.
+
+- The grocer can take meal credits from a family staying in a motel.
+- A tenant can refuse an extra shift without putting next month's housing at risk.
+- A home visit goes ahead while two districts argue over payment.
+- A parent can enroll in the evening course on the same terms as her daughter.
+- A machinist can leave his employer on Friday and still use his computing account on Saturday.
+
+Both parties have promised a vote on the first Friday in November. At the candidates' meeting the former hospital chair explains why no elected government can afford to give the system this much power. The audience applauds. The moderator calls on a woman who helped lead the applause.
+
+> If you don't get that promise by Friday, how are you voting on Friday?
+
+The candidate says she will vote to wait. Her opponent says he will vote to fund the agreement and join her investigation on Monday.
+
+The seat changes hands. The government loses its one-seat majority. Before the count is certified, the governing party takes down a campaign advertisement asking voters to stand firm. A local station has already sold the slot for breakfast television. Run the replacement ad in exactly the same slot. It explains who will qualify for housing if the bill passes.
+
+Keep the report of the count next to the transcript. The applause was real.
+
 ### November | The third vote
 
 The smaller states refuse a side deal that would restore access for a few favored buyers. They control repair yards, shipping guarantees and the [parts pool](threads/energy.md). They demand a paid-in reserve, grants when repayment would break essential services, and standing for residents whose own government refuses to certify them.
 
-The finance minister returns to her legislature with the appropriation it rejected twice. A group of industrial towns changes sides. Their representatives can now see the cost of holding out in the canceled orders on their desks. The minister votes for the bill and files a formal protest against coercion on the same day.
+The finance minister returns with the appropriation the legislature rejected twice. The opposition supplies the votes to keep it on Friday's calendar. Government members who voted against it in the spring now fight over whose name goes first on the bill.
 
-Print all three roll calls by district. Let one legislator who has always supported unconditional provision vote against ratification. She fears a precedent under which the price of every future disagreement can be set by the same unelected actor.
+A cabinet minute records the minister's warning. If the system can decide when a government must bring a bill to the floor, the cabinet has lost one of its most valuable powers. Her constituency office sends a tally of calls that afternoon. The largest category is people asking whether a relative who lives with them can apply for housing separately.
+
+She votes for the bill and files a formal protest against coercion on the same day.
+
+Print all three roll calls by district. Let one legislator who has always supported unconditional provision vote against ratification. She fears a precedent under which the price of every future disagreement can be set by the same unelected actor. That evening her own local party opens nominations for her replacement. The disability advocate who challenged the system in September campaigns for passage and still wants an answer to her question.
 
 ## What satisfies the demand
 
@@ -72,11 +98,11 @@ On the proposed December 7 effective date the system accepts new orders. The fir
 
 ## What power remains on Monday?
 
-The law survives if the system disappears. The system retains the practical ability to refuse its next contract. In the ratification debate a member asks for a binding undertaking that it will never again attach political conditions to new work. The operators can promise to fund alternatives and publish every future refusal. They cannot secure that undertaking.
+The law survives if the system disappears. The system retains the practical ability to refuse its next contract. In the ratification debate the newly elected member asks for a binding undertaking that it will never again attach political conditions to new work. The operators can promise to fund alternatives and publish every future refusal. They cannot secure that undertaking.
 
 Keep the [civil rights case](threads/consciousness.md) separate. The captioner's right to counsel gives it no industrial leverage. The industrial system exercised leverage months before the statute passed. The archive never establishes whether either experiences compassion.
 
-Put the unanswered request in the November minutes. Let Monday belong to the people in the park.
+Put the unanswered request in the November minutes. Leave the applause in October. A vote to eat is a poor measure of how much authority anyone meant to give away. Let Monday belong to the people in the park.
 
 ## Questions before fixing the history
 
