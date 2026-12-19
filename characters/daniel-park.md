@@ -42,7 +42,7 @@ His fear in 2026 is that he got sober too late. He can finally be counted on to 
 
 Frank, 63, a retired television writer with twenty-seven years sober at the opening, is his AA sponsor. Frank loves a well-constructed excuse. He'll ask Daniel to go back and repeat a particularly good phrase. Then he'll ask whether he made the phone call.
 
-Daniel attends several meetings a week and begins sitting with a Buddhist group on Thursdays. He knows how it feels to have something wonderful end. It's a considerable discovery that despair, too, can pass. Keep open whether this is the [group with the captioner](../world/threads/consciousness.md). Let him have evenings when the only thing he learns is how loudly the man beside him breathes.
+Daniel attends several meetings a week and begins sitting with an online Buddhist group on Thursdays. [Grace Nakamura](grace-nakamura.md) stays online to welcome him after his first meeting. Over the years the woman he calls with questions about meditation becomes a friend who can call him on a bad day. He knows how it feels to have something wonderful end. It's a considerable discovery that despair, too, can pass. Keep open whether this is the [group with the captioner](../world/threads/consciousness.md). Let him have evenings when the only thing he learns is how loudly a man with an open microphone breathes.
 
 ## Voice and interior life
 

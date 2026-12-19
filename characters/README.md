@@ -8,6 +8,7 @@ Working notes for the novel. Spoilers throughout. The [narrative design](../crea
 | [Marcus Reed](marcus-reed.md), 46 | Culver City | To be the person his family can always count on | He needs help and has spent years making sure nobody knows it. |
 | [Daniel Park](daniel-park.md), 35 | Echo Park | To be trusted with work he loves again | He worries that he got sober too late to save his career. |
 | [Elena Vasquez](elena-vasquez.md), 38 | Los Feliz | To give people care they can count on after they leave her department | She likes being the person who takes charge, even at home. |
+| [Grace Nakamura](grace-nakamura.md), 52 | Pasadena | To choose her last class and enjoy the years that follow | She worries that people will stop coming over when they no longer need her help. |
 
 ## What holds between drafts
 
@@ -16,6 +17,8 @@ David personally interviewed Marcus. They share a genuine professional regard, o
 Keep David and Rebecca's marriage under strain, his role in developing the infrastructure behind the ultimatum and his opposition to its coercion. Keep Marcus's earlier debt separate from the later damage as financial pressure changes his relationship with poker. Both men get to be funny, generous and wrong.
 
 [Daniel and Elena](daniel-and-elena.md) meet in 2029 and marry in 2034. They stay happily together without children. Daniel remains sober throughout the decade. His possible friendship with Marcus gives the two households a connection outside Meridian.
+
+Grace welcomes Daniel to the Thursday sangha. They become friends. She meets [Peter Wallace](peter-wallace.md) in 2028 in the school garden. [Their relationship](grace-and-peter.md) begins in 2029 and continues through the loss of her teaching position in 2034 and into 2036.
 
 The detailed biographies are working fiction. New family anecdotes, physical details, lines of dialogue, corporate mechanics and possible scenes are proposals for Josh's review. Keep David's and Marcus's marriages, Marcus's recovery path and the final park gathering open.
 
