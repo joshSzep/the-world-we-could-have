@@ -6,9 +6,9 @@
 
 Start with a life each person would have led if the singularity had never happened. What did they think they would be doing in ten years? Who was counting on them? Give them a plan worth interrupting.
 
-The first cast discussion produced seven possibilities. [David and Marcus](../characters/README.md) share a history at Meridian Systems. [Daniel and Elena](../characters/daniel-and-elena.md) build a life together as the city changes around them. [Grace and Peter](../characters/grace-and-peter.md) fall in love later in life. [Marisol and Lola](../characters/marisol-and-lola.md) spend a decade becoming family. Isaiah remains an early sketch. The number of viewpoints remains open.
+Seven protagonists carry the decade. [David and Marcus](../characters/README.md) share a history at Meridian Systems. [Daniel and Elena](../characters/daniel-and-elena.md) build a life together as the city changes around them. [Grace and Peter](../characters/grace-and-peter.md) fall in love later in life. [Marisol and Lola](../characters/marisol-and-lola.md) spend a decade becoming family. [Isaiah and June](../characters/isaiah-and-june.md) build a relationship across two worlds as he discovers a purpose in marine restoration. The distribution of viewpoints remains open.
 
-| Working name | Age in 2026 | Possible starting point |
+| Protagonist | Age in 2026 | Starting point |
 | --- | ---: | --- |
 | [David Bennett](../characters/david-bennett.md) | 44 | An AI infrastructure entrepreneur in Pacific Palisades who could become a billionaire |
 | [Elena Vasquez](../characters/elena-vasquez.md) | 38 | An emergency physician in Los Feliz with a high income and considerable student debt |
@@ -16,7 +16,7 @@ The first cast discussion produced seven possibilities. [David and Marcus](../ch
 | [Grace Nakamura](../characters/grace-nakamura.md) | 52 | A fifth-grade teacher living in Pasadena who plans to spend her retirement helping in the classroom |
 | [Daniel Park](../characters/daniel-park.md) | 35 | A freelance film editor in Echo Park rebuilding his life in recovery |
 | [Marisol Reyes](../characters/marisol-reyes.md) | 29 | A hotel housekeeper living in Koreatown who helps support her family in Guadalajara and plans to start a cleaning company |
-| Isaiah | 16 | A high school student in Crenshaw preparing for a working life that may never arrive |
+| [Isaiah Brooks](../characters/isaiah-brooks.md) | 16 | A high school junior in Crenshaw trying to choose between college, the family repair shop and a dozen other futures |
 
 Before outlining chapters, map the relationships. Give some people a shared history that predates the first page. Find a reason for others to meet again after their first encounter. Leave room for two people who matter deeply to the same friend and never meet.
 

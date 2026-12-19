@@ -1,6 +1,6 @@
 # The Los Angeles ensemble
 
-Working notes for the novel. Spoilers throughout. The [narrative design](../creative/experience.md) holds the wider cast sketches. Ages here are for December 2026. The [world chronology](../world/chronology.md) governs the timing of public events.
+Working notes for the novel. Spoilers throughout. The [narrative design](../creative/experience.md) tracks the seven protagonists. Ages here are for December 2026. The [world chronology](../world/chronology.md) governs the timing of public events.
 
 | Character | Home | What they want | What they have trouble admitting |
 | --- | --- | --- | --- |
@@ -10,6 +10,7 @@ Working notes for the novel. Spoilers throughout. The [narrative design](../crea
 | [Elena Vasquez](elena-vasquez.md), 38 | Los Feliz | To give people care they can count on after they leave her department | She likes being the person who takes charge, even at home. |
 | [Grace Nakamura](grace-nakamura.md), 52 | Pasadena | To choose her last class and enjoy the years that follow | She worries that people will stop coming over when they no longer need her help. |
 | [Marisol Reyes](marisol-reyes.md), 29 | Koreatown | To get rich and have three children | She thought she was finally winning when the rules changed. |
+| [Isaiah Brooks](isaiah-brooks.md), 16 | Crenshaw | To find something he wants to spend his life doing | He can be a dependable friend online and leave his sister waiting downstairs for hours. |
 
 ## What holds between drafts
 
@@ -22,6 +23,8 @@ Keep David and Rebecca's marriage under strain, his role in developing the infra
 Grace welcomes Daniel to the Thursday sangha. They become friends. She meets [Peter Wallace](peter-wallace.md) in 2028 in the school garden. [Their relationship](grace-and-peter.md) begins in 2029 and continues through the loss of her teaching position in 2034 and into 2036.
 
 Marisol builds and loses a cleaning business. She chooses single motherhood in 2033. Sofia is born in 2035. [Lola](lola.md) becomes part of [the Reyes family](reyes-family.md). Their [shared timeline](marisol-and-lola.md) includes the first trip home to Guadalajara in twenty years and the return to Los Angeles.
+
+Isaiah works with his father for eleven months. He meets [June](june.md) in 2031 at 21. She has the means and freedom to leave. They reconcile after several weeks apart in 2035. [The Brooks family](brooks-family.md) sees Isaiah rediscover the ocean. [Isaiah and June](isaiah-and-june.md) dive together in 2036 and remain happy together across two worlds.
 
 The detailed biographies are working fiction. New family anecdotes, physical details, lines of dialogue, corporate mechanics and possible scenes are proposals for Josh's review. Keep David's and Marcus's marriages, Marcus's recovery path and the final park gathering open.
 

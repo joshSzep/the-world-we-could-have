@@ -16,7 +16,7 @@ We're developing the ensemble and the relationships that will carry the story. T
 
 - [Manifesto](creative/manifesto.md) describes the optimism we want the novel to earn.
 - [Narrative design](creative/experience.md) sets out the Los Angeles ensemble, the six movements and the choices still open.
-- [Character studies](characters/README.md) follow David Bennett, Marcus Reed, Daniel Park, Elena Vasquez, Grace Nakamura, Peter Wallace, Marisol Reyes, Lola and the Reyes family through the decade. Spoilers.
+- [Character studies](characters/README.md) follow seven protagonists through the decade, from David Bennett at Meridian Systems to Isaiah Brooks in Crenshaw, along with their families and partners. Spoilers.
 - [Editorial principles](creative/editorial-principles.md) guide character, point of view and scene work.
 - [Ending](creative/ending.md) preserves the final scene and exact closing line. Spoilers.
 
