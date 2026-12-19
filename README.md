@@ -1,5 +1,9 @@
 # The World We Could Have
 
+<p align="center">
+  <a href="creative/cover.png"><img src="creative/cover.png" width="360" alt="The World We Could Have by Joshua Szepietowski. Friends picnic under an oak overlooking Los Angeles."></a>
+</p>
+
 *An adult ensemble novel set in Los Angeles, December 2026 to December 2036.*
 
 A decade of extraordinary invention makes it possible to provide for everyone. It also puts millions of people out of work. In Los Angeles, the people building that future, losing their livelihoods to it and fighting over who gets to enjoy it keep turning up in one another's lives.
