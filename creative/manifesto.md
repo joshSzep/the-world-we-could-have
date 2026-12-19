@@ -1,6 +1,20 @@
 # Manifesto
 
+*The World We Could Have* is optimistic near-future science fiction for adults. **The technological singularity is the subject of the novel.** Seven people in Los Angeles give the reader seven ways to live through it, from December 2026 to December 2036.
+
 We want someone to close this book feeling glad to be alive at the beginning of this decade.
+
+Give them a reason to feel that excitement in the first chapter. What happens when AI can do the research that makes the next generation of AI possible? Let somebody at the table understand enough to be thrilled by the prospect and enough to wonder how much time he has left in his job.
+
+## Let the reader in on the discovery
+
+Part of the pleasure of science fiction is getting to understand a big idea. Take the time to explain how a breakthrough works. Let the reader see far enough ahead to wonder what becomes possible next, then give them the thrill of watching somebody try it.
+
+Make acceleration tangible. A robot comes off an assembly line. Later, robots help build the next assembly line. How long did the first factory take to open? How soon can the second start building a third? Follow the work until we can see what still takes time, where the power comes from and who can afford what comes off the line.
+
+Give wonder room on the page. A medical discovery can be astonishing on the day it happens, even if the person we most want it to help will wait years to find out whether it works. Let us share the exhilaration of the people who figured it out. Stay with the person waiting, too.
+
+## Live through the transition
 
 Start with a person who wants the future badly enough to spend a lifetime building it and lies awake wondering how to keep a home through the transition. Take both desires seriously. Follow the lost income all the way to the eviction notice. Remember the address when the recovery comes.
 
@@ -8,8 +22,14 @@ Los Angeles gives these lives room to collide. A shorter workweek gives one pers
 
 Let them be funny, vain, difficult and generous. Give them something to talk about besides the future. A reader who cares whether they ever get to play cards will understand what a day is worth.
 
+## Earn the optimism
+
 The title says *could*. Every gain in productive capacity opens a political question. Who owns it? Who can afford to say no to a shift? Give the people who win a better arrangement as much ingenuity as the people who build the machines. Allow them to disagree about the price long after they accept the bargain.
 
 Hope must be earned. The losses of the decade will still have happened. What changes is what the next person has to fear.
 
-By the last Monday, an ordinary afternoon should feel extraordinary.
+When revising a major turn in the story, ask what became possible, how it happened and whose choices changed. If we could lift the singularity out of the book and leave the same decade of decisions intact, we have lost the story.
+
+By the last Monday, an ordinary afternoon should feel extraordinary. When the reader looks up from the page, we want the thought to follow them into their own life.
+
+*Holy shit. I might actually get to live through this.*
