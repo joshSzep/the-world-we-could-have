@@ -1,0 +1,58 @@
+# The Los Angeles ensemble
+
+Working notes for the novel. Spoilers throughout. The [narrative design](../creative/experience.md) holds the wider cast sketches. Ages here are for December 2026. The [world chronology](../world/chronology.md) governs the timing of public events.
+
+| Character | Home | What he wants | What he has trouble admitting |
+| --- | --- | --- | --- |
+| [David Bennett](david-bennett.md), 44 | Pacific Palisades | To make it possible for everybody to live without a job | He can already do that and the idea terrifies him. |
+| [Marcus Reed](marcus-reed.md), 46 | Culver City | To be the person his family can always count on | He needs help and has spent years making sure nobody knows it. |
+
+## What holds between drafts
+
+David personally interviewed Marcus. They share a genuine professional regard, occasional lunches and a poker game at David's house. David approves the restructuring that costs Marcus his job in 2028. The same decision has radically different consequences for each man.
+
+Keep David and Rebecca's marriage under strain, his role in developing the infrastructure behind the ultimatum and his opposition to its coercion. Keep Marcus's earlier debt separate from the later damage as financial pressure changes his relationship with poker. Both men get to be funny, generous and wrong.
+
+The detailed biographies are working fiction. New family anecdotes, physical details, lines of dialogue, corporate mechanics and possible scenes are proposals for Josh's review. No divorce outcome, recovery path, death or appearance in the park is settled.
+
+## Meridian Systems
+
+Founded by David in 2018. By the opening Meridian has about 350 employees. It helps research laboratories schedule work across data centers with different power costs, hardware and delivery commitments. David's estimated $80 million net worth is largely tied up in the company. Marcus earns about $240,000 a year as a senior software engineer. Don't confuse either figure with cash on hand.
+
+**Proposed first meeting.** David gives Marcus a scheduling problem during the interview. Marcus spends most of the allotted time trying to reach the imaginary customer. The engineers on the panel want a solution. David wants to know what Marcus would ask.
+
+> "What happens if you're a day late?"
+>
+> "They lose a day."
+>
+> "Then why are you paying us more than a day's worth of compute to save it?"
+
+David laughs. Marcus thinks he's blown it. At their first lunch David remembers the question word for word.
+
+**Why eliminate a good engineer while the company is growing?** Try this version. Marcus's group handles exceptions when labs compete for hardware. By 2028 customers allow the scheduler to cancel or defer more work. Management combines two teams and spends the savings on a new product group. The remaining exceptions go to a smaller on-call rotation. David can afford to retain Marcus. He chooses the expansion. It matters that a different choice was available.
+
+One day after the announcement, somebody calls Marcus to ask where the instructions are for an unusual failure. He knows the answer. Decide whether he picks up.
+
+## Shared timeline and viewpoint
+
+| When | What happens | Whose experience to follow |
+| --- | --- | --- |
+| Before December 2026 | Marcus joins Meridian and eventually gets invited to the home game. | Marcus arrives early enough to see David trying to clear his daughter's project off the table. Give them a shared memory unrelated to a paycheck. |
+| 2026-2027 | They enjoy the work and each other's company. Marcus helps automate responsibilities his colleagues used to own. | Let David depend on Marcus's judgment in a meeting. Later show Marcus choosing what to leave out of a proposal. |
+| 2028 | David signs the restructuring. Months later Marcus receives a stray invitation to a $2,000 game with $2,347 in checking. | Stay with David through the signature. Pick up Marcus when he has to tell Natalie. Save the bank balance for the invitation. |
+| 2029-2030 | Rebecca asks for a divorce. Meridian's valuation climbs. Marcus tries to earn a living at poker just as the player pool starts shrinking. | Let each household experience a good evening amid the damage. Neither man has a reliable picture of the other's marriage. |
+| 2031-2033 | Natalie discovers the deception. The Reeds lose the house in the ensuing crisis. Meridian expands into industrial coordination. | Keep the consequences close to the Reeds. A national employment figure cannot tell Natalie when Marcus first lied. |
+| 2034-2035 | Meridian helps develop the industrial system. Marcus begins accounting for what he did. | Give both men relationships that can survive the other man's absence from the chapter. |
+| 2036 | David opposes the [ultimatum](../world/ultimatum.md). The [guarantee](../world/premise.md) changes what both families can count on. | A public hearing can bring David back into Marcus's life without a chance encounter. Leave the possibility of direct contact open. |
+
+## Keep the accounts straight
+
+- David knows Marcus was good at his job. He has no access to the hidden debt, the household balance or what happened at the dentist unless somebody tells him.
+- Marcus knows who approved the layoffs. He cannot know what David asked in the room. Decide whether David contacts him personally before the official notice.
+- David's private game and the public card rooms where Marcus tries to earn a living are separate. The invitation is a temptation. It need never become a lost buy-in.
+- By December 2036 Sophie is 23, Ethan 21, Avery 27 and Caleb 24. Give the adult children lives that have continued between scenes.
+- Neither man needs the other to redeem him. Try a reunion only if each has something at stake beyond explaining the last eight years.
+
+## Questions for the ensemble outline
+
+Who besides Rebecca knew David when her income paid the bills? Which friend of Natalie's knows a version of the family finances that Marcus invented? If Marcus and Daniel meet in recovery, what brings them back into each other's lives on a day when neither needs rescuing?

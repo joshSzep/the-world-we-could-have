@@ -6,13 +6,13 @@
 
 Start with a life each person would have led if the singularity had never happened. What did they think they would be doing in ten years? Who was counting on them? Give them a plan worth interrupting.
 
-The first cast discussion produced seven possibilities. These are sketches for exploration. Names, ages, neighborhoods, occupations and the number of viewpoints remain open.
+The first cast discussion produced seven possibilities. [David and Marcus](../characters/README.md) now have working biographies and a shared timeline at Meridian Systems. The rest are early sketches. The number of viewpoints remains open.
 
 | Working name | Age in 2026 | Possible starting point |
 | --- | ---: | --- |
-| David | 44 | An AI infrastructure entrepreneur in Pacific Palisades who could become a billionaire |
+| [David Bennett](../characters/david-bennett.md) | 44 | An AI infrastructure entrepreneur in Pacific Palisades who could become a billionaire |
 | Elena | 38 | An emergency physician in Los Feliz with a high income and considerable student debt |
-| Marcus | 46 | A senior software engineer in Culver City whose household depends on his next paycheck |
+| [Marcus Reed](../characters/marcus-reed.md) | 46 | A senior software engineer in Culver City whose household depends on his next paycheck |
 | Grace | 52 | A public school teacher in Pasadena trying to picture retirement |
 | Daniel | 35 | A freelance film editor in Echo Park rebuilding his life in recovery |
 | Marisol | 29 | A hotel housekeeper in Koreatown whose wages support family abroad |
