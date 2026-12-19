@@ -1,5 +1,17 @@
 # Editorial principles
 
+## Voice and pace
+
+Write accessible, fast-moving science fiction. Follow one character at a time in close third person, past tense. Let their sense of humor, expertise and blind spots shape the prose. Use the opening of [Chapter 1](../manuscript/01.md) as the reference for pace.
+
+Aim for 2,000 to 2,500 words per chapter. Give a discovery or a difficult choice the space it earns. End the chapter when the reader has a reason to turn the page, even if it runs short.
+
+- Start close to a decision, surprise or question. Marcus has eighteen hundred dollars riding on what he thinks he knows about a man eating pistachios. His job title can wait until he's called the bet.
+- Keep paragraphs short and purposeful. Vary sentence length. Give the reader a beat to absorb a big idea or feel a consequence before moving on.
+- Let dialogue carry the action. Give each speaker something they want to find out, persuade someone to do or avoid admitting. Cut the exchange once it has done its work.
+- Choose details that change how we read the moment. Keep the joke that tells us something about the person making it. Cut the detour that makes us forget what we wanted to know.
+- Trust the reader with the science. Explain the mechanism in plain English while someone has a reason to care. Once the reader can make the next inference, let them. Keep the acceleration and sense of possibility in the [manifesto](manifesto.md) central to the story.
+
 ## Give each person a private life
 
 A character should be interesting on a day when the technology works exactly as advertised. Know what makes them laugh, which friend they avoid calling and what they would hate to have someone notice about their apartment. Distribute personal influences across the ensemble. Give each person an imagination and a history of their own.
@@ -29,4 +41,5 @@ Explore interdependence, impermanence, compassion and attachment through choices
 - Whose experience shapes the language? What do they want before the scene begins?
 - What changes between people? What will someone have to do about it?
 - Does the scene agree with the dates, obligations and physical limits in the [world notes](../world/premise.md)?
+- What pulls us into the next scene? How soon can we get there?
 - Which explanation can we cut because the reader has already understood?
