@@ -12,7 +12,9 @@ The novel follows them through a technological singularity and an unprecedented 
 
 ## Writing the novel
 
-We're developing the ensemble and the relationships that will carry the story. The repository contains creative direction, research and working story notes. The cast and chapter outline are still open.
+[Read Chapter 1](manuscript/01.md) (first draft). At a poker game in Pacific Palisades, Marcus Reed gets to tell his friends about the most exciting failed experiment he's ever seen.
+
+The notes below contain spoilers.
 
 - [Manifesto](creative/manifesto.md) describes the optimism we want the novel to earn.
 - [Narrative design](creative/experience.md) sets out the Los Angeles ensemble, the six movements and the choices still open.
