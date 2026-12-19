@@ -14,8 +14,6 @@ The novel follows them through a technological singularity and an unprecedented 
 
 [Read Chapter 1](manuscript/01.md) (first draft). At a poker game in Pacific Palisades, Marcus Reed gets to tell his friends about the most exciting failed experiment he's ever seen.
 
-[Read Chapter 2](manuscript/02.md) (first draft). Marisol Reyes has until Monday to land her first customer. That gives her the weekend to try running a company for a year.
-
 The notes below contain spoilers.
 
 - [Manifesto](creative/manifesto.md) describes the optimism we want the novel to earn.
