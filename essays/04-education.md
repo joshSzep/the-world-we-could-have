@@ -2,136 +2,136 @@
 
 *The World We Could Have | An account of human civilization in 2046*
 
-A twelve-year-old girl in Los Angeles recently received a rather gratifying piece of correspondence from an astronomical observatory.
+One of the disadvantages of having been an exceptionally promising young astronomer for a third of your life is the difficulty, at twelve, of getting anybody to give you anything unrelated to astronomy for your birthday.
 
-She'd been awarded four hours and twenty minutes on an orbiting telescope whose mirror would cover most of the schoolyard.
+A few weeks before her birthday in November, in an effort to head off a repetition of last year's festivities, a girl in Los Angeles circulated among her relatives a list of things she'd be delighted to receive. It ran to two pages and included, in descending order of preference, an afternoon at the racetrack with her grandfather, a part in a murder mystery her cousins were putting on and permission to get her ears pierced.
 
-The letter explained why the committee had selected her proposal over several others competing for the same interval. It included, with the permission of the unsuccessful applicants, copies of their proposals and the committee's comments on each.
+Her grandfather took her to the races.
 
-Halfway down the list she encountered a diagram she'd seen before.
+On the drive home he told her how proud he was of her and asked her to explain again how she'd managed to get the use of the telescope.
 
-She took the letter into the kitchen, where her father was making lunch, and asked him whether he thought it would be in poor taste to bring it to school on Monday.
+She was halfway through the explanation before she remembered that she'd intended to take advantage of the drive home to ask his advice about how to break the news to her father.
 
-He read the relevant passage.
+She'd had about enough of astronomy.
 
-"Does he know yet?"
+## A good question to ask on a long drive
 
-## The education of an astronomer
+Four years earlier, on the way home from San Diego, she'd asked her father how fast he'd have to drive to get past the Moon.
 
-At the age of eight this young lady had developed an interest in the possibility that the Moon was following her home.
+He made an attempt at explaining why they were having so much more success with the telephone poles. After a few minutes of this he asked her if she'd mind terribly if he started over.
 
-Her father, who'd been looking forward for some years to being asked a question of this general nature, gave her a reasonably good explanation of the phenomenon. He was a little disappointed, on arriving home, to hear her go straight to her room and ask for a second opinion.
+When they got home the two of them had her tutor reproduce the last few miles of the drive. They put the Moon on top of a telephone pole and drove past it at a very satisfactory rate of speed.
 
-Her tutor reproduced the drive home in considerable detail, put her back in the passenger seat and gave her control of the Moon.
+They spent the rest of the evening moving it farther away.
 
-On the first attempt it put the Moon just beyond the houses across the street. She'd gone about half a block before she'd left it behind. On subsequent trips she moved it progressively farther away until she could get all the way home with the Moon in approximately the right place in the car window.
+For several weeks afterward her father could count on being asked, as soon as the dinner dishes were cleared away, whether he'd like to go for a drive. They drove past Saturn, through a particularly attractive cluster of stars and, on an evening when they were both a little tired of having to wait for things to go by, across the entire observable universe on their way to San Diego.
 
-She spent a very enjoyable half hour establishing how far away the Moon would have to be to fool her father for the entire length of a drive to San Diego.
+If you'd like some idea of the quality of the education available to an eight-year-old in 2046, consider what was involved in arranging the second of these outings.
 
-By the time she went to bed she'd acquired a pretty good working knowledge of parallax and a wildly exaggerated idea of how easy it was going to be to determine the distances to the stars.
+Her instructor had to know enough astronomy to put the stars in approximately the right places, enough about the little girl to know which liberties she was prepared to take with the speed of light and enough about her father to provide him with a discreet means of finding out the answers to questions she was likely to ask him.
 
-It's difficult to convey to somebody educated twenty years ago quite how luxurious an ordinary education has become.
+He could get several minutes of advance warning by looking at the road signs.
 
-If, in the course of explaining a mathematical principle to you, your instructor discovers that the trouble you're having originates in a fairly elementary misunderstanding of fractions, the two of you can go back and straighten the matter out. If this takes until November, nobody else has to spend September and October waiting for you.
+## How far can you get in four years?
 
-Conversely, if you happen to get the point on Tuesday morning, there's very little to prevent you from finding out on Tuesday afternoon what would ordinarily have been done with it in your second year of college.
+By eleven she'd acquired two friends at school who shared her interest in stars, a fairly extensive acquaintance with the public archives of half a dozen observatories and a reputation in her household for being able to tell from the sound of a kitchen drawer opening whether her father was planning to make pancakes.
 
-One consequence is that a perfectly sensible answer to the question of what grade a child is in might take you the better part of the drive to San Diego.
+On Saturday mornings the three girls came to her house for breakfast. They'd been working their way through a collection of short films of the same little patch of sky, taken at irregular intervals over a period of nine years.
 
-## Four hours and twenty minutes
+There are a great many ways of finding a star whose brightness varies. The girls had settled on a particularly laborious one. They ran the films backward and forward on the kitchen wall while they ate.
 
-For several months our young astronomer and two other girls had been entertaining themselves with a collection of stars that occasionally got dimmer.
+An artificial intelligence had already gone through the entire collection and identified every promising candidate. At the beginning of each new search they printed the relevant portion of its list, sealed it in an envelope and put it on top of the refrigerator.
 
-All three had access to the complete public record of observations made by the telescope. They could ask for every photograph it had ever taken of a particular patch of sky, examine the original measurements and avail themselves of the assistance of some exceptionally good artificial astronomers in figuring out what they were looking at.
+If you've ever done a crossword puzzle in a newspaper that printed the answers upside down at the bottom of the page, you'll understand the considerable improvement in the arrangements that took place the morning somebody thought to put the envelope up there.
 
-What they couldn't do was turn the telescope around.
+By spring they'd become quite fond of a faint little star that had twice been caught in the act of getting dimmer. They looked it up in the envelope.
 
-One of their stars had been caught getting dimmer on two occasions several years apart. On both occasions the telescope had been looking at something else in the neighborhood and had gone about its business before the star had recovered.
+It was on the list.
 
-The children had two very satisfactory explanations of what was going on. Unfortunately, these differed by a little over three hours on the question of when it ought to happen again on a particular Friday in October.
+What pleased them considerably more, once they'd worked up the nerve to go through the published literature on the subject, was that the account of what happened to the star afterward was exactly as good as theirs. On both occasions the telescope had moved on to other business.
 
-They wanted to watch it through both appointments.
+Nobody had seen it come back up.
 
-A retired astronomer who'd spent much of his professional life studying the distribution of galaxies wanted the telescope pointed in an entirely different direction that Friday. He'd been trying for six years to get a sufficiently good look at a region of the sky in which he suspected a number of his colleagues had counted some of the same galaxies twice.
+## A prior engagement
 
-His application was judged to be of considerably greater scientific interest.
+The girls wanted four hours and twenty minutes on an orbiting telescope on a particular Friday in October. Two plausible accounts of what was passing in front of their star put the next dip in its brightness a little over three hours apart. They wanted to watch it through both appointments.
 
-The committee offered him a Wednesday in December.
+They took their application to lunch on Monday.
 
-He accepted.
+Across the table sat a retired astronomer who'd been coming to the school once a week since February. At seventy-one he'd decided he'd like to teach eight-year-olds and the school had agreed to let him spend a year in the company of a woman who knew how to do it.
 
-On Monday morning he brought his letter to school. He'd recognized the girls' proposal by the names they'd given their two competing theories, Early and Late.
+On his first morning he'd set up a small telescope at one end of the schoolyard and invited the children to see if they could make out what he'd written on a sign at the other end.
 
-He asked all three of them to autograph it.
+The first child to look through the telescope read the sign aloud.
 
-## Why go to school?
+He still had fifty-five minutes.
 
-The astronomer had begun coming to the school on Monday mornings in February. At seventy-one he'd decided he'd like to become an elementary school teacher.
+By May he'd gotten quite good at estimating how long an activity would occupy a group of children. He told the girls it would take them most of the summer to get their application into shape and that if they succeeded they'd cause him a great deal of personal inconvenience.
 
-He'd taught graduate students for thirty-four years and had anticipated a relatively brief period of adjustment.
+He'd applied for the same Friday to photograph a group of distant galaxies.
 
-On his first morning he borrowed a telescope from the public library, set it up at one end of the schoolyard and invited a group of eight-year-olds to read a small sign he'd put up at the other end.
+The observatory publishes applications for its open time along with the reasons for its decisions. A particularly enjoyable way to spend an hour is to look up the occasions on which the committee has had to explain to a distinguished institution why it would be a good idea to let somebody else have a turn.
 
-The first child to get a good look through the instrument read the sign aloud.
+In this instance the explanation ran to a single sentence. The galaxies the astronomer wished to photograph would look very much the same in December.
 
-This concluded the exercise for everybody else.
+He accepted a Wednesday in December and brought his letter of rejection to lunch for the girls to sign.
 
-He spent the rest of the morning with a woman who'd been teaching elementary school for eleven years. She showed him, among other things, how to arrange for thirty children to have the pleasure of discovering the same thing.
+## A considerable waste of talent
 
-On his second Monday he brought thirty sealed envelopes. Each contained a photograph of a small detail of the school building taken from the yard. He wanted to know where it was.
+On the Friday in question the star kept the later of its two appointments. The girls got to watch it recover, published their observations and received a request from a group in Argentina to join them in a much more ambitious undertaking involving several hundred stars.
 
-By lunchtime he had twenty-nine correct answers and a delegation of children who wished to take him up on the roof to show him why he was wrong about the thirtieth.
+Two of them were beside themselves with excitement.
 
-He began staying for lunch.
+The third took a good look at what she'd be doing on Saturday mornings for the next eighteen months and went downstairs to see if her father was still up.
 
-It was here that he met the three girls, who'd been eating together most Mondays since the beginning of the school year. He made the mistake one afternoon of showing them a diagram of the piece of sky he was hoping to photograph and explaining the procedure for applying for time on the instrument.
+He was at the kitchen table learning Spanish.
 
-For the next six weeks they made it practically impossible for him to eat.
+It's worth pausing here to consider one of the more peculiar features of the education of children in the early years of this century.
 
-## The trouble with being understood
+Had you asked a reasonably prosperous couple in 2026 why they were putting money aside for their daughter's education, there's a good chance they'd have told you they wanted her to have as many choices as possible when she grew up.
 
-Our twelve-year-old has had the services of the same tutor since she was four. It's familiar with several thousand drawings she's made, the peculiar uses to which she puts certain English words and precisely what she means when she holds her hands a few inches apart and says, "Suppose this one's going this way."
+Suppose they'd succeeded beyond their wildest expectations. At twenty-six their daughter had completed an expensive education in a field for which she had an extraordinary aptitude. She'd received several attractive offers of employment and was in a position to support herself very comfortably for the rest of her life.
 
-Her friends have considerably more difficulty with this.
+Imagine how much they'd have enjoyed hearing her say she'd gotten just about everything she wanted out of the subject.
 
-One Monday in September, after a particularly exasperating attempt to explain to them why she thought they'd got one of the dates wrong, she went home and tried the explanation on a fresh copy of her tutor that knew absolutely nothing about her.
+We've had ten years to get used to the idea that we can afford to educate somebody to this point as often as she likes.
 
-About ten minutes into this conversation she had occasion to appreciate the extraordinary intellectual contribution her tutor had been making to her end of the conversation.
+It still takes a little getting used to.
 
-She spent most of the evening working on a drawing.
+## Saturday morning
 
-On Tuesday morning one of the girls took a look at it, turned it a quarter of a turn and put her finger on the spot where they'd made the mistake.
+When she finally got around to asking her grandfather how to go about retiring from astronomy, he suggested she consult somebody who'd actually done it.
 
-By Friday they'd submitted the application.
+On the Monday after her birthday the girl asked the astronomer whether he'd been any good at astronomy.
 
-The following Monday, while the astronomer was trying to eat a pear, she asked him how much of the time he spent teaching he actually got to spend figuring out how to get somebody else to see something.
+He gave her a fairly modest account of his professional achievements. She'd looked him up over the weekend and was in a position to help him out with several omissions.
 
-"On a good day," he said, "that's pretty much the whole day."
+What she wanted to know was how he'd managed to quit.
 
-She'd always assumed that if she was going to be an astronomer she'd have to put up with a certain amount of teaching.
+He told her he'd given the university a year's notice, found somebody to take his graduate students and spent the better part of six months trying to interest a number of people in forty years' worth of astronomical journals he had in his garage.
 
-## Friday in October
+She reminded him about December.
 
-The star kept the second appointment.
+"Oh," he said. "I still get to do the parts I like."
 
-By Saturday afternoon the girls had a very handsome little film of the event. At ordinary speed it's a fairly demanding piece of cinema. They've prepared a shorter version for general audiences in which the entire business takes place in eleven seconds.
+It turned out that one of the parts he liked was writing applications for telescope time. She'd have placed this fairly high on her list of reasons for getting out.
 
-Her father has seen both versions.
+That evening she told her father she was going to turn down the invitation from Argentina. He wanted to know if the other two girls were going ahead with it. She said they were.
 
-In November the elementary school teacher invited the three of them to come in and spend a morning with the eight-year-olds. Two of the girls wanted to show the film. The third asked if she could have the children for half an hour in the schoolyard first.
+In that case, he wondered, would she mind asking them if he could come along?
 
-She'd been working on a way of getting them to figure out for themselves how you might tell which of two stars was closer to the Earth. She needed two identical little lights, a long roll of black cloth and somebody willing to spend a good deal of Sunday afternoon walking back and forth across the yard while she tried out various arrangements.
+On Saturday afternoons, after the girls had gone out, he'd been running the films backward and forward himself. He was a good deal slower than they were and had some catching up to do in mathematics. On the other hand, he could already conduct a brief conversation in Spanish provided he was allowed to determine what it was going to be about.
 
-Her father was delighted to be asked.
+The girls took him on for a month to see how things went. They started him off on a patch of sky they'd finished with the previous winter.
 
-On the way home he inquired, as casually as he could, whether she remembered the evening he'd explained to her why the Moon appeared to follow the car.
+It's December now. On Saturday mornings his daughter sleeps until about ten, by which time the meeting in the kitchen has generally broken up. He saves her a few pancakes in the oven.
 
-She did.
+Last Saturday she came downstairs a little early and found her father standing on a chair, with his hand on the envelope on top of the refrigerator.
 
-Had he gotten it right?
+He explained that he'd already found three and was only going to check those particular answers.
 
-"Oh, yeah," she said. "That's how I'm going to explain it tomorrow."
+She made him get down.
 
-He was so pleased with this that they were almost home before he thought to ask her what she'd needed the entire afternoon in the schoolyard for.
+They've worked out a new arrangement. On Friday nights he slips the envelope under her bedroom door.
 
-"I want them to get it before I tell them."
+He's agreed to let her sleep until ten.
