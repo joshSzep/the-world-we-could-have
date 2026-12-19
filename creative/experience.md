@@ -41,9 +41,10 @@ These six movements guide composition. Keep the labels backstage so the reader c
 
 ## Moving through the archive
 
-Keep the controls quiet and predictable even as the documents change around them.
+The reader is cinematic. Give each artifact nearly the whole screen. Leave out simulated browser controls, address bars and tabs. A newspaper can fill the viewport and still have a narrow column of type. A photograph can hold the whole frame.
 
-- Keep the current date visible and unobtrusive during the sequence.
+Keep a quiet date and a small, labeled navigation control at the edge during ordinary reading. A tap on a photograph or a pause to read should never turn the page. Use a direct cut by default. Save a transition for a moment when it means something. See the [static reader architecture](../ARCHITECTURE.md) for implementation details.
+
 - Offer Previous and Next. Let the reader decide when to move on.
 - Make a timeline available for revisiting material already encountered. Keep future events out of its labels and previews.
 - Save progress automatically so a reader can leave for several days and resume where they stopped.
@@ -96,7 +97,7 @@ The reader advances once more. A photograph fills the screen.
 
 A public park on a weekday afternoon. Children playing. Friends sharing a meal. An elderly couple sitting together. Someone painting. Someone asleep beneath a tree.
 
-Follow [the ending](ending.md) for the final composition. Keep credits accessible elsewhere. Let the navigation recede. No epilogue, explanation or invitation to share follows the question. Give the photograph room, the date a small caption beneath it and the final words a space of their own.
+Follow [the ending](ending.md) for the final composition. Keep credits accessible elsewhere. Remove the usual navigation and date from the final composition. No epilogue, explanation or invitation to share follows the question. Give the photograph room, the date a small caption beneath it and the final words a space of their own.
 
 *Monday, December 22, 2036.*
 
