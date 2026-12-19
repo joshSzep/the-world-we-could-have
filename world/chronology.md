@@ -14,7 +14,7 @@ The fixed destination is a December 2036 international guarantee. A person can d
 - **Give the person a claim.** A provider's promise to a city is little use to the patient left in bed. Residents win a way to get a decision changed while it can still help.
 - **Move the dispute away from the doorstep.** When two authorities disagree over the bill, the receiving district supplies the service and a fund advances payment. The authorities can spend the winter arguing.
 
-In 2036 the votes for the last bargain fail twice. The [AI ultimatum](ultimatum.md) forces a third vote. Keep the distinction between the people who made the guarantee possible and the system that makes refusing it too expensive.
+In 2036 the votes for the last bargain fail twice. The [AI ultimatum](ultimatum.md) forces a third vote. The system makes the choice public. Voters make it political suicide to stand between them and the five guarantees. The vote leaves the system's future power unresolved.
 
 ## Places to keep straight
 
@@ -151,7 +151,8 @@ Give the agreement a record of performance before anyone signs it. The following
 - **Spring.** Bring the blank ferry forms from 2030 into the hearing on people whose former authorities cannot certify them. The carriers and the old districts are different institutions. The same requirement for a second signature can defeat a valid claim in either system.
 - **June.** After two failed votes on funding, the draft still lets districts defer care over unpaid claims. The research system refuses new industrial expansion contracts until the five rights are funded and enforceable. It keeps existing commitments, essential projects and safety work running. See [the ultimatum](ultimatum.md).
 - **July through September.** An older system gets one line running. The replacement team cannot meet both countries' schedules. Canceled orders hurt a worker-owned shop. A disability coalition forces independent review of what counts as essential. The AI retains its wider refusal.
-- **November.** Industrial towns change sides. The third appropriation vote passes. The finance minister files a protest against coercion. Publish the unanswered request for a promise that the system will never do this again.
+- **October.** A by-election costs the government its majority in a safe district with no contracts on the suspended list. Voters applaud a warning about AI power, then defeat the candidate who would delay the five guarantees until the system renounces that power.
+- **November.** The opposition keeps the appropriation on Friday's calendar. Former opponents rush to sponsor it. The third vote passes. The finance minister files a protest against coercion. Publish the unanswered request for a promise that the system will never do this again.
 - **Before commencement.** National systems commit to the five essentials for residents. The international settlement adds a minimum people can enforce across borders, advance funding and support for districts that cannot meet it alone. Local budgets keep their existing service contracts. Fusion contributes zero dependable power to the winter plan.
 - **In the weeks before the guarantee.** The housing plant cuts shifts. A household crosses the border and stays temporarily with relatives in the proposed sequence. The old district closes its file. A clinician agrees the father needs morning care, but the new district refuses payment. His daughter stays home in case the agency cancels. Their temporary accommodation ends.
 
