@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Channel 8 | Overnight heat bulletin</title>
+<style>*{box-sizing:border-box}body{margin:0}body{font:16px/1.5 Arial,sans-serif;background:#10141d;color:#f1f3f8}
+main{width:min(900px,92%);margin:auto;padding:24px 0 56px}
+header,.row{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{border-bottom:1px solid #3d4450;padding-bottom:15px}
+header b{font-size:1.35rem;letter-spacing:-.04em}
+em{display:inline-block;background:#ff6338;color:#141928;border-radius:6px;padding:0 8px;font-style:normal;margin-right:4px}
+small{color:#c4cad8;font-size:.9rem}
+h1{font-size:clamp(1.6rem,4vw,2.6rem);letter-spacing:-.045em;line-height:1.15;margin:.75em 0 .4em}
+.screen{margin-top:18px;position:relative;isolation:isolate;background:linear-gradient(145deg,#242343,#453153 60%,#c06549);overflow:hidden;aspect-ratio:16/8;min-height:310px;display:flex;flex-direction:column;justify-content:space-between;padding:5%}
+.screen svg{position:absolute;bottom:0;left:0;width:100%;z-index:-1}
+.alert{color:#ffe7cf;font:bold .86rem Arial;letter-spacing:.15em}
+#title{font-size:clamp(1.85rem,4.5vw,3.25rem);font-weight:bold;letter-spacing:-.045em;line-height:1.07;max-width:18ch;margin-top:14px}
+#caption{background:#090c14ed;width:fit-content;font-size:clamp(1rem,2vw,1.21rem);padding:6px 12px;max-width:54ch}
+.controls{background:#1d2331;padding:10px;gap:12px}
+button{background:none;color:white;font:bold 1rem Arial;cursor:pointer;min-height:42px;border:none;padding:5px 10px}
+#play{background:#ffe4cc;color:#191c25;border-radius:5px;min-width:74px}
+input{accent-color:coral;width:100%;min-width:30px}time{font:14px monospace;white-space:nowrap}
+summary{cursor:pointer;padding:1rem 0}details{margin-top:16px;border-block:1px solid #3d4450}p{max-width:63ch}details button{color:#ffb197}
+@media(max-width:540px){.screen{min-height:335px}.screen svg{width:155%}.controls{gap:4px}.controls button{font-size:.9rem;padding:4px}#play{min-width:57px}time{font-size:12px}}</style>
+<body data-id="night-library"><main><header><b><em>8</em> Channel Eight</b><small>South Harbour</small></header>
+<h1>The library is open all night</h1><small>Community bulletin &nbsp; / &nbsp; December 22, 2026</small>
+<section class="screen" aria-label="Captioned weather bulletin">
+<svg aria-hidden="true" viewBox="0 0 900 340"><circle cx="711" cy="128" r="95" fill="#ffbd84"/><path fill="#3d3448" d="M0 213H100V137H135V112H161V189H232V167H290V210H360V98H400V144H450V118H503V198H550V123H600V209H720V136H800V85H867V167H900V340H0Z"/>
+<g fill="#171b2a"><path d="M0 215H158V264H234V206H331V284H431V213H900V340H0Z"/><path d="M355 201L606 103L857 201Z"/><rect x="377" y="211" width="460" height="110"/></g>
+<path d="M414 225H805" stroke="#e8a476" stroke-width="14" stroke-dasharray="20 16"/><path d="M380 203H830" stroke="#ffeab3" stroke-width="3"/><text x="606" y="182" fill="#ffebbc" text-anchor="middle" font-size="19" letter-spacing="6">PUBLIC LIBRARY</text></svg>
+<div><div class="alert">OVERNIGHT HEAT ALERT</div><div id="title"></div></div><div id="caption"></div></section>
+<div class="row controls"><button id="play">Play</button><input type="range" min="0" max="30" step=".1" value="0" aria-label="Bulletin position"><time>0:00 / 0:30</time><button id="sound" aria-pressed="false">Chimes</button></div>
+<details><summary>Read transcript</summary></details></main>
+<script>
+const cards=[
+ ['Central branch open until morning','The library on Bridge Street will stay open tonight. No library card is required.'],
+ ['Use the garden entrance','The front steps are closed for repairs. The side entrance on Canal Lane is level.'],
+ ['Last accessible bus at 8 pm','The overnight room opens at 9 pm. Passengers arriving early can wait in the reading room.'],
+ ['Lost property at the desk','Three pillows, a saucepan and a child\'s sandal were left behind last night.'],
+ ['A message from the staff','If you spoke to us this morning about your hearing aid, please come back. We found the other one.']
+]
+const play=document.querySelector('#play'),seek=document.querySelector('input'),sound=document.querySelector('#sound')
+let clock,position=0,running=false,last=-1,audio
+function chime(){
+ if(!audio)return
+ const note=audio.createOscillator(),gain=audio.createGain()
+ note.frequency.value=[392,494,587,494,392][last]
+ gain.gain.setValueAtTime(.06,audio.currentTime)
+ gain.gain.exponentialRampToValueAtTime(.0001,audio.currentTime+1.4)
+ note.connect(gain).connect(audio.destination);note.start();note.stop(audio.currentTime+1.5)
+}
+function draw(){
+ const n=Math.min(4,Math.floor(position/6))
+ if(n!==last){
+  last=n
+  document.querySelector('#title').textContent=cards[n][0]
+  document.querySelector('#caption').textContent=cards[n][1]
+  if(running && sound.ariaPressed==='true')chime()
+ }
+ seek.value=position
+ document.querySelector('time').textContent='0:'+String(Math.floor(position)).padStart(2,'0')+' / 0:30'
+ play.textContent=running?'Pause':position>=30?'Replay':'Play'
+}
+function jump(t){position=t;clock=performance.now()-position*1000;draw()}
+function tick(){
+ if(!running)return
+ position=Math.min(30,(performance.now()-clock)/1000)
+ if(position>=30)running=false
+ draw()
+ if(running)requestAnimationFrame(tick)
+}
+play.onclick=()=>{running=!running;if(running){jump(position>=30?0:position);tick()}else draw()}
+seek.oninput=()=>jump(+seek.value)
+sound.onclick=()=>{
+ if(!window.AudioContext){sound.disabled=true;return}
+ audio??=new AudioContext()
+ audio.resume()
+ sound.ariaPressed=String(sound.ariaPressed!=='true')
+ sound.textContent=sound.ariaPressed==='true'?'Mute':'Chimes'
+ if(sound.ariaPressed==='true')chime()
+}
+cards.forEach(([title,caption],i)=>{
+ const p=document.createElement('p'),b=document.createElement('button')
+ b.textContent='0:'+String(6*i).padStart(2,'0')
+ b.onclick=()=>jump(6*i)
+ p.append(b,title+'. '+caption)
+ document.querySelector('details').append(p)
+})
+draw()
+</script>
+<script src="../../../js/artifact.js"></script></body></html>

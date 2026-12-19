@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reader | The World We Could Have</title><link rel="stylesheet" href="css/base.css"><link rel="stylesheet" href="css/reader.css">
+<body class="reader">
+<a class="skip" href="#controls" onclick="event.preventDefault();document.querySelector('#menu').focus()">Skip to reader controls</a>
+<main><div id="stage"></div><section id="error" hidden><p id="message"></p><button onclick="location.reload()">Retry</button> &nbsp; <a id="recover" href="index.html">Return</a></section></main>
+<nav id="controls" aria-label="Reader">
+<button id="prev" disabled>Previous</button>
+<button id="menu" aria-haspopup="dialog"><span aria-hidden="true">☰</span> <time>Archive</time></button>
+<button id="next" disabled>Next</button>
+</nav>
+<dialog id="timeline" aria-labelledby="heading">
+<div class="row"><h2 id="heading">Your archive</h2><button id="close">Close</button></div>
+<p class="note">The World We Could Have<br>A work of speculative fiction</p>
+<div id="entries"></div>
+<div class="row"><a href="index.html">Cover</a><a href="credits.html">Credits</a><button id="full">Fullscreen</button></div>
+</dialog>
+<script type="module" src="js/reader.js"></script></body></html>

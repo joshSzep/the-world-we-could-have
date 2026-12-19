@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sequence": [
+    "winter-statement",
+    "holiday-test",
+    "night-library"
+  ],
+  "artifacts": {
+    "winter-statement": {
+      "date": "2026-12-18",
+      "title": "Please disregard if already paid",
+      "type": "Statement",
+      "path": "artifacts/2026/winter-statement/",
+      "related": [
+        "winter-rates"
+      ]
+    },
+    "winter-rates": {
+      "date": "2026-12-18",
+      "title": "How we calculate your winter bill",
+      "type": "Rate sheet",
+      "path": "artifacts/2026/winter-rates/"
+    },
+    "holiday-test": {
+      "date": "2026-12-20",
+      "title": "The robot that called for help",
+      "type": "Review",
+      "path": "artifacts/2026/holiday-test/"
+    },
+    "night-library": {
+      "date": "2026-12-22",
+      "title": "The library is open all night",
+      "type": "Broadcast",
+      "path": "artifacts/2026/night-library/"
+    }
+  }
+}

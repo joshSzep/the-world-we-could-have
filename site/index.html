@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The World We Could Have</title>
+<link rel="stylesheet" href="css/base.css">
+<body class="cover">
+<canvas aria-hidden="true"></canvas>
+<main>
+<p class="kicker">An archive of the next ten years</p>
+<h1>The World <em>We Could Have</em></h1>
+<p class="years">December 2026 <span></span> December 2036</p>
+<a class="begin" href="reader.html">Begin</a>
+<div id="returning" hidden><a href="reader.html">From the beginning</a> <button id="reset">Reset progress</button></div>
+</main>
+<footer>A work of speculative fiction</footer>
+<script src="js/sky.js"></script>
+<script type="module">
+import {read,key} from './js/progress.js'
+const last=read().last
+if(last){
+  const start=document.querySelector('.begin')
+  start.textContent='Resume'
+  start.href='reader.html#'+encodeURIComponent(last)
+  document.querySelector('#returning').hidden=false
+}
+document.querySelector('#reset').onclick=()=>{
+  if(confirm('Clear your reading history and saved position on this browser?')){
+    try {localStorage.removeItem(key); location.reload()} catch {location.href='reader.html'}
+  }
+}
+</script></body></html>
