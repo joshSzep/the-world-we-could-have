@@ -12,6 +12,7 @@ Humanity is the protagonist. The history is fixed. The reader gets to piece it t
 
 - [Manifesto](creative/manifesto.md) asks why this future is worth imagining.
 - [Reader experience](creative/experience.md) guides pacing, navigation, visual evolution and scope. Contains spoilers.
+- [Static reader architecture](ARCHITECTURE.md) describes the cinematic interface, artifact format and build-free deployment plan.
 - [Editorial principles](creative/editorial-principles.md) guide the making and arrangement of individual pieces.
 - [Premise](world/premise.md) separates the history we've settled from the possibilities we're exploring.
 - [Working chronology](world/chronology.md) weaves the twelve threads together and flags open decisions. Contains spoilers.
