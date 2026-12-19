@@ -6,7 +6,7 @@
 
 Start with a life each person would have led if the singularity had never happened. What did they think they would be doing in ten years? Who was counting on them? Give them a plan worth interrupting.
 
-The first cast discussion produced seven possibilities. [David and Marcus](../characters/README.md) share a history at Meridian Systems. [Daniel and Elena](../characters/daniel-and-elena.md) build a life together as the city changes around them. [Grace and Peter](../characters/grace-and-peter.md) fall in love later in life. Marisol and Isaiah are early sketches. The number of viewpoints remains open.
+The first cast discussion produced seven possibilities. [David and Marcus](../characters/README.md) share a history at Meridian Systems. [Daniel and Elena](../characters/daniel-and-elena.md) build a life together as the city changes around them. [Grace and Peter](../characters/grace-and-peter.md) fall in love later in life. [Marisol and Lola](../characters/marisol-and-lola.md) spend a decade becoming family. Isaiah remains an early sketch. The number of viewpoints remains open.
 
 | Working name | Age in 2026 | Possible starting point |
 | --- | ---: | --- |
@@ -15,7 +15,7 @@ The first cast discussion produced seven possibilities. [David and Marcus](../ch
 | [Marcus Reed](../characters/marcus-reed.md) | 46 | A senior software engineer in Culver City whose household depends on his next paycheck |
 | [Grace Nakamura](../characters/grace-nakamura.md) | 52 | A fifth-grade teacher living in Pasadena who plans to spend her retirement helping in the classroom |
 | [Daniel Park](../characters/daniel-park.md) | 35 | A freelance film editor in Echo Park rebuilding his life in recovery |
-| Marisol | 29 | A hotel housekeeper in Koreatown whose wages support family abroad |
+| [Marisol Reyes](../characters/marisol-reyes.md) | 29 | A hotel housekeeper living in Koreatown who helps support her family in Guadalajara and plans to start a cleaning company |
 | Isaiah | 16 | A high school student in Crenshaw preparing for a working life that may never arrive |
 
 Before outlining chapters, map the relationships. Give some people a shared history that predates the first page. Find a reason for others to meet again after their first encounter. Leave room for two people who matter deeply to the same friend and never meet.

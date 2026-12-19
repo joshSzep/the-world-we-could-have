@@ -9,6 +9,7 @@ Working notes for the novel. Spoilers throughout. The [narrative design](../crea
 | [Daniel Park](daniel-park.md), 35 | Echo Park | To be trusted with work he loves again | He worries that he got sober too late to save his career. |
 | [Elena Vasquez](elena-vasquez.md), 38 | Los Feliz | To give people care they can count on after they leave her department | She likes being the person who takes charge, even at home. |
 | [Grace Nakamura](grace-nakamura.md), 52 | Pasadena | To choose her last class and enjoy the years that follow | She worries that people will stop coming over when they no longer need her help. |
+| [Marisol Reyes](marisol-reyes.md), 29 | Koreatown | To get rich and have three children | She thought she was finally winning when the rules changed. |
 
 ## What holds between drafts
 
@@ -19,6 +20,8 @@ Keep David and Rebecca's marriage under strain, his role in developing the infra
 [Daniel and Elena](daniel-and-elena.md) meet in 2029 and marry in 2034. They stay happily together without children. Daniel remains sober throughout the decade. His possible friendship with Marcus gives the two households a connection outside Meridian.
 
 Grace welcomes Daniel to the Thursday sangha. They become friends. She meets [Peter Wallace](peter-wallace.md) in 2028 in the school garden. [Their relationship](grace-and-peter.md) begins in 2029 and continues through the loss of her teaching position in 2034 and into 2036.
+
+Marisol builds and loses a cleaning business. She chooses single motherhood in 2033. Sofia is born in 2035. [Lola](lola.md) becomes part of [the Reyes family](reyes-family.md). Their [shared timeline](marisol-and-lola.md) includes the first trip home to Guadalajara in twenty years and the return to Los Angeles.
 
 The detailed biographies are working fiction. New family anecdotes, physical details, lines of dialogue, corporate mechanics and possible scenes are proposals for Josh's review. Keep David's and Marcus's marriages, Marcus's recovery path and the final park gathering open.
 
