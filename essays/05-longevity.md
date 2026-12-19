@@ -119,3 +119,7 @@ On the night they finished the third one he went downstairs to let the dog out a
 One says "Where we are."
 
 The other says "Where you are."
+
+---
+
+[Continue to VI. Is That a Friend of Yours?](06-friendship.md)
