@@ -2,10 +2,12 @@
 
 Working notes for the novel. Spoilers throughout. The [narrative design](../creative/experience.md) holds the wider cast sketches. Ages here are for December 2026. The [world chronology](../world/chronology.md) governs the timing of public events.
 
-| Character | Home | What he wants | What he has trouble admitting |
+| Character | Home | What they want | What they have trouble admitting |
 | --- | --- | --- | --- |
 | [David Bennett](david-bennett.md), 44 | Pacific Palisades | To make it possible for everybody to live without a job | He can already do that and the idea terrifies him. |
 | [Marcus Reed](marcus-reed.md), 46 | Culver City | To be the person his family can always count on | He needs help and has spent years making sure nobody knows it. |
+| [Daniel Park](daniel-park.md), 35 | Echo Park | To be trusted with work he loves again | He worries that he got sober too late to save his career. |
+| [Elena Vasquez](elena-vasquez.md), 38 | Los Feliz | To give people care they can count on after they leave her department | She likes being the person who takes charge, even at home. |
 
 ## What holds between drafts
 
@@ -13,7 +15,9 @@ David personally interviewed Marcus. They share a genuine professional regard, o
 
 Keep David and Rebecca's marriage under strain, his role in developing the infrastructure behind the ultimatum and his opposition to its coercion. Keep Marcus's earlier debt separate from the later damage as financial pressure changes his relationship with poker. Both men get to be funny, generous and wrong.
 
-The detailed biographies are working fiction. New family anecdotes, physical details, lines of dialogue, corporate mechanics and possible scenes are proposals for Josh's review. No divorce outcome, recovery path, death or appearance in the park is settled.
+[Daniel and Elena](daniel-and-elena.md) meet in 2029 and marry in 2034. They stay happily together without children. Daniel remains sober throughout the decade. His possible friendship with Marcus gives the two households a connection outside Meridian.
+
+The detailed biographies are working fiction. New family anecdotes, physical details, lines of dialogue, corporate mechanics and possible scenes are proposals for Josh's review. Keep David's and Marcus's marriages, Marcus's recovery path and the final park gathering open.
 
 ## Meridian Systems
 
@@ -33,7 +37,7 @@ David laughs. Marcus thinks he's blown it. At their first lunch David remembers 
 
 One day after the announcement, somebody calls Marcus to ask where the instructions are for an unusual failure. He knows the answer. Decide whether he picks up.
 
-## Shared timeline and viewpoint
+## David and Marcus | Shared timeline and viewpoint
 
 | When | What happens | Whose experience to follow |
 | --- | --- | --- |

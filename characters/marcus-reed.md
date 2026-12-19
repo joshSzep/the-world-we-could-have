@@ -104,7 +104,7 @@ His first attempt at an apology is an excellent account of what happened to the 
 
 **Possible recovery scenes.** He brings Natalie a complete account and leaves it with her, including the pages she didn't know to ask for. He tells Patricia why the transfers stopped. She is angry that he kept sending them. He spends a Sunday helping her replace a sticking kitchen drawer and goes home without asking whether she forgives him.
 
-Daniel could become a friend through a recovery community. Let them meet when each has something to offer. Daniel gets to have problems Marcus cannot solve. Neither man's recovery guarantees the other a particular outcome.
+[Daniel Park](daniel-park.md) could become a friend through a shared service commitment in a recovery community. Let them meet when each has something to offer. Daniel gets to have problems Marcus cannot solve. Neither man's recovery guarantees the other a particular outcome.
 
 ### December 2036 | Bottom pair
 
