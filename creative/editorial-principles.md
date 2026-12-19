@@ -7,8 +7,9 @@ Write accessible, fast-moving science fiction. Follow one character at a time in
 Aim for 2,000 to 2,500 words per chapter. Give a discovery or a difficult choice the space it earns. End the chapter when the reader has a reason to turn the page, even if it runs short.
 
 - Start close to a decision, surprise or question. Marcus has eighteen hundred dollars riding on what he thinks he knows about a man eating pistachios. His job title can wait until he's called the bet.
-- Keep paragraphs short and purposeful. Vary sentence length. Give the reader a beat to absorb a big idea or feel a consequence before moving on.
-- Let dialogue carry the action. Give each speaker something they want to find out, persuade someone to do or avoid admitting. Cut the exchange once it has done its work.
+- Pace comes from how quickly the reader learns something that matters. Let a paragraph carry a complete thought. Vary sentence length and save the isolated line for a turn that deserves the pause.
+- Let the narrator handle routine questions, transitions and explanations. In Chapter 1, Marcus can tell us how the reservation system works. We want to hear Ruth say what they actually asked the AI to do.
+- Give speakers room to finish a thought. Keep a speaker's words and actions together. Use names, dialogue tags and viewpoint reactions early enough that nobody has to count backward to work out who's talking. Read the exchange aloud and cut any prompts that only cue the next answer.
 - Choose details that change how we read the moment. Keep the joke that tells us something about the person making it. Cut the detour that makes us forget what we wanted to know.
 - Trust the reader with the science. Explain the mechanism in plain English while someone has a reason to care. Once the reader can make the next inference, let them. Keep the acceleration and sense of possibility in the [manifesto](manifesto.md) central to the story.
 
