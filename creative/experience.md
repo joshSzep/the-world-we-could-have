@@ -1,17 +1,14 @@
 # A visit to 2046
 
-Aim for a single sitting, roughly 8,000 to 12,000 words. The first two sections are drafted. The remaining questions are invitations. Combine or retire them as the writing develops.
+Aim for a single sitting, roughly 8,000 to 12,000 words. The first three sections are drafted. The remaining questions are invitations. Combine or retire them as the writing develops.
 
 ## In the account
 
 1. [How Much Does Anything Cost?](../essays/01-cost.md) A hundred dollars, a piano and the limits of a billionaire's purchasing power.
 2. [What Do People Do All Day?](../essays/02-ambition.md) What the carpenter wanted, why beginners are everywhere and a benefit of employment that proved surprisingly hard to replace.
+3. [How Do You Get a Good Address?](../essays/03-address.md) A housing lottery, a walk in August and the distance between two kitchens in Koreatown.
 
 ## Questions to try next
-
-### How do you get a good address?
-
-A city can manufacture apartments faster than it can grow a sixty-year-old tree. Take two households to see the same place. Follow the one that loses out. How does Los Angeles stay habitable through a hotter summer, and what happened to all the space once set aside for cars?
 
 ### What do you want to be when you grow up?
 

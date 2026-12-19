@@ -14,6 +14,7 @@ This is a work of speculative fiction written as a visitor's guide. The narrator
 
 1. [How Much Does Anything Cost?](essays/01-cost.md) Try buying a piano. Then try hiring a carpenter who already has plans for Thursday.
 2. [What Do People Do All Day?](essays/02-ambition.md) Follow the carpenter to Pasadena and find out why a theater with forty-six members and ninety seats has a serious problem.
+3. [How Do You Get a Good Address?](essays/03-address.md) Two families want the apartment above a bakery in Koreatown. Follow the one that doesn't get it.
 
 ## Behind the essays
 
