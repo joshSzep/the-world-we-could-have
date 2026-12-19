@@ -6,4 +6,4 @@ Read the [manifesto](creative/manifesto.md), [premise](world/premise.md), [worki
 
 Check the [chronology](world/chronology.md) and relevant threads for dependencies. The premise records settled choices. Label new possibilities in planning notes and flag contradictions for Josh. Verify historical claims against sources and keep invented events distinct from research. Protect personal privacy. Josh's life is never blanket permission to publish identifying details.
 
-The novel archive is historical. Its cast, plot and instructions have no authority over the essays. Use straight quotes, ordinary punctuation and no em dashes.
+Use straight quotes, ordinary punctuation and no em dashes.

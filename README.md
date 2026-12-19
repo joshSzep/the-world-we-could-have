@@ -19,7 +19,7 @@ This is a work of speculative fiction written as a visitor's guide. The narrator
 
 The [working contents](creative/experience.md) sketch the questions ahead. The [premise](world/premise.md) and [chronology](world/chronology.md) describe how this particular future came about. The [2026 research notes](research/baseline-2026.md) separate the historical starting point from the imagined events.
 
-[Creative direction](creative/manifesto.md) | [Editorial principles](creative/editorial-principles.md) | [Earlier novel drafts](archive/novel/README.md)
+[Creative direction](creative/manifesto.md) | [Editorial principles](creative/editorial-principles.md)
 
 <p align="center">
   <a href="creative/cover.png"><img src="creative/cover.png" width="360" alt="The World We Could Have by Joshua Szepietowski. Friends picnic under an oak overlooking Los Angeles."></a>
