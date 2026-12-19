@@ -1,6 +1,6 @@
 # A visit to 2046
 
-Aim for a single sitting, roughly 8,000 to 12,000 words. The first four sections are drafted. The remaining questions are invitations. Combine or retire them as the writing develops.
+Aim for a single sitting, roughly 8,000 to 12,000 words. The first five sections are drafted. The remaining questions are invitations. Combine or retire them as the writing develops.
 
 ## In the account
 
@@ -8,12 +8,9 @@ Aim for a single sitting, roughly 8,000 to 12,000 words. The first four sections
 2. [What Do People Do All Day?](../essays/02-ambition.md) What the carpenter wanted, why beginners are everywhere and a benefit of employment that proved surprisingly hard to replace.
 3. [How Do You Get a Good Address?](../essays/03-address.md) A housing lottery, a walk in August and the distance between two kitchens in Koreatown.
 4. [What Do You Want to Be When You Grow Up?](../essays/04-education.md) Four hours and twenty minutes on an orbiting telescope, a remarkably attentive tutor and a first attempt at teaching eight-year-olds.
+5. [How Old Is Middle-Aged?](../essays/05-longevity.md) Five good years, a summer in Maine and a disagreement about how far ahead to read.
 
 ## Questions to try next
-
-### How old is middle-aged?
-
-A couple who expected to spend five healthy years together after retirement may have thirty. One has already made plans for all of them. Follow a real biological limit all the way through a family decision.
 
 ### Is that a friend of yours?
 
