@@ -98,3 +98,14 @@ She's been expecting it and has given some thought to what she's going to say. H
 
 "Can I talk to him?"
 
+She hands him the phone.
+
+The conversation lasts approximately twenty minutes. At one point he gets up, closes his bedroom door and asks his mother to please stop listening.
+
+By December he eats breakfast at his grandmother's house three or four mornings a week. He keeps a toothbrush there, has strong opinions about which of her neighbors are worth talking to and has acquired a working knowledge of several family disputes that predate his mother's birth.
+
+His mother occasionally finds herself in the rather peculiar position of learning things about her own childhood from her seven-year-old son.
+
+The two apartments are thirty-seven feet apart.
+
+It would be difficult to persuade either family to move to Malibu.
