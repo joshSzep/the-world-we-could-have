@@ -14,6 +14,7 @@ Humanity is the protagonist. The history is fixed. The reader gets to piece it t
 - [Experience](creative/experience.md) follows the reader through the decade.
 - [Editorial principles](creative/editorial-principles.md) guide the making and arrangement of individual pieces.
 - [Premise](world/premise.md) separates the history we've settled from the possibilities we're exploring.
+- [Working chronology](world/chronology.md) weaves the twelve threads together and flags open decisions. Contains spoilers.
 - [Ending](creative/ending.md) contains the final image and line. Spoilers ahead.
 
 [Notes for AI collaborators](AGENTS.md)
