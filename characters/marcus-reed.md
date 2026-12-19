@@ -1,6 +1,6 @@
 # Marcus Reed
 
-**Working character study | Spoilers through December 2036**
+**Working character study | Spoilers through December 2046**
 
 Marcus can sit at a poker table for three hours waiting for a good reason to put money in. He cannot let a silence last ten seconds after somebody asks him how work is going.
 
@@ -46,7 +46,7 @@ One possible private ambition for Natalie is to supervise younger clinicians. Sh
 
 **Avery, 17.** Academically ambitious and politically outspoken. Avery questions the price of college just as Marcus is privately beginning to doubt he can pay it. He gives a furious defense of higher education. He wants to be the father who says, "Apply anywhere. We'll figure it out." Give Avery a reason to remember those exact words.
 
-**Caleb, 14.** Quiet, affectionate, absorbed in making music on his computer. Marcus worries about his ambition. Try a Sunday when Caleb spends six hours working on the sound of a door closing and Marcus, who once spent a whole weekend on a progress bar, asks when he's going to get serious about something.
+**Caleb, 14.** Quiet, affectionate, absorbed in making music on his computer. Marcus worries about his ambition. Use the [opening chapter](../manuscript/01.md) for the door, the recording and the program they build together.
 
 **Patricia, 72.** Retired, living in Inglewood. Marcus calls every Sunday and quietly helps with expenses. She knows when he's calling from the car so Natalie won't hear. Sometimes she lets him get away with it. She has her own reasons to dread the conversation about what he can still afford.
 
@@ -110,9 +110,19 @@ His first attempt at an apology is an excellent account of what happened to the 
 
 The [guarantee](../world/premise.md) means Marcus can decline work without risking the essentials. It cannot make Natalie trust him or give the kids back the years they spent worrying. His hardest adjustment may be believing his family still wants him around when he has nothing to bring them.
 
-**Possible scene before the park.** Patricia and the grown children are at the kitchen table. No money, no stakes. Caleb has become a dangerous opponent. Marcus tries a ridiculous bluff. Patricia calls with bottom pair. Everybody laughs.
+**Possible family evening in 2036.** Patricia and the grown children are at the kitchen table. No money, no stakes. Caleb has become a dangerous opponent. Marcus tries a ridiculous bluff. Patricia calls with bottom pair. Everybody laughs.
 
 If these are the first cards he's touched in five years, establish why he feels safe playing and let him change his mind. A version where he sits with them, eats half the fruit and supplies obnoxious commentary can earn the same laugh. The point is that he stays for the evening.
+
+## The second decade | What he can promise
+
+**2037-2039, ages 57-59.** Housing is secure. Whether Natalie trusts him with a joint decision remains hers to decide. Try an offer to move closer to the children. For once he shows her every option before he works out which answer he wants. Keep recovery active when paychecks stop organizing the week.
+
+**2040-2043, ages 60-63.** He can obtain a finished cabinet this afternoon. Try giving him a year to learn to make one and a waiting list for a particular teacher. His skill at eliciting what people actually need could matter to the [neighborhood proposal](../creative/experience.md). Let somebody remember the years he couldn't keep a promise.
+
+**2044-2046, ages 64-66.** Caleb, now 34 by the close, can run a physical experiment as casually as he once tried a stairwell on a laptop. Marcus may be the one who needs showing how. Let an improvement in his health make a long apprenticeship worth starting. Whether he takes it, who shares his home and what contact he has with David are open.
+
+At the [park](../creative/ending.md) a free afternoon can still involve a choice between people he loves. Protect the final question.
 
 ## The life he expected
 
@@ -120,4 +130,4 @@ Without the singularity, he imagines himself at 56 leading a small engineering t
 
 ## Leave open
 
-The mechanics of the house loss, whether Natalie stays, the shape of recovery, the meeting with Daniel and who is present in December all depend on the ensemble. Keep the kitchen table provisional. The [last word](../creative/ending.md) still belongs to the park.
+The mechanics of the house loss, whether Natalie stays, the shape of recovery, the meeting with Daniel and who is present in December 2046 remain open. Keep the kitchen table provisional. The [last word](../creative/ending.md) still belongs to the park.

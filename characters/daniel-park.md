@@ -110,4 +110,4 @@ Without the singularity Daniel imagined a return to the old cutting rooms, good 
 
 ## Continuity
 
-Keep his sobriety date around January 2026 unless the opening interval changes. In December 2036 he is approaching his eleventh anniversary. The dates of the first meeting with Marcus and the first day of filming can move within that outline. Keep the marriage and his continuous sobriety intact. His last viewpoint scene need not be the [last scene of the novel](../creative/ending.md).
+Keep his sobriety date around January 2026 unless the opening interval changes. In December 2036 he is approaching his eleventh anniversary. The dates of the first meeting with Marcus and the first day of filming can move within that outline. Keep the marriage and his continuous sobriety intact. Use his own account of events if Marcus asks. Leave room for what Daniel chooses to keep private.

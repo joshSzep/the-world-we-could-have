@@ -120,3 +120,15 @@ Keep the summer library in its own city. In Los Angeles, leave the weather in th
 - **A place to go.** Follow someone who cannot safely stay home through an outage that lasts two nights. Include a person who needs powered medical equipment and a person who cannot leave a dependent behind. Who comes for them if the lift fails again?
 - **A cost that stays on the books.** Revisit the river below the mine in a dry year. Check the flow restriction against actual withdrawals. Follow used cells and worn drives from the [robot fleet](robotics.md) to the workers who take them apart.
 - **A loss that stays lost.** The new homes are safer. Nobody gets the old street back.
+
+## 2037-2046 | A cooler room on a hotter street
+
+**Direction.** Warming and loss persist. Adaptation, restoration and reduced pressure on particular ecosystems make many lives safer. Keep track of places people still have to leave.
+
+**2037-2039, proposed.** Repeat the library's heat survey in the same homes. Record indoor nighttime temperatures and who moved away. A better average can hide the disappearance of the most exposed households. Give a displaced tenant the ability to correct the map.
+
+**2040-2043.** A Los Angeles block could house everyone nearby during rebuilding by taking the one remaining patch of open ground. A competing plan leaves it available for shade and water retention. Publish cooling needs and walking distances for each phase, including construction. Ask whose windows face the afternoon sun and who has to reach a clinic on foot.
+
+**2044-2046.** Try staggered construction with temporary shade, accessible paths and emergency drainage. At the first hot spell a library stays open overnight because part of the plan fails. Compare outcomes with the former block and with households that moved. Count maintenance across a dry year.
+
+Return to the river below the mine. An orbital buyer taking fewer deliveries can ease pressure on new extraction. The public still has to fund cleanup, restore habitat and respect limits on water use. Give local residents control of a restoration decision.

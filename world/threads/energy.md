@@ -101,3 +101,15 @@ The credit covers actual eligible charges up to the household's entitlement. Add
 **Count what the machines consume.** The robotics working case implies about 294 TWh a year at the December 2036 fleet's assumed duty cycle. Add manufacturing and computing separately. At the depot, check how many vehicles and machines need the same charger before the morning round. At the mine, follow the water permit and the cost of restoring the land through to the price of a replacement battery.
 
 **Leave room for a different geography.** A cheap national average buys little for the district behind the washed-out road. Before choosing locations, find out who can authorize repairs, who stocks parts and who can enforce the guarantee when the local operator fails. Give the district that designed the spare parts pool a say in the international terms.
+
+## 2037-2046 | The price of a quiet evening
+
+**Direction.** Normal household electricity costs little or nothing at the point of use by 2046. Generation, storage, distribution, maintenance and land remain scarce at particular times and places. Leave the eventual generation mix open.
+
+**2037-2039, proposed.** Follow the old apartment account. The dispute between districts finally closes. At the next outage, the clinic keeps its service and a workshop loses a shift. A public ledger shows who chose the order. Compare hours of service and the ability to challenge an interruption alongside the household bill.
+
+**2040-2043.** The cooling plan for the block competes with a factory order and a computing reservation. The district can move two loads into daylight. People still need cool bedrooms after sunset. Fund shade, insulation, local storage and a second connection before promising service in a hot week. Give the supplier of David's long-delayed transformer a full order book even after its new line opens.
+
+**2044-2046.** Try an orbital solar installation serving factories in orbit. Keep any experiment delivering power to Earth separate from dependable terrestrial supply. Test each proposal against storage, transmission losses, replacement parts and a missed delivery. Neither a commercial fusion breakthrough nor power beamed from space is required for the guarantee.
+
+In a dry year trace the water and material cost of another data center. Give the community downstream an enforceable limit that survives a shortage.

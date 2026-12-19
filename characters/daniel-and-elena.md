@@ -30,7 +30,7 @@ Let the date improve slowly. He asks if she likes her work and gets a well-rehea
 
 The staff are stacking chairs when they finally go. He mentions that he doesn't drink early enough for her to know what she's agreeing to on the second date. Leave his full history for a conversation he chooses to have.
 
-**Viewpoint to try.** Give the dinner to Elena. Give Daniel the next morning, when he has to decide whether the pleasure of last night is a good reason to cancel plans with his sister. He keeps the plans.
+**Private history.** Daniel considers canceling plans with his sister the morning after the dinner. He keeps the plans.
 
 ## 2030 | The family screening
 
@@ -86,7 +86,7 @@ That night she asks where the original is. She wants to watch it again.
 
 They start talking about what they might do with the rest of their lives. Elena would like to take a long trip. Daniel has been offered several uninterrupted months to work on something he hasn't chosen yet. They spend most of the evening considering whether they would enjoy traveling together for that long. Neither has opened the banking app.
 
-**Optional conversation with Marcus, before the [park](../creative/ending.md).** Let the two men remember 2032, when Daniel was 41 and Elena was still his girlfriend.
+**Optional conversation with Marcus, in 2036.** Let the two men remember 2032, when Daniel was 41 and Elena was still his girlfriend.
 
 > "You know what's weird?" Daniel said. "I think I was already pretty happy."
 >

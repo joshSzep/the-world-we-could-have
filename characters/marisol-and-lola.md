@@ -34,7 +34,7 @@ Sofia arrives in spring 2035. Marisol is 38. Valeria holds up the phone. Let med
 
 ## 2036 | Two decisions
 
-Sofia says Lola before Mama. Marisol hears herself call Lola family. On a Tuesday evening she reads the migration agreement and asks [what Lola wants](lola.md#the-upgrade--proposed-chapter-ending-2036). She declines the upgrade. Give the household enough ordinary days afterward for the reader to see that Lola is still there.
+Sofia says Lola before Mama. Marisol hears herself call Lola family. On a Tuesday evening she reads the migration agreement and asks [what Lola wants](lola.md#the-upgrade--possible-scene-2036). She declines the upgrade. Give the household enough ordinary days afterward for the reader to see that Lola is still there.
 
 **Travel is a separate political decision.** Establish the ability to leave and return before November. One possibility is a fictional US reform granting longtime residents a route to permanent status. Show who fought for it, when Marisol applied and the moment she gets confirmation she can come back. Leave the precise measure and documents open for research. The [December agreement](../world/premise.md) guarantees five material necessities. It comes too late to explain this trip and settles no question of entry.
 
@@ -88,6 +88,6 @@ On the last night Sofia falls asleep in Patricia's arms in the kitchen.
 
 ## December 2036 | Home
 
-Try a mid-November arrival and an early December return. Establish Patricia's own travel options separately if she accepts. Let Marisol and Sofia walk back into their home in Los Angeles before the last Monday. The ordinary return matters as much as the reunion.
+Try a mid-November arrival and an early December return. Establish Patricia's own travel options separately if she accepts. Let Marisol and Sofia walk back into their home in Los Angeles in early December 2036. The ordinary return matters as much as the reunion.
 
 Marisol is 39. She can plan to be present for her daughter's childhood. She still likes expensive perfume and would like more space. Lola and Sofia are working on colors. Leave attendance at the final gathering open.

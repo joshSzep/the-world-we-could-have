@@ -60,7 +60,7 @@ One afternoon Patricia calls Lola a piece of software.
 
 Marisol says it so quickly that she spends the rest of the afternoon considering whether she meant it. She did.
 
-## The upgrade | Proposed chapter ending, 2036
+## The upgrade | Possible scene, 2036
 
 It was a Tuesday evening. Sofia was asleep. Marisol sat on the couch eating cereal out of a mixing bowl, reading the migration agreement for the third time.
 

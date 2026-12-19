@@ -34,7 +34,7 @@ A cheap generator can be on the wrong side of a congested line. For any claim of
 
 ## 4. Employment | A vacancy that never opens
 
-The [ILO's 2025 exposure study][labor] found roughly one worker in four in an occupation with some exposure to generative AI. Its central expectation was that most affected jobs would change. The scale of displacement in our decade requires a departure from that expectation.
+The [ILO's 2025 exposure study][labor] found roughly one worker in four in an occupation with some exposure to generative AI. Its central expectation was that most affected jobs would change. The scale of displacement in the first decade requires a departure from that expectation.
 
 The [ILO's early 2026 outlook][work] projected 4.9% global unemployment and a broader jobs gap of 408 million people seeking paid work. These are forecasts using different definitions. Someone who wants work can fall outside the formal unemployment count.
 
@@ -50,7 +50,7 @@ The [US FDA's 2023 sickle cell approvals][drug] included Casgevy, a treatment us
 
 ## 6. Geopolitics | The price of cooperation
 
-[SIPRI][war] estimates world military spending reached $2.887 trillion in 2025, up 2.9% in real terms, the eleventh annual increase in a row. The agreement at the end of our decade must be attractive to governments still prepared to spend heavily against one another.
+[SIPRI][war] estimates world military spending reached $2.887 trillion in 2025, up 2.9% in real terms, the eleventh annual increase in a row. The agreement in December 2036 must be attractive to governments still prepared to spend heavily against one another.
 
 *What can two rivals agree to keep delivering during a diplomatic rupture? What does an importing country hold in reserve if either side walks away?*
 
@@ -98,7 +98,7 @@ The [Euclid Consortium's DR1 Foundation release][science] made observations cove
 
 *What if the discovery of the decade is made in an old public dataset? Which observation could prove it wrong, and who controls the telescope time?*
 
-## Read the ending backwards
+## Read the 2036 guarantee backwards
 
 Three further constraints matter across almost every thread.
 

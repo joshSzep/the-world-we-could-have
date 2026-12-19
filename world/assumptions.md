@@ -16,11 +16,11 @@ AI advances fastest where output is cheap to check. Software tests and repeatabl
 
 Automated labs can schedule experiments, record failures and share results. Faster iteration depends on instruments, technicians and independent replication. Waiting for a tree to grow or a patient outcome to mature still takes time.
 
-**Pressure test.** Give a decisive experiment a waiting list. Which finding survives replication in a lab using different equipment? Biology can remain stubborn throughout the decade.
+**Pressure test.** Give a decisive experiment a waiting list. Which finding survives replication in a lab using different equipment? Biology can remain stubborn throughout both decades.
 
 ### 3. Automation earns its keep in ordinary places
 
-Standardized crates, washable surfaces and interchangeable parts can make physical automation economical. Homes acquire specialized devices and shared repair services. The world can reach the ending without a humanoid in every kitchen.
+Standardized crates, washable surfaces and interchangeable parts can make physical automation economical. Homes acquire specialized devices and shared repair services. The world can reach the 2036 settlement without a humanoid in every kitchen.
 
 **Pressure test.** Price a delivered meal including power, breakdowns, remote assistance, replacement parts and the trip upstairs. Count the people still on call. If the cheap meal depends on somebody too poor to refuse that work, the ending fails its own test.
 
@@ -57,3 +57,18 @@ A plausible route is years of local provision followed by reciprocal access, sha
 5. What exactly changes in December 2036 that could not have happened the month before?
 
 Keep the closing image in mind while answering. Someone in the park may have worked that morning. What matters is whether they could have declined.
+
+## From a guarantee to a life with little use for cash
+
+These are fictional checks for 2037-2046. Keep accounts for the household, the provider and the scarce resource. A price of zero in the first can coexist with rising demand and a queue in the other two.
+
+| Test | Try this case | What would break it? |
+| --- | --- | --- |
+| Everyday access | Take a week of meals, transit, ordinary power, care and computation. Trace the public or cooperative payment, capital renewal and emergency reserve. | An employer, a phone upgrade or a refundable deposit is the only way in. |
+| Refusing work | A service needs 30 staffed shifts. Twenty-four are accepted at the initial offer. Four more are covered after redesign and two by a paid reserve. | Counting the same two people as both relief and normal coverage. |
+| Housing | Forty households want to stay. Eight new homes fit on available ground. Move eight households once, free their old plots, repeat in five groups including the first. | Demolition needs more than eight adjacent vacancies. Accessible homes, water, rights of return or consent are missing. |
+| Scarcity | A workshop can supply 100 machine-hours. Set aside 20 for repairs and 20 for urgent work. Three projects ask for 30 each. | Treating all 90 requested hours as delivered. Record who waits for the missing 30 and who hears the appeal. |
+| Participation | Follow a household from a human-administered region to one relying on superintelligences. Count time to recover access after a failed transfer. | Equating signature of the guarantee with delegation of political power. |
+| Space | Track a tonne accepted in orbit from extraction through refining, transport, rejection and reuse. Compare with delivery to the same orbit from Earth. | Counting all ore as usable metal or claiming a saving on Earth for a structure nobody would have launched. |
+
+Before saying a category has become abundant, compare the two men's experience with somebody who lacks a permanent address, someone who needs an accessible interface and someone who declined data sharing. Record the last item each paid for and the first request each was refused.

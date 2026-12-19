@@ -102,10 +102,18 @@ The law survives if the system disappears. The system retains the practical abil
 
 Keep the [civil rights case](threads/consciousness.md) separate. The captioner's right to counsel gives it no industrial leverage. The industrial system exercised leverage months before the statute passed. The novel never establishes whether either experiences compassion.
 
-Put the unanswered request in the November minutes. Leave the applause in October. A vote to eat is a poor measure of how much authority anyone meant to give away. Let Monday belong to the people in the park.
+Put the unanswered request in the November minutes. Leave the applause in October. A vote to eat is a poor measure of how much authority anyone meant to give away. Let December 22 show what the guarantee buys. The park comes ten years later.
 
 ## Questions before fixing the history
 
 - Can a government copy, replace or compel the system quickly enough to wait it out? Price the alternatives using the industrial schedules. Give the strongest holdout a genuine success.
 - What gets the last holdout to admit an independent reviewer, especially if its rulers can afford to wait? A right at the next border does nothing for someone who cannot leave. Resolve coverage before claiming universality.
 - Who pays the worker-owned shop for what it lost? The story should remember at least one person injured by the means of winning a right they wanted.
+
+## The precedent after 2036
+
+The system that made the offer is one actor among several. The ultimatum secures the five essentials. It grants no general right to govern. A signatory can administer its commitments entirely through humans. In the second decade many populations separately authorize superintelligences to administer public functions.
+
+Test the distinction in a renewal vote. Someone campaigns to dismiss the administrator while keeping every guarantee. The dismissal succeeds. Does the losing system hand over records, contracts and access in time for Tuesday's deliveries? Follow the [appeal](threads/government.md) and the cost of keeping an alternative available.
+
+David can win that safeguard without settling what would happen in the next global emergency. Benevolence is genuine. The price of the precedent stays open in 2046.

@@ -1,50 +1,46 @@
 # Narrative design
 
-*The World We Could Have* is an ensemble novel for adults. The protagonists live in greater Los Angeles. Their lives span a broad economic spectrum, and their relationships carry us from December 2026 to December 2036. The intended emotional destination is optimism.
+An adult science fiction novel in four parts, December 2026 to December 2046. The reader gets to live through the singularity and then spend ten years finding out what it made possible. Follow [Marcus Reed](../characters/marcus-reed.md) and [David Bennett](../characters/david-bennett.md) in greater Los Angeles.
 
-## Building the ensemble
+## Two ways into the same future
 
-Start with a life each person would have led if the singularity had never happened. What did they think they would be doing in ten years? Who was counting on them? Give them a plan worth interrupting.
+In [Chapter 1](../manuscript/01.md) Marcus calls a bluff and David gives him two years. They both want the technology to work. David can decide who owns the machines. Marcus goes home and helps his son build something he can't afford. In twenty years the boy will have access to industrial capabilities his father can barely imagine. What could David still offer him?
 
-Seven protagonists carry the decade. [David and Marcus](../characters/README.md) share a history at Meridian Systems. [Daniel and Elena](../characters/daniel-and-elena.md) build a life together as the city changes around them. [Grace and Peter](../characters/grace-and-peter.md) fall in love later in life. [Marisol and Lola](../characters/marisol-and-lola.md) spend a decade becoming family. [Isaiah and June](../characters/isaiah-and-june.md) build a relationship across two worlds as he discovers a purpose in marine restoration. The distribution of viewpoints remains open.
+Use chronological close third person, past tense. One viewpoint per chapter. Change viewpoint when the other man has a more consequential decision to make. Let news travel by a credible route. One man can go years without knowing what a signature cost the other. Keep their lives large enough to surprise each other.
 
-| Protagonist | Age in 2026 | Starting point |
-| --- | ---: | --- |
-| [David Bennett](../characters/david-bennett.md) | 44 | An AI infrastructure entrepreneur in Pacific Palisades who could become a billionaire |
-| [Elena Vasquez](../characters/elena-vasquez.md) | 38 | An emergency physician in Los Feliz with a high income and considerable student debt |
-| [Marcus Reed](../characters/marcus-reed.md) | 46 | A senior software engineer in Culver City whose household depends on his next paycheck |
-| [Grace Nakamura](../characters/grace-nakamura.md) | 52 | A fifth-grade teacher living in Pasadena who plans to spend her retirement helping in the classroom |
-| [Daniel Park](../characters/daniel-park.md) | 35 | A freelance film editor in Echo Park rebuilding his life in recovery |
-| [Marisol Reyes](../characters/marisol-reyes.md) | 29 | A hotel housekeeper living in Koreatown who helps support her family in Guadalajara and plans to start a cleaning company |
-| [Isaiah Brooks](../characters/isaiah-brooks.md) | 16 | A high school junior in Crenshaw trying to choose between college, the family repair shop and a dozen other futures |
+The [supporting cast](../characters/README.md) is available when a relationship or consequence warrants it. Keep chance encounters rare. Someone can benefit from a stranger's work without meeting them. A compelling life in the notes earns no automatic introduction, chapter or invitation to the park.
 
-Before outlining chapters, map the relationships. Give some people a shared history that predates the first page. Find a reason for others to meet again after their first encounter. Leave room for two people who matter deeply to the same friend and never meet.
+## Four parts
 
-Let the city change around them. A commute can eat the only hour a couple has together. A school pickup can become a friendship. Somebody may know the inside of a mansion very well and have no idea how to get home from it after the last bus.
+These are working proportions for 120,000 words. The calendar midpoint arrives well before the midpoint in pages. Move fast through familiar ground and spend roughly 40% of the book in the 2040s.
 
-## Form and scale
+| Part | Period | Share | Words | Proposed dramatic turn |
+| --- | --- | ---: | ---: | --- |
+| I. Acceleration | 2026-2030 | 15% | 18,000 | A system the men improve together helps David choose a future for Meridian without Marcus. |
+| II. Dislocation | 2031-2035 | 20% | 24,000 | Factories can replace what the Reeds lose. Nobody can tell them how to pay for it. David helps give one system the leverage to force the issue. |
+| III. The Transition | 2036-2039 | 25% | 30,000 | The ultimatum wins a material guarantee. People then decide how much power to delegate voluntarily. |
+| IV. The World We Could Have | 2040-2046 | 40% | 48,000 | The men try to build something in a world where everyone they need can say no. |
 
-Rotating close third person is the leading proposal. Try the same consequential moment from two perspectives before settling the voice. Keep the version that makes the choice hardest to live through. Return to the other person when the consequences reach them.
+## A route through the book to test
 
-A working range of 100,000 to 130,000 words gives the decade room to breathe. Test it against the cast and the pace of actual chapters. The [chronology](../world/chronology.md) tracks causality. Chapter order follows the lives of the characters.
+**Acceleration.** Keep the poker game. Try David next. A lab wants to reserve the output of an entire new facility for experiments no human has proposed yet. Accepting means abandoning a promise to an existing customer. Give Marcus a better way to honor both contracts. In 2028 David signs the restructuring anyway. Let a later automated invitation to the home game reach Marcus with $2,347 in checking.
 
-## Six movements
+**Dislocation.** Follow the industrial acceleration through a factory order David can bring forward and a mortgage payment Marcus cannot postpone. Keep the debt and the deception that preceded the collapse. In 2033 make the near-nuclear crisis interrupt an immediate decision. Give the men different evidence about what happened. Let the inquiry correct one of them years later.
 
-These are guides for pacing. They need never appear as part titles. Dates are provisional, and people can be in very different emotional circumstances on the same day.
+**The Transition.** David can want every clause and fight the means of winning it. Let Marcus see the cost of one more delay. Give December 22, 2036 to a person making a choice they couldn't risk the week before. Move on through three years of failed deliveries, working appeals, extraordinary successes and contested votes. Try a reunion over a practical disagreement. A decade apart should have changed what each finds funny about the other.
 
-| Movement | Period | What the reader experiences |
-| --- | --- | --- |
-| Recognition | 2026-2028 | Familiarity and curiosity. Give readers a reason to look forward to seeing these people again. |
-| Acceleration | 2029-2031 | Excitement gives way to unease. A character makes a sensible commitment that becomes impossible to keep before the ink is dry. |
-| Dislocation | 2032-2033 | Slow down. Stay with the household after the eviction, through the first night and the next morning's school run. |
-| Possibility | 2034-2035 | People try arrangements that fail, borrow from one another and win changes they can rely on. Give a small success time to travel. |
-| The Ultimatum | 2036 | Someone can applaud a warning about AI power and vote against the speaker. Let the reader understand both decisions. |
-| Liberation | December 2036 | The reader has learned to expect another interruption. Let an ordinary plan hold long enough for relief to turn into pleasure. |
+**The World We Could Have.** Give discovery a sustained plot. Here is one proposal, open to replacement. Tenants in a hot LA neighborhood want to rebuild their block without scattering everyone who lives there. For the first time a group of ordinary residents can command a design team, a factory and a fleet. The scarce thing is a place to live together while the old buildings come down.
 
-## A scene to test
+- In 2040 Marcus helps residents try hundreds of designs. The favorite fails when a resident asks where her father will sleep during construction. Marcus recognizes the temporary address problem from his own loss.
+- In 2041 let a clinic change what one family expects to be physically able to do in ten years. A recovered ability changes the design they want. Give the experience a whole chapter if it earns one.
+- In 2042 David offers financing and asks for a timetable. The residents can get the materials without him. The one person he wants to hire has other plans. Let him discover a useful role he cannot buy.
+- In 2043 two superintelligences disagree over reserving the last nearby parcel for housing or flood protection. The electorate can demand a third proposal. Follow the cost of waiting through another summer.
+- In 2044 a resident suggests building on the edge of an occupied site and moving neighbors once, a few homes at a time. Give an affected household the right to refuse. The trial changes the assembly's decision.
+- By 2045 an orbital production milestone alters an industrial order on Earth. David can watch machines expand faster than he once thought possible while the block still waits for people to agree. Give the reader time to explore both scales.
+- In 2046 show the result in use, including a trade nobody anticipated. Let one of the men ask the other for a day of his time. Leave room for simple pleasure before the [last Monday](ending.md).
 
-Two old friends finally have a Friday free. One has just won a shorter week. The other has lost a cleaning shift. He wants to go fishing. She needs him to introduce her to somebody hiring. He has already bought the bait.
+Protect the adventure. A project can take years without filling every chapter. Cross a city, learn a craft, follow a discovery beyond either man's understanding and let someone waste a perfectly good afternoon. The [chronology](../world/chronology.md) gives constraints and possible scenes.
 
-Try writing the drive home. Decide who knows about the lost shift, when the subject comes up and which of them is still hoping to go again.
+Try a later echo of [Chapter 1](../manuscript/01.md). Marcus wants to hear what the courtyard will sound like before they build it. Caleb asks his father for a recording. By the time he visits, his father has a booking at a public fabrication yard. They can put up the walls full size, bring the neighbors over and sit down to dinner there. Somebody at the far end of the table hears every word of a private conversation in the next apartment. They have until morning to change the order.
 
-The [ending](ending.md) returns to the value of an afternoon. Decide who is there only after we know whose company the reader will miss.
+Keep the viewpoint honest and the [voice](editorial-principles.md) consistent.

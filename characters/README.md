@@ -1,11 +1,18 @@
-# The Los Angeles ensemble
+# Marcus, David and the people around them
 
-Working notes for the novel. Spoilers throughout. The [narrative design](../creative/experience.md) tracks the seven protagonists. Ages here are for December 2026. The [world chronology](../world/chronology.md) governs the timing of public events.
+Working notes for the novel. Spoilers throughout. The [narrative design](../creative/experience.md) follows two protagonists through December 2046. Ages here are for December 2026. The [world chronology](../world/chronology.md) governs the timing of public events.
 
 | Character | Home | What they want | What they have trouble admitting |
 | --- | --- | --- | --- |
 | [David Bennett](david-bennett.md), 44 | Pacific Palisades | To make it possible for everybody to live without a job | He can already do that and the idea terrifies him. |
 | [Marcus Reed](marcus-reed.md), 46 | Culver City | To be the person his family can always count on | He needs help and has spent years making sure nobody knows it. |
+
+## Supporting cast
+
+These 2026-2036 studies preserve people we may meet through Marcus or David. Keep their established relationships if used. Private scenes are background unless one of the two men can credibly witness or learn about them.
+
+| Character | Home | What they want | What they have trouble admitting |
+| --- | --- | --- | --- |
 | [Daniel Park](daniel-park.md), 35 | Echo Park | To be trusted with work he loves again | He worries that he got sober too late to save his career. |
 | [Elena Vasquez](elena-vasquez.md), 38 | Los Feliz | To give people care they can count on after they leave her department | She likes being the person who takes charge, even at home. |
 | [Grace Nakamura](grace-nakamura.md), 52 | Pasadena | To choose her last class and enjoy the years that follow | She worries that people will stop coming over when they no longer need her help. |
@@ -18,7 +25,7 @@ David personally interviewed Marcus. They share a genuine professional regard, o
 
 Keep David and Rebecca's marriage under strain, his role in developing the infrastructure behind the ultimatum and his opposition to its coercion. Keep Marcus's earlier debt separate from the later damage as financial pressure changes his relationship with poker. Both men get to be funny, generous and wrong.
 
-[Daniel and Elena](daniel-and-elena.md) meet in 2029 and marry in 2034. They stay happily together without children. Daniel remains sober throughout the decade. His possible friendship with Marcus gives the two households a connection outside Meridian.
+[Daniel and Elena](daniel-and-elena.md) meet in 2029 and marry in 2034. They stay happily together without children. Daniel remains sober. His possible friendship with Marcus gives the two households a connection outside Meridian.
 
 Grace welcomes Daniel to the Thursday sangha. They become friends. She meets [Peter Wallace](peter-wallace.md) in 2028 in the school garden. [Their relationship](grace-and-peter.md) begins in 2029 and continues through the loss of her teaching position in 2034 and into 2036.
 
@@ -57,6 +64,9 @@ One day after the announcement, somebody calls Marcus to ask where the instructi
 | 2031-2033 | Natalie discovers the deception. The Reeds lose the house in the ensuing crisis. Meridian expands into industrial coordination. | Keep the consequences close to the Reeds. A national employment figure cannot tell Natalie when Marcus first lied. |
 | 2034-2035 | Meridian helps develop the industrial system. Marcus begins accounting for what he did. | Give both men relationships that can survive the other man's absence from the chapter. |
 | 2036 | David opposes the [ultimatum](../world/ultimatum.md). The [guarantee](../world/premise.md) changes what both families can count on. | A public hearing can bring David back into Marcus's life without a chance encounter. Leave the possibility of direct contact open. |
+| 2037-2039 | A guarantee becomes a dependable service, then voters begin delegating administration. | Try reconnecting the men when Marcus asks who chose the alternatives on a local ballot. David expected him to ask for a favor. |
+| 2040-2043 | An ordinary group can direct industrial resources. | Let Marcus make a commitment David cannot hire him away from. Test their friendship against a genuine conflict of priorities. |
+| 2044-2046 | An appeal changes a public project. Their children have plans neither father controls. | Give the outcome time to change ordinary life. Leave the last Monday to one viewpoint. |
 
 ## Keep the accounts straight
 
@@ -64,8 +74,9 @@ One day after the announcement, somebody calls Marcus to ask where the instructi
 - Marcus knows who approved the layoffs. He cannot know what David asked in the room. Decide whether David contacts him personally before the official notice.
 - David's private game and the public card rooms where Marcus tries to earn a living are separate. The invitation is a temptation. It need never become a lost buy-in.
 - By December 2036 Sophie is 23, Ethan 21, Avery 27 and Caleb 24. Give the adult children lives that have continued between scenes.
+- In December 2046 Marcus is 66, Natalie 64, Avery 37, Caleb 34 and Patricia 92 if living. David is 64, Rebecca 63, Sophie 33 and Ethan 31. Keep chronological ages even if treatment restores function.
 - Neither man needs the other to redeem him. Try a reunion only if each has something at stake beyond explaining the last eight years.
 
-## Questions for the ensemble outline
+## Questions for the two-viewpoint outline
 
 Who besides Rebecca knew David when her income paid the bills? Which friend of Natalie's knows a version of the family finances that Marcus invented? If Marcus and Daniel meet in recovery, what brings them back into each other's lives on a day when neither needs rescuing?

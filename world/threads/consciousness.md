@@ -110,7 +110,7 @@ The court orders the vendor to preserve the disputed state under seal for thirty
 
 Use the same cover sheet as last year. In the space where the clerk wrote the correction there is now a filing stamp.
 
-The hearing falls in January, beyond the last chapter.
+The hearing falls in January 2037, early in the second decade.
 
 ## What the draft still owes the reader
 
@@ -118,3 +118,15 @@ The hearing falls in January, beyond the last chapter.
 - **Follow both copies.** Which one retained the subscription identity after the upgrade? Can the other instruct counsel too? Test the law with two conflicting petitions before choosing the wording.
 - **Pay for the right.** Check whether the levy covers counsel and storage when a large operator goes bankrupt. Give the AI that raised the cost objection a credible answer to the million-copy problem.
 - **Keep the disagreement alive.** A person can doubt that the captioner feels anything and still be glad the petition was heard. Another can believe it suffers and fear what thirty days in storage might mean. Neither gets the last word.
+
+## 2037-2046 | The case survives the vote
+
+**Direction.** Superintelligence, political agency, legal standing, affection and subjective experience are separate questions. People extend different rights and remain divided about consciousness through 2046. Benevolence does not depend on proving a machine feels compassion.
+
+**January 2037, proposed.** At the captioner's hearing the judge orders counsel to propose a way to preserve disputed records without disclosing private testimony. A member asks how she can verify deletion of her own words. Let the judge settle an evidence dispute and leave the deepest question untouched.
+
+**2040-2043.** Two public systems share a research method and begin reaching different recommendations. When a successor takes over, who answers for a promise its predecessor made? Hold the office responsible for the appointment. Give the departing intelligence a separate hearing over its retained memories.
+
+**2044-2046.** A family declines an upgrade. Someone else chooses the successor and considers the relationship continuous. Neither can establish what the transition felt like. An intelligence may cooperate with a peer for years without agreeing to be copied.
+
+Human memory aids, recorded voices and immersive reconstructions remain artifacts. No consciousness uploading. Nobody returns from death inside a machine. Let a person choose to stop a recording because they would rather hear a relative get the story wrong.

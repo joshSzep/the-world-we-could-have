@@ -122,3 +122,15 @@ Try the first morning after someone quits. Their account still works.
 - If the last form loses the employer field while access still depends on private hardware or a fixed address, the promise is hollow. Test it with someone leaving both a job and a home.
 
 The largest open artistic choice is when the public recognizes what has happened. My vote is to let readers notice the shrinking intervals before any publication calls it the singularity.
+
+## 2037-2046 | Who decides what to try next?
+
+**Direction.** Several genuinely benevolent superintelligences cooperate, disagree and help create successors. They come from different research traditions and carry different obligations. Keep the industrial negotiator, a regional administrator, individual companions and the whole community distinct. No single intelligence speaks for all of them.
+
+**2037-2039, proposed.** The research backlog moves from generating experiments to deciding which measurements deserve another season, a scarce instrument or a volunteer's time. An independent lab reproduces a startling result, then discovers both teams inherited the same test. David asks for the cost of keeping a rival method alive. It includes ten years of apparently unproductive work.
+
+**2040-2043.** Give two systems the same observations and different promises to keep. One has committed to keeping families together through construction. Another is responsible for keeping the neighborhood habitable during extreme heat. They agree on the forecast. They disagree on how much danger today's residents may accept for the people moving in later. Show the [public choice](government.md) and the changed plan.
+
+**2044-2046.** A research result survives independent predictions before anyone can explain why it works. Let a curious person use a small piece of it at home, then ask for an explanation that neither system can yet give at human scale. Elsewhere a resident uses a share of public computing to commission a competing design. Equal access to a capable assistant still leaves a queue for an industrial simulation.
+
+Track which records can travel, what depends on the operator and who can refuse a new version. Disagreement offers no proof of consciousness or independent judgment. Trace common training, hardware and incentives before trusting a second opinion.

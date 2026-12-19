@@ -1,8 +1,8 @@
 # Manifesto
 
-*The World We Could Have* is optimistic near-future science fiction for adults. **The technological singularity is the subject of the novel.** Seven people in Los Angeles give the reader seven ways to live through it, from December 2026 to December 2036.
+*The World We Could Have* is optimistic near-future science fiction for adults. **The technological singularity is the subject of the novel.** Marcus Reed and David Bennett give us twenty years in Los Angeles, from December 2026 to December 2046. Through their friendship, estrangement and possible reunion, let the reader experience the transformation of civilization.
 
-We want someone to close this book feeling glad to be alive at the beginning of this decade.
+We want someone to close this book feeling glad to be alive at the beginning of this transformation.
 
 Give them a reason to feel that excitement in the first chapter. What happens when AI can do the research that makes the next generation of AI possible? Let somebody at the table understand enough to be thrilled by the prospect and enough to wonder how much time he has left in his job.
 
@@ -20,7 +20,7 @@ One of the central pleasures of this novel is watching ordinary people gain abil
 
 In [Chapter 1](../manuscript/01.md), Caleb wants a piece of software that costs six hundred dollars. His father helps him build the part he needs. Then Marcus leaves the room. By the time he comes back, Caleb has added a stairwell and taught the program how it should sound using a video he already had on his phone. Give us that second discovery. What does someone do with a new ability once they're free to follow their own curiosity?
 
-Let the scale grow over the decade. Early on, a reader might put the book down to try something that very evening. As robotics brings the same possibilities into the physical world, let them imagine what they could build, where they could go or what they could help restore. Show how the equipment gets into their hands and who still has to wait.
+Let the scale grow over twenty years. Early on, a reader might put the book down to try something that very evening. As robotics brings the same possibilities into the physical world, let them imagine what they could build, where they could go or what they could help restore. Show how the equipment gets into their hands and who still has to wait.
 
 We want readers to catch themselves making plans for their own lives.
 
@@ -32,13 +32,19 @@ Los Angeles gives these lives room to collide. A shorter workweek gives one pers
 
 Let them be funny, vain, difficult and generous. Give them something to talk about besides the future. A reader who cares whether they ever get to play cards will understand what a day is worth.
 
+## Stay for the world they built
+
+The December 2036 settlement gets us halfway through the calendar. Give the next ten years the same curiosity we gave the intelligence explosion. What can a neighborhood attempt with the manufacturing capacity of a small country? What can a billionaire offer someone who already has enough? Let a project outgrow the ambitions of the person who started it.
+
+Keep Earth home. Let Caleb at thirty-four show his father something as astonishing to Marcus as the stairwell was when Caleb was fourteen. Give us the pleasure of seeing what has become routine in the meantime. A trip to the clinic, a fight over who gets to build on an empty lot or a long afternoon with a friend can tell us how much has changed.
+
 ## Earn the optimism
 
 The title says *could*. Every gain in productive capacity opens a political question. Who owns it? Who can afford to say no to a shift? Give the people who win a better arrangement as much ingenuity as the people who build the machines. Allow them to disagree about the price long after they accept the bargain.
 
 Hope must be earned. The losses of the decade will still have happened. What changes is what the next person has to fear.
 
-When revising a major turn in the story, ask what became possible, how it happened and whose choices changed. If we could lift the singularity out of the book and leave the same decade of decisions intact, we have lost the story.
+When revising a major turn in the story, ask what became possible, how it happened and whose choices changed. If we could lift the singularity out of the book and leave the same twenty years of decisions intact, we have lost the story.
 
 By the last Monday, an ordinary afternoon should feel extraordinary. When the reader looks up from the page, we want the thought to follow them into their own life.
 

@@ -1,14 +1,16 @@
-# A private chronology of the decade
+# A private chronology | December 2026 to December 2046
 
-**Working draft for Josh. Spoilers throughout.** The [premise](premise.md) and [ending](../creative/ending.md) define the agreed history. The twelve threads supply proposals. Dates within years, connections between people and places, and the settlement described here are proposed decisions. This is the record we would write from. Each protagonist knows only part of it. Use these incidents to test the plot against the world. Chapter order and viewpoint remain open.
+**Working draft for Josh. Spoilers throughout.** The [premise](premise.md) and [ending](../creative/ending.md) define the agreed history. The [twelve threads](premise.md#twelve-threads-to-develop) supply proposals. Dates within years, connections between people and places, and the detailed mechanics of the settlement are proposed decisions. This is the record we would write from. Each protagonist knows only part of it. Use these incidents to test the plot against the world. Chapter breaks and the choice between Marcus and David remain open.
 
-## What holds the decade together
+The first decade establishes the material guarantee. The [second decade](#2037-2046--what-people-do-with-it) follows its consequences. Keep only Marcus and David as viewpoints. Scenes outside their reach are background for the decisions they encounter.
+
+## What holds the first decade together
 
 A school district needs an extra bus just as the wages that funded it disappear. By the end of the decade the drivers have helped change who can eat in another country.
 
 Follow the distance between those events. The machines make it possible to feed more people. A driver knows which children a rule about permanent addresses will leave out. Somebody has to get that knowledge into the rule.
 
-The fixed destination is a December 2036 international guarantee. A person can decline paid work and retain food, housing, healthcare, education and computing. Trade, private property and paid work continue. The proposed route runs through three bargains, each of which can fail independently.
+The first decade turns on the December 2036 international guarantee. A person can decline paid work and retain food, housing, healthcare, education and computing. Trade, private property and paid work continue. The proposed route runs through three bargains, each of which can fail independently.
 
 - **Buy capacity in advance.** In return for financing equipment or keeping a supplier alive, public buyers secure delivery rights, repair access and paid standby time. Test the contracts on a bad day.
 - **Give the person a claim.** A provider's promise to a city is little use to the patient left in bed. Residents win a way to get a decision changed while it can still help.
@@ -32,7 +34,7 @@ For the December case, put the apartment district inside the coastal region. The
 
 ## December 2026 | Keep the address
 
-A utility sends a disconnection warning. The school board votes to leave a bus stop outside the same building. The secretary records a parent's objection to the crossing. Try opening with a parent at the meeting who has the unopened bill in a coat pocket.
+A utility sends a disconnection warning. The school board votes to leave a bus stop outside the same building. The secretary records a parent's objection to the crossing. Try showing a parent at the meeting who has the unopened bill in a coat pocket.
 
 Elsewhere a lab reports a record number of experiments. Its reviewers are falling behind. A trade journal's wide photograph of a factory demonstration shows the technician and jig that make it work. Preserve both details for the years when the published figures get spectacular.
 
@@ -128,7 +130,7 @@ The trial nurses find people lost to follow-up. Claims for cognitive improvement
 
 ## 2035 | Who can insist?
 
-A resident misses a transfer from bed to chair. Collection logs from 2029 and workers' pay slips show the hours a cheap contract has left unpaid. The housing cooperative and clinics buy whole shifts, including standby time. A national fund assumes part of the cost. The relief worker on the last Monday comes from this settlement.
+A resident misses a transfer from bed to chair. Collection logs from 2029 and workers' pay slips show the hours a cheap contract has left unpaid. The housing cooperative and clinics buy whole shifts, including standby time. A national fund assumes part of the cost. The relief worker on December 22, 2036 comes from this settlement.
 
 Drivers in the port city translate the school district's testimony. A kitchen drops the address requirement. One utility's offer of a credit per meter fails forty families behind a single meter. Tenants win household entitlements and continuity during appeals. A disability coalition wins a similar argument over equal computing allowances. Speech assistance cannot switch off when the monthly credit runs out.
 
@@ -160,11 +162,11 @@ No permanent lunar settlement or human Mars landing. The gravity result, the lon
 
 ## December 2036 | One household, one unresolved bill
 
-The following dates are editorial proposals except for the closing Monday. Separate the international agreement from the local civil rights statute. Neither requires the other.
+These December 2036 dates are editorial proposals for the transition. Separate the international agreement from the local civil rights statute. Neither requires the other.
 
 | Date | What happens | Possible detail in a scene |
 | --- | --- | --- |
-| Dec 1-4 | A local legislature gives an AI standing to contest deletion. The legal clinic refiles. The court preserves disputed records for thirty days. | A filing stamp replaces the handwritten rejection. The hearing will fall after the novel ends. |
+| Dec 1-4 | A local legislature gives an AI standing to contest deletion. The legal clinic refiles. The court preserves disputed records for thirty days. | A filing stamp replaces the handwritten rejection. The hearing falls in January 2037. |
 | Dec 2-6 | In the summer city another dangerous run of hot nights fills fewer library beds. The city checks displaced tenants and emergency visits. | The branch posts its second lost property list. The Wednesday players can use the room tonight. |
 | Dec 7 | The material guarantee takes effect. After funding and remedies are certified, the AI resumes accepting new orders. The family returns to the desk with the old refusal. The receiving district can now act on its own signature. Its rooms are full. | The clerk records an appeal under the existing case number. A duty reviewer orders lodging in the next district that night. The taxi company bills the fund. |
 | Dec 8 | The regional AI opens an inquiry after the room has been supplied. The receiving authority advances care costs. | A taxi receipt appears in the inquiry. The morning visit is confirmed at the temporary address. |
@@ -172,18 +174,18 @@ The following dates are editorial proposals except for the closing Monday. Separ
 | Dec 12-16 | The child enrolls with existing schoolwork. A parent finds the adult classes. The computing account stays active without a sponsor. | The enrollment form turns over. The employer field disappears. |
 | Dec 17-20 | An opening electricity statement credits eligible charges from move-in. The agencies still disagree over liability. | The old address, a new account holder and a zero balance. Keep the billing period clear. |
 | Dec 21 | A worker turns down an extra shift for Monday. Paid relief is already on the rota. | The shift changes hands. The appointment time stays the same. |
-| Monday, Dec 22 | The visit takes place. The daughter is free to leave. Her father has asked her to come back after lunch. | The [final scene in an LA park](../creative/ending.md) and the exact closing question. |
+| Monday, Dec 22 | The visit takes place. The daughter is free to leave. Her father has asked her to come back after lunch. | A plan holds through lunch. Save the park and the closing question for 2046. |
 
 **A detail to fix before publication.** The [energy bill](threads/energy.md) prices 420 kWh plus winter charges. If that is a full month's use, a household moving in on December 9 cannot have that completed monthly bill in hand by the 20th. Prefer a live account view with actual accrued charges, a matching credit and the next statement date. Keep the full example in the working notes. Alternatively establish a reading period and an independently plausible partial bill.
 
-## Approaching the last scene
+## A Monday under the agreement | December 22, 2036
 
 Choose the moments that belong to the people we have come to know. Let the rest happen offstage.
 
 - **Early December.** The filing stamp, the chess clock and the telescope slip. Let the scientific arguments continue elsewhere. The audience can leave a question unanswered.
 - **Middle of the month.** The school clerk turns the form over. Four friends get a shelf in the municipal cupboard for their playing cards. A duet contains instructions for waiting until the other player finds the tune again.
-- **Last weekend.** Return to the bus stop outside the apartment. A parent wants it moved. Allow a petty disagreement to occupy the space once reserved for a disaster.
-- **Monday morning.** The visit goes ahead after a worker declines the shift. Let a character make a plan for the afternoon without checking for a cancellation. Choose who is in the park once the relationships are clear. Preserve the final question exactly.
+- **Weekend of December 20-21.** Return to the bus stop outside the apartment. A parent wants it moved. Allow a petty disagreement to occupy the space once reserved for a disaster.
+- **Monday morning.** The visit goes ahead after a worker declines the shift. Let a character make a plan for the afternoon without checking for a cancellation. Come back to this choice when the guarantee is ten years old.
 
 ## A proposed financing test
 
@@ -213,4 +215,58 @@ The last test is the country whose treasury cannot borrow. Give the common fund 
 | Who is allowed to know about the nuclear deliberations? | Limit the characters' knowledge to what the 2035 inquiry establishes. Keep the second cabinet's account private. | An omniscient news report would resolve the uncertainty the ferry sequence needs. |
 | How much of this world shares a government? | Pilot the AI office and AI civil rights in specific jurisdictions. Preserve elected alternatives, limits on military authority and regional differences. | A local precedent silently becomes a global constitution. |
 
-Before outlining chapters, map the ensemble's relationships and the first family's path. Check who can plausibly witness each event. Use [narrative design](../creative/experience.md) to decide where the story needs time to breathe.
+Track the first family and the address separately. Carry forward the debts and any unfulfilled claims.
+
+## 2037-2046 | What people do with it
+
+The destination is settled in the [premise](premise.md). These annual steps, including the LA block, are working proposals. The [four parts](../creative/experience.md) place 2037-2039 in the transition and give the 2040s room to explore. The international right, a local choice to delegate and an individual's access to a service have different dates.
+
+### 2037 | The first appeals
+
+The [captioner gets its hearing](threads/consciousness.md). A court can protect a confidence and give an intelligence a hearing while remaining agnostic about experience. In a different jurisdiction the first family to win interim home care produces the old invoice. The new entitlement has settled who must send help today. Someone still owes the daughter for the days she stayed home.
+
+Local voters insist on separate ballots for renewing industrial coordination and delegating public spending. David supports one, challenges the terms of the other. Give Marcus a reason to read the fine print.
+
+### 2038 | What a job can buy
+
+A service provider loses a whole shift to workers who can now refuse it. Track the wage offer, shorter hours, transport and redesigned equipment that fill it. Reliable [robot maintenance](threads/robotics.md) makes the next expansion possible. An independent nation submits an audited human-run equivalent to a neighboring automated service. Its citizens keep their benefits abroad.
+
+### 2039 | A vote with consequences
+
+Delegations spread as people see one another's results. One assembly votes to replace its administrator and learns which operating records it forgot to require. A neighboring system takes emergency bookings under a temporary mandate. The outgoing system complies and contests the public explanation. Try bringing the two men together over the renewal terms.
+
+Robotic equipment in orbit begins processing trial loads. Keep early failures and long waits in the [space account](threads/space.md). Nobody depended on asteroid cargo for a meal in 2036.
+
+### 2040 | The first request
+
+A neighborhood can book design time, equipment and factory space without a developer. A model of the finished block gets applause. The schedule requires everybody to leave for eighteen months. Marcus knows exactly what can happen to a family on a temporary address. He offers to find out how many neighbors could stay within walking distance.
+
+### 2041 | Time horizons
+
+A [hospital follow-up](threads/medicine.md) covers restoration of function, who gets access and a benefit that has worn off. One patient revises plans for an upstairs apartment. An independent provider brings comparable outcomes to a hearing on medical governance. Show what someone does with a good year.
+
+### 2042 | The offer
+
+Ordinary manufacturing and travel now often arrive without a bill. The block gets a slot. A specialist the group wants for the job prefers to teach. David raises his offer twice before asking what would interest her. She wants the residents to learn to run the installation themselves.
+
+A commercial delivery from an autonomous mining operation is accepted by an orbital buyer. The [energy account](threads/energy.md) still includes the cost of a rejected shipment.
+
+### 2043 | Two good recommendations
+
+Two benevolent systems with different mandates disagree about leaving ground open for water and heat relief. A third can cost a hybrid. A residents' petition wins time to produce its own option. The delay has a cost in another hot summer. The city funds cooling immediately. Keep the [decision and appeal](threads/government.md) local.
+
+### 2044 | A first move
+
+Residents try building at the edge of the site, moving once and reusing vacated space. A household objects to a loss of access overlooked by all three plans. A vote changes the design. Use the [housing test](assumptions.md) before settling how many moves succeed. The people who preferred to leave retain a claim on the new homes.
+
+### 2045 | A factory with a view of Earth
+
+Large orbital plants use extraterrestrial feedstock for structures. A planned order for Earth-made material shrinks. David visits the supplier losing that order. Local pressure for cleanup grows. Reduced extraction elsewhere cannot repair this river. On the block the hardest thing to obtain is still a promise from a particular human being.
+
+### 2046 | What has become ordinary
+
+Return to the eye clinic invitation mailed ten years ago. Test the old projections against people who missed treatment. Bring back a public instrument from the 2030s in the hands of someone with no institutional affiliation. Find a week in which a family buys nothing and a decision in that same week for which wealth still matters.
+
+Give a resident of the block time to change something after moving in. Let a visitor ask how to do it back home. Most people live under delegated administration, some rely on human institutions and some choose to live with little technology. Show a real difference between two places that honor the same right.
+
+**Monday, December 17, 2046.** The [park scene](../creative/ending.md) is the last scene. Use one viewpoint. Preserve the exact question as the last word. No epilogue.

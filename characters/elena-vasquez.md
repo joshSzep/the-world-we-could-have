@@ -42,7 +42,7 @@ Her questions get shorter as a situation becomes more serious. Her humor is filt
 
 > "I'm perfectly willing to lose. I just want someone impartial to explain how that ball was out."
 
-In her viewpoint, notice who has a coat, who came alone, who says they can arrange a ride before they've checked. She can spot the daughter who's about to take on a year of unpaid work. At home it takes her much longer to notice when she has assigned someone a job without asking.
+Elena notices who has a coat, who came alone, who says they can arrange a ride before they've checked. She can spot the daughter who's about to take on a year of unpaid work. At home it takes her much longer to notice when she has assigned someone a job without asking.
 
 ## What she wants
 
@@ -112,4 +112,4 @@ Without the singularity Elena pictures herself at 48 with the loans paid off, a 
 
 ## Leave open
 
-The hospital, the teaching appointment, the nurse's life away from work and the outcome of the follow-up program need development. Decide which parts of the [final Monday](../creative/ending.md) she experiences. Her marriage can be happy while the hospital still has problems she can't solve.
+The hospital, the teaching appointment, the nurse's life away from work and the outcome of the follow-up program need development. Let her life continue outside the two men's knowledge. Her marriage can be happy while the hospital still has problems she can't solve.

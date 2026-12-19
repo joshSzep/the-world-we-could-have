@@ -23,7 +23,7 @@ Keep this fictional clinic separate from the real trial above. We will need its 
 
 An [AI research team](artificial-intelligence.md) publishes the time it took to go from a disease target to a promising compound. The lab manager advertises a second shift to clear the backlog of compounds waiting for independent testing. By winter the lab can repeat a year's worth of experiments in a few weeks.
 
-The hospital starts a long trial of combinations drawn from medicines with years of safety records. The first participant's follow-up calendar runs well past the end of the novel.
+The hospital starts a long trial of combinations drawn from medicines with years of safety records. The first participant's follow-up calendar runs into the second decade.
 
 ### 2028 | Who answers at night?
 
@@ -97,10 +97,22 @@ Under the proposed agreement, the receiving service has to honor the care plan w
 
 The family's copy of the booking used to say "Please ensure a responsible adult is present." On the new copy that instruction applies only to visits the patient has asked a relative to attend.
 
-Track who covered Monday morning against the robotics thread. What does the relative do with the time before the [final scene](../../creative/ending.md)?
+Track who covered Monday morning against the robotics thread. What does the relative choose to do that afternoon in December 2036?
 
 ## Decisions still open
 
 - **Which treatments qualify?** Decide who reviews new evidence, how patients appeal and what happens when a wealthy district offers a promising therapy years before the common fund covers it. Keep experimental participation voluntary.
 - **Who gets the next bed?** Follow two equally eligible patients through a shortage. Pay for travel, lodging, translation and care for dependents. Check whether either patient can still lose a place for lack of money.
 - **Who lives long enough to benefit?** Reconstruct the missing years in the port city. Compare survival across the whole population with survival among patients who kept every appointment. The people who died during the crisis belong in the history of longevity.
+
+## 2037-2046 | The twenty-year visit
+
+**Boundary.** Prevention, treatment and limited biological rejuvenation restore useful function. Bodies remain vulnerable. No uploads, replacements for a dead person or merger with an artificial mind. Keep the long-run survival question unresolved.
+
+**2037-2039, proposed.** The original clinic invites back patients who missed follow-up during the crisis. Some return with a relative who has been doing unpaid care for years. Provide transport and interpretation. Include people who died or could not return in the accounting.
+
+**2040-2043.** Try a hospital chapter. A patient who can now climb stairs asks how long the improvement is likely to last. The clinician can show three years of comparable outcomes, a group whose benefit faded and a treatment some patients cannot safely repeat. The patient asks to keep the ground-floor apartment. A younger relative wants to turn it down for a better view. Let them work it out.
+
+**2044-2046.** Send the invitation promised on the eye clinic's 2036 form. Compare what the first participant can read, how often treatment was needed and what happened to the original cohort. Report access by district alongside results for patients who completed every visit. A functional gain cannot establish indefinite survival.
+
+Try a scene in which Marcus, 66, signs up for a long apprenticeship. He has a reason to expect more good years. He still needs someone to collect him after an appointment.

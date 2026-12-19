@@ -101,11 +101,11 @@ Until December a household that crosses a border can lose its place in both syst
 
 Under the proposed settlement the receiving district must provide essentials immediately. A common fund advances the cost and pursues the dispute itself. A household can appeal a refusal in person. An emergency order can put the family in a room that night. The first desk has no rooms left. A night clerk uses the emergency order to book a room in the next district and charge the ride to the fund. The taxi receipt bears the same case number as the appeal.
 
-Follow this household from the housing plant into the apartment in the [electricity statement](energy.md). The home visit is booked. School enrollment and [computing access](artificial-intelligence.md) survive the move. The reimbursement case is still open when the novel ends.
+Follow this household from the housing plant into the apartment in the [electricity statement](energy.md). The home visit is booked. School enrollment and [computing access](artificial-intelligence.md) survive the move. The reimbursement case is still open at the end of 2036.
 
 Return once to the school route. The stop is still outside the building. A parent wants it moved two blocks because the crossing has got worse.
 
-Let the parent have an ordinary argument about the crossing before the [last afternoon](../../creative/ending.md).
+Let the parent have an ordinary argument about the crossing on the walk home in December 2036.
 
 ## Before fixing the history
 
@@ -113,3 +113,15 @@ Let the parent have an ordinary argument about the crossing before the [last aft
 - **Balance a bad year.** Price the service contracts, reserve staff, repairs and debt payments. Run the fund through a collapse in profits and dividends together. Which claims survive, who supplies emergency credit and who absorbs the loss?
 - **Test the last room.** A household without papers arrives after the desk closes. Follow the appeal through a service failure in a district with no spare housing. Decide who can requisition a room and how the occupant's rights are protected.
 - **Keep the choice real.** Have the relief worker decline the next shift too. Try higher pay, shorter hours and better equipment. If the system still needs someone who cannot afford to refuse, the ending has a hole in it.
+
+## 2037-2046 | A week without a purchase
+
+**Direction.** The five guarantees stand in 2036. Progressive post-scarcity follows unevenly. By 2046 money still matters for exceptional consumption and fewer ordinary decisions require it. Preserve the difference between a legal entitlement and an abundant supply.
+
+**2037-2039, proposed.** Follow a service that cannot fill its shifts once the workers have alternatives. It tries better tools, shorter days and higher pay. Show the delay while the new plan is funded. A worker returns for one day a week because she likes the people. Her colleague declines again.
+
+**2040-2043.** Shared fleets, public capacity purchases and longer product lives bring routine travel, clothing, household energy and ordinary manufacturing within reach without a checkout. A local workshop starts lending tools it used to sell. Buyers still compete for a particular lot, a handmade instrument or the attention of a teacher. Track whether a waiting list favors people who have hours to spend on it.
+
+**2044-2046.** Compare the two men for a week. Both can see a clinician, take a trip and commission a prototype without paying. David can buy ocean frontage and an exclusive production slot. He cannot compel the machinist he wants to take his commission. Marcus asks her when the next class meets.
+
+Keep the direction toward less reliance on money open-ended. A ration that can be resold or inherited can function like money. Test for proxy markets, queue jumping and the public cost of replacing worn equipment in the [accounts](../assumptions.md).

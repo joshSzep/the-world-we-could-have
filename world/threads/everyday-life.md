@@ -112,7 +112,7 @@ One application for a renewal includes a photograph of the menu. The four friend
 
 The reply gives them the shelf number and asks them to put a rubber band around the box.
 
-Decide whether anyone from the card game belongs in the [last scene](../../creative/ending.md) once we know the ensemble.
+Keep this game separate from David's. By 2046 an old score sheet can show how long the players have had a regular afternoon together.
 
 ## What to check as the threads come together
 
@@ -120,3 +120,15 @@ Decide whether anyone from the card game belongs in the [last scene](../../creat
 - **Can someone new get in?** Six months of regular bookings can lock a newcomer out of every room. Find a place where a person arriving alone can become a familiar face without buying anything.
 - **What survives a move?** Follow one friendship across the border during the [ferry interruption](geopolitics.md). Ask about the cost of a call, the privacy to make it and who can afford the trip once sailings resume.
 - **What would count as flourishing?** Return to the same households. Ask who has somebody to call with good news, who has made a new friend this year and who gets as much time alone as they want. Keep the answers of people who lost someone during the crisis. An empty place can stay empty.
+
+## 2037-2046 | What are you doing on Monday?
+
+**2037-2039, proposed.** The relief worker and the daughter who used to stay home both keep plans on the same day. Come back six months later. One has joined a class. The other has given up three committees and sleeps late. Their right to the morning survives either choice.
+
+**2040-2043.** Try an ordinary week. A household takes a train, replaces a broken hinge and hosts friends without reaching for money. What costs them effort is persuading six people to keep Thursday free. Someone prefers to cook by hand, somebody else wants help, and one friend would like the machine to stop remembering what he ate.
+
+Give an intentional community a working arrangement for members who limit automation. A resident can get treatment, keep private correspondence and leave with a continuing right to housing under the guarantee. Check the choice from the perspective of a teenager and of the person asked to do the extra washing.
+
+**2044-2046.** A couple planning for many more active years disagree about where to spend them. Someone tries an immersive trip and still wants to take the train with a particular person. Keep bodies present, including the one that has to get up at night. Let Marcus discover how hard it is to ask for company once he runs out of errands to offer.
+
+Give the [last Monday](../../creative/ending.md) the weight of ordinary habit. The people in the park can have plans for Tuesday.

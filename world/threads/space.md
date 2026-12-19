@@ -114,10 +114,24 @@ A borrower returns number four with a note about the Moon. He had set the telesc
 
 Under "Who did you show?" he has written "I only knew two of them when we started."
 
-Let the courtyard encounter stand on its own. The [novel ends](../../creative/ending.md) in daylight.
+Let the courtyard encounter stand on its own. Keep the telescope available to a new borrower ten years later.
 
 ## Before committing to the discovery
 
 - **Try to kill it.** Have an observational cosmologist check the scales, distances, selection effects and sensitivity of the proposed independent test. Decide in the private chronology what the instruments measured. The underlying explanation can remain unknown.
 - **Account for the wait.** Check the sky coverage, observing seasons, instrument access and computing time against the chosen sites. Give the new collaborators something they can refuse to supply.
 - **Keep the planetary missions provisional.** Choose missions and dates only after checking launch windows, communications and the ground equipment a school could actually use. Preserve the pleasure of seeing another world even if nobody gets to go.
+
+## 2037-2046 | Industry goes farther than people
+
+**Boundary through 2046.** Autonomous asteroid mining is commercially established. Large orbital factories manufacture structures and equipment. Earth remains home. A small, possibly rotating scientific presence on the Moon is the outer limit of human activity beyond Earth orbit and remains optional. No human mission to Mars, including flybys. Robotic exploration continues. No off-world civilization, consciousness uploads or faster-than-light travel.
+
+**2037-2039, proposed.** Robotic prospectors sample several targets. Follow the candidate rejected after a sample comes back full of material the buyer cannot process. Earth-launched equipment builds the first orbital pilot line. Record power, navigation, failed tools, time in transit and the replacement components still launched from Earth.
+
+**2040-2042.** The first contract pays for accepted material delivered to an orbital destination. A miner extracts and sorts feedstock. A tug carries a load to a refinery. The buyer rejects one batch. Make a later accepted shipment useful to a real customer building something large in orbit. Verify targets, flight windows, processing yields and energy requirements before giving the dates technical precision.
+
+**2043-2045.** Repeat deliveries support construction of radiators, trusses, solar arrays and more production equipment. A factory fabricates much of the next line. A delayed shipment of precision parts from Earth holds up commissioning. Compare the cost of replacing those parts locally with keeping a spare on hand. Show industrial scale through a change in orders at an Earth supplier, even as some of its other orders grow.
+
+**2046.** Follow an open competition for observing time on an instrument assembled in orbit. Return to the disputed gravity result of 2036. What observation would make two honest explanations predict different things? An amateur team can now propose a test the original scientists could barely finance. Keep the discovery open. Let Marcus or David follow the result from Los Angeles.
+
+**Two accounts to check.** A profitable sale in orbit need never justify bringing bulk metal down to Earth. Count avoided launches and displaced extraction separately. The [energy thread](energy.md) can use orbital power on site. No dependable beam to Earth or lunar industrial town is needed. If a small lunar team is approved, give it a reason to be there, a resupply plan and a way home.

@@ -1,6 +1,6 @@
 # David Bennett
 
-**Working character study | Spoilers through December 2036**
+**Working character study | Spoilers through December 2046**
 
 In the middle of December, David sits down to buy his daughter a Christmas present and realizes he has no idea what she's interested in these days. He asks his AI assistant.
 
@@ -112,11 +112,21 @@ He also used to be invited into the room before decisions of this magnitude were
 
 The law takes effect. Nobody secures a promise that the system will never intervene again. Keep open how much of David's resistance came from principle and how much from losing power.
 
-### A possible December afternoon
+### A possible December 2036 afternoon
 
 Sophie is 23. She needs a second pair of hands to hold something in place while the glue sets. David asks how long. She says she doesn't know.
 
-Try ending his scene while he's still holding it. Let the reader remember what an hour of his time used to cost. This beat belongs before the [last scene](../creative/ending.md) if it survives at all.
+Try ending his scene while he's still holding it. Let the reader remember what an hour of his time used to cost. Ten years later, let Sophie remember whether he stayed.
+
+## The second decade | Persuasion
+
+**2037-2039, ages 55-57.** He helps draft a way to withdraw an administrative mandate. The first people to use it may be undoing a decision he supported. Try him spending an evening explaining the process to them anyway. His opposition to the ultimatum need never harden into opposition to AI.
+
+**2040-2043, ages 58-61.** Wealth still buys land, priority on commercial orders and privacy. A talented collaborator declines an extraordinary offer because she enjoys her current work. Try David attending a public meeting with the [neighborhood group](../creative/experience.md) and waiting for his turn to speak. What can he offer once access to a factory is ordinary?
+
+**2044-2046, ages 62-64.** He watches a production line expand in orbit while people on Earth argue over a few hundred feet of land. Let him delight in being right about the machines. A conversation with Sophie, now 33 by the close, can expose a choice he never realized he'd left off a ballot.
+
+A second invitation to Marcus might come with no wager attached. Leave the answer and the viewpoint in the [park](../creative/ending.md) open.
 
 ## The life he expected
 

@@ -110,3 +110,15 @@ Who still checks the arrivals page out of habit after the war?
 - **The exit test.** A major contributor stops paying during a recession. Price the reserves, identify who advances the next month's costs and decide what leverage remains once the shipping crisis passes. Never make a patient's care the sanction for a government's default.
 - **The leap in scale.** A passenger levy cannot finance universal provision. Work with the economics thread on national obligations, contributions based on capacity to pay and the share of costs the common fund covers. Check the guarantee for a lifelong resident as carefully as for a new arrival.
 - **The missing people.** Establish who investigates the first killings, who refuses the settlement and what the bereaved can still demand after their governments resume trade. Cooperation can survive an open case.
+
+## 2037-2046 | What a country can refuse
+
+**Direction.** Most people eventually live under some form of superintelligent administration. The share varies by domain. No fixed global percentage. Human governments survive, including successful democracies that keep final administrative decisions in human hands. The five guarantees travel with the person.
+
+**2037-2039, proposed.** The port association handles an appeal involving two states. Both guarantee care. One will not transmit the patient's history to the other's automated processor. A human reviewer certifies the claim while the receiving clinic provides care. Test the same route in reverse.
+
+**2040-2043.** A government claims that refusal to delegate entitles it to block residents from using outside services. Local organizers invoke the settlement their government signed. Track a resident who cannot cross the border, a clinic that wants supplies and a ministry that fears losing control. Independent review, direct deliveries and pressure from neighbors each have a cost. Keep the legal right visible even where enforcement fails.
+
+**2044-2046.** A state with a human-run port refuses the common scheduling system and outperforms its neighbors in one emergency. Its dockworkers know which cranes can be reached during the flood. Other ports adopt their procedure. Keep military command separate from industrial coordination. The inquiry into the 2033 crisis still matters to families who lost someone.
+
+Try an international dispute over an asteroid shipment. Distinguish a claim on processed cargo from a claim to a celestial body. Establish the treaty and the authority hearing it as fiction.

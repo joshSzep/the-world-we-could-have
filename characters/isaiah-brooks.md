@@ -50,7 +50,7 @@ For forty minutes he crouches by the water. At one point the animal changes colo
 
 That evening he spends six hours reading about cephalopod intelligence. He's up half the night again. Give the change time to become visible.
 
-After his second diving lesson he considers quitting. He's uncomfortable breathing through the regulator, struggles with buoyancy and discovers how little exercise he's had. He goes back. Give the first kelp forest dive room for a chapter. Cold, breath, fear, the light coming through the canopy. Let him want to stay down there and be very glad to get out.
+After his second diving lesson he considers quitting. He's uncomfortable breathing through the regulator, struggles with buoyancy and discovers how little exercise he's had. He goes back. Keep his first kelp forest dive as a memory he can share. Cold, breath, fear, the light coming through the canopy. Let him want to stay down there and be very glad to get out.
 
 ## Something worth getting wrong
 

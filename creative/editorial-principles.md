@@ -2,7 +2,7 @@
 
 ## Voice and pace
 
-Write accessible, fast-moving science fiction. Follow one character at a time in close third person, past tense. Let their sense of humor, expertise and blind spots shape the prose. Use the opening of [Chapter 1](../manuscript/01.md) as the reference for pace.
+Write accessible, fast-moving science fiction. Follow Marcus or David in close third person, past tense, one viewpoint per chapter. Move forward chronologically. Choose the man whose next choice changes most. Let other people have lives beyond his knowledge. Let their sense of humor, expertise and blind spots shape the prose. Use the opening of [Chapter 1](../manuscript/01.md) as the reference for pace.
 
 Aim for 2,000 to 2,500 words per chapter. Give a discovery or a difficult choice the space it earns. End the chapter when the reader has a reason to turn the page, even if it runs short.
 
@@ -43,6 +43,8 @@ Explore interdependence, impermanence, compassion and attachment through choices
 Ask [who gets to do it now](manifesto.md#who-gets-to-do-it-now). What has this person wanted to do? What kept it out of reach? Once they get the chance, what do they try that nobody thought to suggest?
 
 Follow the answer across chapters when it takes time. One chapter might establish the price someone can't pay. Another might show them teaching a friend how to do it.
+
+For 2037-2046, keep track of what has become routine since the last visit. Let the reader try to solve a problem with the tools available that year. Check the [four-part design](experience.md) when deciding how much of a supporting character's history the reader needs.
 
 ## Before keeping a scene
 

@@ -21,7 +21,7 @@ This fictional definition will miss much of the automation that makes the ending
 
 ## How fast can we build the next factory?
 
-Work backwards from the [ending](../../creative/ending.md). By December 2036 a person can turn down a Monday shift. Someone who needs help getting out of bed that morning can count on the visit. We need to know how both promises survive the same phone call.
+Work backwards from the [guarantee](../premise.md). By December 2036 a person can turn down a Monday shift. Someone who needs help getting out of bed that morning can count on the visit. We need to know how both promises survive the same phone call.
 
 Keep **roughly 100 million active generalists in 2036** as a working case and 800 million as a stress test. Neither is a condition of the guarantee. The useful number at the cooperative is how many visits the depot can still cover with a machine in the shop and a driver out sick.
 
@@ -151,7 +151,7 @@ Changing a fitted sheet around someone who cannot leave the bed still takes judg
 
 On the rota for Monday, December 22, a worker declines an extra shift. The relief worker was already on the clock. The appointment time stays the same.
 
-The settled rota makes the [Monday afternoon in the park](../../creative/ending.md) possible. Follow the worker who can finally make plans.
+The settled rota makes the visit on December 22, 2036 possible. Follow the worker who can finally make plans.
 
 ## Continuity decisions
 
@@ -160,4 +160,16 @@ The settled rota makes the [Monday afternoon in the park](../../creative/ending.
 - **Everyday life and medicine.** Follow minutes of uninterrupted rest and missed visits. Keep the option to refuse a machine in intimate care.
 - **Geopolitics and education.** Decide which regions can fabricate replacement parts and who trains technicians after routine assembly jobs disappear.
 
-Do not assume personal ownership becomes universal. For the ending, establish that people can depend on essential services even if they own no machines. A private household robot remains a plausible purchase. Its prevalence and the terms of any entitlement are still open.
+Do not assume personal ownership becomes universal. For the settlement, establish that people can depend on essential services even if they own no machines. A private household robot remains a plausible purchase. Its prevalence and the terms of any entitlement are still open.
+
+## 2037-2046 | The factory takes a neighborhood order
+
+By 2046 many ordinary goods can be made on demand. The second decade follows installations into service. The shipment curve in the first decade cannot be projected forward indefinitely.
+
+**2037-2039, proposed.** Keep a fleet ledger. Begin with working machines, add commissioned units and subtract retirements. Separately count downtime, hours on the right task and repair capacity. A district takes delivery of a hundred units and gets fewer completed visits because it lost the only technician who could service the lifts. The new maintenance contract pays for a replacement pool.
+
+**2040-2043.** Residents order a full-size accessible bathroom for inspection before approving forty homes. The factory can change the wall dimensions overnight. Moving the drain in an occupied building needs a different crew. A resident who uses the room asks to move the door, and a second prototype arrives before the hearing. Let Marcus see the [stairwell experiment](../../manuscript/01.md) become physical.
+
+**2044-2046.** A mobile line builds the first eight homes at the edge of the block. The same equipment then dismantles empty structures, sorts salvage and moves to the next group. Test the [sequence](../assumptions.md) against rain, foundations, inspections and one household that won't move. Count cranes and certified parts separately from generalists. Ship a repaired machine back to the clinic rather than treating it as a permanent addition to the project.
+
+Production in [orbit](space.md) has its own tooling, feedstock and repair chain. A new line can expand capacity while still importing controllers. Keep the list of parts it cannot make.

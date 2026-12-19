@@ -109,4 +109,16 @@ Decide who kept the taxi receipt and why.
 - **A person to answer the door.** Make the treasurer produce a disputed record without exposing a family's address. Test a walk-in appeal during a network outage. Decide who can spend money when the treasury system is down.
 - **A real loss of power.** Draft the recall procedure and the transfer of open cases to an elected caretaker. Check whether the supplier, the assembly or the AI itself could delay the handover.
 - **The price of discretion.** Cost the reserve and the emergency backstop separately. Follow the ship delayed by the crane failure. Did its cargo spoil? Who paid? Would the second berth actually have helped?
-- **Power outside the region.** Keep the [wartime cabinet decision](geopolitics.md) in human hands. Authority over this budget gives the system no command over armed forces, courts or elections. Whether other governments go further remains open.
+- **Power outside the region.** Keep the [wartime cabinet decision](geopolitics.md) in human hands. Authority over this budget gives the system no command over armed forces, courts or elections. After 2036 other governments delegate a wider range of civilian services under separate votes.
+
+## 2037-2046 | Who can change the instructions?
+
+**Direction.** In much of the world, several benevolent superintelligences administer intertwined public services under democratic authority. Humans set rights and priorities, authorize budgets, hear appeals and can replace an administrator. Preserve the question David cannot put down. How much power belongs to whoever prepares the choices?
+
+**2037-2039, proposed.** Separate the votes on funding, scope and appointment. Publish a time-limited mandate with an appeals office, independent operating records and a funded transition plan. Try an actual recall. The outgoing administrator delivers open cases to its successor while challenging a public finding. A resident checks whether tomorrow's ride still appears on the schedule. A vote to change administrators cannot revoke the resident's rights.
+
+**2040-2043.** The neighborhood receives two honest recommendations. One system is charged with minimizing displacement. Another protects residents against heat and flooding. Require each to show who fares worst and which assumptions came from the other. An independent group of residents gets the compute and time to commission a third option. The assembly votes to fund a physical trial and preserve temporary cooling during the delay.
+
+**2044-2046.** The trial reveals an access problem. One household wins an appeal despite losing the vote. The project proceeds on revised terms. Give David a reason to support the result and doubt the process. He can inspect the forecasts, yet nobody can show him every alternative that was discarded before publication.
+
+Follow a parallel decision in a jurisdiction using human administrators. Its success or failure has consequences for the next renewal campaign. No automatic extension to courts, elections or military command.

@@ -97,4 +97,4 @@ No one can promise them those years. They can still make plans. Try a Wednesday 
 - Keep Grace's job loss in 2034 distinct from the future she planned in 2026. She wanted to choose when to leave.
 - Keep the two households open until the outline needs a decision. A key and a drawer can precede that conversation by years.
 - Let the [December guarantee](../world/premise.md) reach them as people who already have plans for the week. Their love story has been underway since 2029.
-- Leave attendance at the final gathering undecided. Their last private scene can belong to them wherever the ensemble ends up.
+- Leave attendance at the final gathering undecided. Their last private scene can belong to them wherever the two men end up.
