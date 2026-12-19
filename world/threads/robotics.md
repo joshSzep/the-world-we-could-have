@@ -19,26 +19,36 @@ Count one deployed machine if it can switch among materially different manipulat
 
 This fictional definition will miss much of the automation that makes the ending possible. A conveyor can do more for the cost of bread than an expensive pair of hands.
 
-## Working backwards from 800 million
+## How fast can we build the next factory?
 
-Use **roughly 100 million active generalists in 2036** as an ambitious working case. Keep 800 million as a stress test. Neither figure is a forecast. The 2027 starting point, growth rates and retirement rate are invented to expose the scale of the bet.
+Work backwards from the [ending](../../creative/ending.md). By December 2036 a person can turn down a Monday shift. Someone who needs help getting out of bed that morning can count on the visit. We need to know how both promises survive the same phone call.
 
-Start with 100,000 new machines in 2027. Omit earlier pilots. Each year retain 95% of the prior active fleet and add new shipments, assumed immediately deployed. If shipments double every year, the result is:
+Keep **roughly 100 million active generalists in 2036** as a working case and 800 million as a stress test. Neither is a condition of the guarantee. The useful number at the cooperative is how many visits the depot can still cover with a machine in the shop and a driver out sick.
+
+### A slow start and a short, steep climb
+
+All figures below are provisional. Suppose builders ship 80,000 qualifying machines in 2026 and 100,000 in 2027, a 25% increase. For comparison with the stress test, count only machines shipped from 2027 onward. Retain 95% of each previous year's fleet and assume immediate deployment of new shipments. Round only for display.
 
 | Year | New units, millions | Active at year end, millions |
 | --- | ---: | ---: |
 | 2027 | 0.10 | 0.10 |
-| 2028 | 0.20 | 0.30 |
-| 2029 | 0.40 | 0.68 |
-| 2030 | 0.80 | 1.45 |
-| 2031 | 1.60 | 2.97 |
-| 2032 | 3.20 | 6.03 |
-| 2033 | 6.40 | 12.12 |
-| 2034 | 12.80 | 24.32 |
-| 2035 | 25.60 | 48.70 |
-| 2036 | 51.20 | 97.47 |
+| 2028 | 0.13 | 0.23 |
+| 2029 | 0.19 | 0.40 |
+| 2030 | 0.32 | 0.70 |
+| 2031 | 0.60 | 1.27 |
+| 2032 | 1.50 | 2.70 |
+| 2033 | 4.50 | 7.07 |
+| 2034 | 13.50 | 20.22 |
+| 2035 | 32.00 | 51.21 |
+| 2036 | 52.00 | 100.65 |
 
-To reach 800 million from the same start at a constant percentage rate, multiply shipments by about 2.579 each year. The final year alone needs 505.4 million new units. Front-loading production could bring that final figure down at the cost of building capacity earlier. Even the working case delivers over half its surviving fleet in the last year. The early economic shock must come largely from software and specialized automation.
+Through 2030, a crew that knows how to get one production line running has to travel to the next site and do it again. In 2031 a plant puts some of its own output to work fitting out a second line. In 2032 the second crew sends back a better way to test the joints. Every plant with the same tooling can use it. Now more crews can start at once and each job takes less time.
+
+The largest bet here is that annual shipments triple twice in a row. That takes orders for serviced factory space, transformers, chips and motors years before the first plant proves the method. AI can shorten the search for a workable design. The plant still needs computing time to test it and a power connection to run it. By 2035 new lines are waiting on suppliers again. If we cannot account for those early orders, cut the fleet estimate and show which deliveries slip.
+
+Nearly half the surviving fleet arrives in 2036. The people losing shifts in 2030 are mostly competing with software and specialized machinery. The services people trust by December 2036 have to start with equipment they can get much earlier.
+
+The 800 million stress test keeps a different assumption. From 100,000 shipments in 2027, multiply shipments by about 2.579 every year. That requires 505.4 million new units in 2036 alone. Delaying that expansion until the early 2030s would make the final climb steeper still.
 
 ### The bill in 2036
 
@@ -46,18 +56,18 @@ These are round engineering assumptions in constant 2026 US dollars. They descri
 
 | Assumption | Working case | 800 million case |
 | --- | ---: | ---: |
-| 100,000 finished units per line per year, rounded up | 512 lines | about 5,054 lines |
-| $100 million to equip each line | $51.2 billion | about $505 billion |
-| $5,000 per new machine | $256 billion | $2.53 trillion |
-| 20 powered joints per new machine | 1.02 billion | 10.11 billion |
-| 2 kWh of cells per new machine | 102.4 GWh | 1,011 GWh |
-| 1 kW average draw for 8 hours daily per active unit | 285 TWh/year | 2,336 TWh/year |
+| 100,000 finished units per line per year, rounded up | 520 lines | about 5,054 lines |
+| $100 million to equip each line | $52 billion | about $505 billion |
+| $5,000 per new machine | $260 billion | $2.53 trillion |
+| 20 powered joints per new machine | 1.04 billion | 10.11 billion |
+| 2 kWh of cells per new machine | 104 GWh | 1,011 GWh |
+| 1 kW average draw for 8 hours daily per active unit | 294 TWh/year | 2,336 TWh/year |
 
 Line equipment is installed capital. Machine purchases are annual spending. Do not add them together as a single year's investment. The line estimate excludes upstream factories, sites and grid upgrades. Electricity is the annualized demand of the December fleet, excluding manufacturing, remote computing and charging losses. A quarter of the assumed duty cycle cuts operating electricity by three quarters while also cutting useful hours.
 
 For scale, [IEA](https://www.iea.org/reports/global-ev-outlook-2026/electric-vehicle-batteries/) puts global lithium-ion nameplate capacity above 4 TWh at the end of 2025. The stretch case alone would need cells equivalent to roughly a quarter of that historical annual capacity. Available supply in 2036 depends on competing uses and expansion. The [IEA's rare earths study](https://www.iea.org/files/88d2b060-4c5b-46cc-8727-c60576cb937d/RareearthelementsPathwaystosecureanddiversifiedsupplychains.pdf#page=8) puts China's share of magnet rare-earth refining at 91% in 2024. Motor design, recycling and trade terms deserve their own consequences.
 
-At just ten minutes of remote rescue per machine each week, the smaller fleet still consumes about 16 million human hours weekly. Find those workers before declaring a factory empty.
+At just ten minutes of remote rescue per machine each week, the smaller fleet still consumes about 17 million human hours weekly. Find those workers before declaring a factory empty.
 
 ## The decade in documents
 
@@ -97,6 +107,12 @@ Hold the headline against a second document six months later. A works council ob
 
 Proposed verdict: a genuine expansion with very little additional on-site labor. The stronger claim about total labor remains unproved. The next order goes to a region with existing machine shops and a spare grid connection. Other regions get a licensing offer.
 
+### 2032 | The third line
+
+The works council asks for the ledger again. This time put the dates side by side. How long from an empty floor to the first thousand joints that pass inspection? The third line gets there sooner than the second did. The second line supplied drives for the third and for the machines that fitted them. A test procedure revised with the help of the AI research team catches a wiring fault before the housings go on.
+
+Give the reader a second clock. A licensee abroad has the procedure, the drawings and a crew trained to use them. Its transformer delivery has been put back twice.
+
 ### 2032 | A house call
 
 A compact wheeled manipulator hired by the hour can unload a dishwasher, change bins and deliver those linen bags in accessible buildings. In a private home it learns where the owner keeps things. A child moves a chair. The robot stops and asks for help. The owner discovers the difference between an accessible home and one arranged to suit a machine.
@@ -113,17 +129,29 @@ Publish the maintenance log long after the discovery has vanished from the techn
 
 The revised motor package reaches a maintenance depot. In the same year, the diagnostic service for older pumps is retired. Cities bargain for offline diagnostics, manuals, spare parts and the right to hire independent repairers. A local workshop gets a pump running during a network outage. Let the water utility publish the first evidence that the contract worked.
 
+The licensee still waiting for full power wins a contract to rebuild worn drives for nearby clinics. Its mechanics add a clause to the next tender. Any bidder must demonstrate a repair with the network disconnected.
+
 ### 2035 | Who owns Tuesday?
 
 A regional fleet serves clinics, homes and municipal kitchens. The operator gives paying customers priority during a holiday surge. A resident misses a scheduled transfer from bed to chair. The inquiry forces a decision about which visits require a guaranteed window, trained backup and a person empowered to dispatch it.
 
 The settlement gives residents a voice in scheduling and reserves capacity for essential calls. Carry the cost of idle backup into the economics thread. The cheapest possible fleet would be busy when somebody needed it.
 
+The operator wants to charge each household a standby fee. The tenants who petitioned for door delivery bring collection logs going back to 2029 to the hearing. Home care workers bring their pay slips. The logs show hours spent waiting between calls. The pay slips cover only the minutes inside each home. The cooperative and the clinics agree to buy whole shifts together, including waiting time. The workers win shorter shifts and a premium for relief duty. Check the cost against the public budget before settling the terms.
+
 ### 2036 | The basket
 
 Return to the cooperative's laundry notice. Door delivery is included. Residents can choose a staffed visit or a machine. The line asking for proof of disability has been deleted.
 
-Leave one stubborn job visible. Changing a fitted sheet around a person who cannot leave the bed still requires judgment, consent and skilled help. The last rota has wages high enough that people volunteer for the shift. The route from the earlier petition to that wage belongs in the political history.
+One household still has a bill. They crossed a border after the housing plant cut its shifts. Their former district stopped paying for home care when they moved. The new one has been waiting for confirmation of who will reimburse it.
+
+When the agreement takes effect in December, the local service must book the visit while the districts settle the account. Put the same claim number on the earlier refusal and the new appointment slip. Leave the reimbursement dispute open. This is one proposed way the guarantee could reach the household.
+
+Changing a fitted sheet around someone who cannot leave the bed still takes judgment, consent and skilled help. A machine brings the clean linen upstairs.
+
+On the rota for Monday, December 22, a worker declines an extra shift. The relief worker was already on the clock. The appointment time stays the same.
+
+Place the rota before the closing sequence. Leave the afternoon to the photograph.
 
 ## Continuity decisions
 
