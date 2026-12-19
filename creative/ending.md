@@ -2,7 +2,7 @@
 
 **Spoilers.** The international guarantee takes effect in December 2036. On Monday, December 22, a worker turns down a shift and a patient still gets care. Stay with the world for ten more years.
 
-Monday, December 17, 2046. A public park in Los Angeles. The ordinary weekday matters. Griffith Park, the precise gathering and which man carries the scene remain open.
+Monday, December 17, 2046. Griffith Park, Los Angeles. Marcus and David meet for their standing Monday lunch. The reader has watched them lose that hour, go years without it and gradually get it back. Give them the whole afternoon. Either man can carry the scene.
 
 Marcus is 66. David is 64. Their children have had ten years to take for granted things their fathers once argued were impossible. By now the reader knows what it cost each man to get here. Let the afternoon belong to the people enjoying it.
 

@@ -233,7 +233,7 @@ A service provider loses a whole shift to workers who can now refuse it. Track t
 
 ### 2039 | A vote with consequences
 
-Delegations spread as people see one another's results. One assembly votes to replace its administrator and learns which operating records it forgot to require. A neighboring system takes emergency bookings under a temporary mandate. The outgoing system complies and contests the public explanation. Try bringing the two men together over the renewal terms.
+Delegations spread as people see one another's results. One assembly votes to replace its administrator and learns which operating records it forgot to require. A neighboring system takes emergency bookings under a temporary mandate. The outgoing system complies and contests the public explanation. Let the two friends disagree about renewal over Monday lunch.
 
 Robotic equipment in orbit begins processing trial loads. Keep early failures and long waits in the [space account](threads/space.md). Nobody depended on asteroid cargo for a meal in 2036.
 
@@ -269,4 +269,4 @@ Return to the eye clinic invitation mailed ten years ago. Test the old projectio
 
 Give a resident of the block time to change something after moving in. Let a visitor ask how to do it back home. Most people live under delegated administration, some rely on human institutions and some choose to live with little technology. Show a real difference between two places that honor the same right.
 
-**Monday, December 17, 2046.** The [park scene](../creative/ending.md) is the last scene. Use one viewpoint. Preserve the exact question as the last word. No epilogue.
+**Monday, December 17, 2046.** Their standing lunch in [Griffith Park](../creative/ending.md) is the last scene. Use one viewpoint. Preserve the exact question as the last word. No epilogue.

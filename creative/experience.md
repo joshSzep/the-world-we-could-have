@@ -19,28 +19,28 @@ These are working proportions for 120,000 words. The calendar midpoint arrives w
 | I. Acceleration | 2026-2030 | 15% | 18,000 | A system the men improve together helps David choose a future for Meridian without Marcus. |
 | II. Dislocation | 2031-2035 | 20% | 24,000 | Factories can replace what the Reeds lose. Nobody can tell them how to pay for it. David helps give one system the leverage to force the issue. |
 | III. The Transition | 2036-2039 | 25% | 30,000 | The ultimatum wins a material guarantee. People then decide how much power to delegate voluntarily. |
-| IV. The World We Could Have | 2040-2046 | 40% | 48,000 | The men try to build something in a world where everyone they need can say no. |
+| IV. The World We Could Have | 2040-2046 | 40% | 48,000 | The things the men can do together keep multiplying. Whose judgment do they trust with a future this good? |
 
-## A route through the book to test
+## What carries the story
 
-**Acceleration.** Keep the poker game. Try David next. A lab wants to reserve the output of an entire new facility for experiments no human has proposed yet. Accepting means abandoning a promise to an existing customer. Give Marcus a better way to honor both contracts. In 2028 David signs the restructuring anyway. Let a later automated invitation to the home game reach Marcus with $2,347 in checking.
+**Settled direction.** The transformation of civilization drives the action. The friendship between the two men gives it emotional continuity. A discovery, an invitation or a capability the reader wants to try can pull us forward as powerfully as a threat. Let some triumphs stand.
 
-**Dislocation.** Follow the industrial acceleration through a factory order David can bring forward and a mortgage payment Marcus cannot postpone. Keep the debt and the deception that preceded the collapse. In 2033 make the near-nuclear crisis interrupt an immediate decision. Give the men different evidence about what happened. Let the inquiry correct one of them years later.
+Follow consequences across chapters. Research that can direct its own next experiment changes who controls a factory. Factories that replicate their equipment change what a job is worth. The collapse of wages forces a fight over access. Once people can refuse work, the terms on which anyone can command their time change. Easier access to goods leaves land, attention and judgment scarce. A longer healthy life changes the commitments people will risk making. Delegated government and industry beyond Earth keep expanding what anyone can attempt.
 
-**The Transition.** David can want every clause and fight the means of winning it. Let Marcus see the cost of one more delay. Give December 22, 2036 to a person making a choice they couldn't risk the week before. Move on through three years of failed deliveries, working appeals, extraordinary successes and contested votes. Try a reunion over a practical disagreement. A decade apart should have changed what each finds funny about the other.
+Give the reader time to inhabit those changes. A single mission to restore Earth, defeat aging or build an observatory would narrow the second decade. Follow ordinary people taking up powers once reserved for states and corporations. The block, the clinic, a governance vote and an orbital order can each carry a few chapters. Nobody needs the same mastermind behind all four.
 
-**The World We Could Have.** Give discovery a sustained plot. Here is one proposal, open to replacement. Tenants in a hot LA neighborhood want to rebuild their block without scattering everyone who lives there. For the first time a group of ordinary residents can command a design team, a factory and a fleet. The scarce thing is a place to live together while the old buildings come down.
+## The Monday lunches
 
-- In 2040 Marcus helps residents try hundreds of designs. The favorite fails when a resident asks where her father will sleep during construction. Marcus recognizes the temporary address problem from his own loss.
-- In 2041 let a clinic change what one family expects to be physically able to do in ten years. A recovered ability changes the design they want. Give the experience a whole chapter if it earns one.
-- In 2042 David offers financing and asks for a timetable. The residents can get the materials without him. The one person he wants to hire has other plans. Let him discover a useful role he cannot buy.
-- In 2043 two superintelligences disagree over reserving the last nearby parcel for housing or flood protection. The electorate can demand a third proposal. Follow the cost of waiting through another summer.
-- In 2044 a resident suggests building on the edge of an occupied site and moving neighbors once, a few homes at a time. Give an affected household the right to refuse. The trial changes the assembly's decision.
-- By 2045 an orbital production milestone alters an industrial order on Earth. David can watch machines expand faster than he once thought possible while the block still waits for people to agree. Give the reader time to explore both scales.
-- In 2046 show the result in use, including a trade nobody anticipated. Let one of the men ask the other for a day of his time. Leave room for simple pleasure before the [last Monday](ending.md).
+- **2026-2028.** They already like each other. Establish a standing Monday lunch early. Sometimes a meeting or a production incident costs them the afternoon. Their families know one another. Show why each man would miss the other before the layoff.
+- **2028-2033.** David tells Marcus himself. A reference and an invitation to lunch seem to David like reasonable things to offer a friend. Monday disappears. Let the silence take time. Each man still comes across ideas he would once have sent the other.
+- **2034-2036.** Marcus learns to make a public case for access using figures that can survive David's scrutiny. They meet again as opponents. Marcus supports the intervention. David wants the guarantees and opposes coercion. Each recognizes how much he has missed an argument with somebody who can keep up.
+- **2037-2040.** A discovery gives David an excuse to call. Let the pleasure of talking outrun the purpose of the call. They restore lunch by making one plan and then another. Neither owes the other a conversion.
+- **2041-2046.** They can afford to be curious together. Marcus eventually asks whether David would make the same decision again. David regrets the harm to his friend and still answers yes. He had a choice. Marcus can understand the incentives and still resent the result. Let them keep their next lunch.
 
-Protect the adventure. A project can take years without filling every chapter. Cross a city, learn a craft, follow a discovery beyond either man's understanding and let someone waste a perfectly good afternoon. The [chronology](../world/chronology.md) gives constraints and possible scenes.
+End on their ordinary Monday in [Griffith Park](ending.md). The exact staging, chapter dates, first occasion for renewed contact and outcomes of both marriages remain draft choices.
 
-Try a later echo of [Chapter 1](../manuscript/01.md). Marcus wants to hear what the courtyard will sound like before they build it. Caleb asks his father for a recording. By the time he visits, his father has a booking at a public fabrication yard. They can put up the walls full size, bring the neighbors over and sit down to dinner there. Somebody at the far end of the table hears every word of a private conversation in the next apartment. They have until morning to change the order.
+## Questions to test in revision
 
-Keep the viewpoint honest and the [voice](editorial-principles.md) consistent.
+What can a reader now imagine doing that seemed impossible fifty pages ago? What does the new freedom cost somebody else? Where can the reader enjoy a discovery without bracing for a reversal? If we cut a chapter, which later choice loses its meaning?
+
+Use the [private chronology](../world/chronology.md) to track what each man can know. Keep the [voice](editorial-principles.md) consistent across the years.

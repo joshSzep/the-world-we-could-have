@@ -1,6 +1,6 @@
 # Manifesto
 
-*The World We Could Have* is optimistic near-future science fiction for adults. **The technological singularity is the subject of the novel.** Marcus Reed and David Bennett give us twenty years in Los Angeles, from December 2026 to December 2046. Through their friendship, estrangement and possible reunion, let the reader experience the transformation of civilization.
+*The World We Could Have* is optimistic near-future science fiction for adults. **The technological singularity is the subject of the novel.** Marcus Reed and David Bennett give us twenty years in Los Angeles, from December 2026 to December 2046. Through their friendship, estrangement and reconciliation, let the reader experience the transformation of civilization.
 
 We want someone to close this book feeling glad to be alive at the beginning of this transformation.
 
@@ -31,6 +31,10 @@ Start with a person who wants the future badly enough to spend a lifetime buildi
 Los Angeles gives these lives room to collide. A shorter workweek gives one person a Friday to go fishing. The woman who cleans the plant loses a day's pay and picks up another shift. These two have been trying to get a card game together for months.
 
 Let them be funny, vain, difficult and generous. Give them something to talk about besides the future. A reader who cares whether they ever get to play cards will understand what a day is worth.
+
+## Let curiosity carry us forward
+
+The men keep finding things they want to show each other, even through the years when they no longer speak. Their standing Monday lunch gives us a measure of what time costs. A whole chapter can end in the pleasure of having seen something wonderful. Follow the reader's next question into the next corner of civilization.
 
 ## Stay for the world they built
 

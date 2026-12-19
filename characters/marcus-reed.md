@@ -72,7 +72,7 @@ AI gives him back the speed and playfulness he remembers from his twenties. He s
 
 ### 2028 | The invitation
 
-David approves the restructuring that eliminates Marcus's position. Marcus's first two fears are how to provide for his family and how to tell Natalie. The second scares him more. She learns he lost his job. He lets her keep believing the old debt is gone.
+David tells him in person that the restructuring eliminates his position. Marcus stops coming to Monday lunch. Marcus's first two fears are how to provide for his family and how to tell Natalie. The second scares him more. She learns he lost his job. He lets her keep believing the old debt is gone.
 
 Months later David's assistant misses a name on a mailing list. The invitation says $2,000. His checking account says $2,347. He spends an embarrassing amount of time thinking about going.
 
@@ -114,13 +114,17 @@ The [guarantee](../world/premise.md) means Marcus can decline work without riski
 
 If these are the first cards he's touched in five years, establish why he feels safe playing and let him change his mind. A version where he sits with them, eats half the fruit and supplies obnoxious commentary can earn the same laugh. The point is that he stays for the evening.
 
+### A public argument, 2034-2036
+
+He can use his experience of industrial scheduling to test a public claim about what can be delivered. Give him collaborators with direct knowledge of care, transport and housing. Let him correct a number in public and still make the stronger case. He supports the ultimatum. His political success cannot repair his family accounts.
+
 ## The second decade | What he can promise
 
 **2037-2039, ages 57-59.** Housing is secure. Whether Natalie trusts him with a joint decision remains hers to decide. Try an offer to move closer to the children. For once he shows her every option before he works out which answer he wants. Keep recovery active when paychecks stop organizing the week.
 
 **2040-2043, ages 60-63.** He can obtain a finished cabinet this afternoon. Try giving him a year to learn to make one and a waiting list for a particular teacher. His skill at eliciting what people actually need could matter to the [neighborhood proposal](../creative/experience.md). Let somebody remember the years he couldn't keep a promise.
 
-**2044-2046, ages 64-66.** Caleb, now 34 by the close, can run a physical experiment as casually as he once tried a stairwell on a laptop. Marcus may be the one who needs showing how. Let an improvement in his health make a long apprenticeship worth starting. Whether he takes it, who shares his home and what contact he has with David are open.
+**2044-2046, ages 64-66.** Caleb, now 34 by the close, can run a physical experiment as casually as he once tried a stairwell on a laptop. Marcus may be the one who needs showing how. Let an improvement in his health make a long apprenticeship worth starting. Whether he takes it and who shares his home remain open. He and David are friends again. Their standing lunch survives the discovery that David would still fire him.
 
 At the [park](../creative/ending.md) a free afternoon can still involve a choice between people he loves. Protect the final question.
 

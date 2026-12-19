@@ -62,7 +62,7 @@ He wants to be remembered for having helped. The more intimate wish, the one he'
 
 [Marcus Reed](marcus-reed.md) is one of the few employees who will openly enjoy taking David's money. David likes that. He also likes having a senior engineer at the table who can tell his friends a good story about how the company works.
 
-He considers Marcus a friend. Ask whether he has ever been inside Marcus's house.
+Their Monday lunches spill over into family life. David can remember how Marcus takes his coffee without knowing what a short paycheck would do to him.
 
 ## The decade
 
@@ -76,7 +76,7 @@ For the opening scene, let David order the perfect present. A bad gift would let
 
 A system gives back six weeks of expensive computing time when it catches a flaw in a research result. Meridian's customers start letting software make more scheduling decisions. David signs a restructuring that eliminates Marcus's position while the company is winning new business. See the [shared account](README.md) for the proposed mechanics.
 
-He knows whose name is on the list. He asks about severance and offers a reference. He does not ask what it would cost to keep Marcus. Make him live with that distinction even if the decision was defensible.
+He delivers the news to Marcus himself. He asks about severance and offers a reference. He does not ask what it would cost to keep Marcus. Make him live with that distinction even if the decision was defensible.
 
 His assistant leaves Marcus on a home-game invitation months later. Let Marcus have that scene. David need never know about the checking balance.
 
@@ -126,7 +126,7 @@ Try ending his scene while he's still holding it. Let the reader remember what a
 
 **2044-2046, ages 62-64.** He watches a production line expand in orbit while people on Earth argue over a few hundred feet of land. Let him delight in being right about the machines. A conversation with Sophie, now 33 by the close, can expose a choice he never realized he'd left off a ballot.
 
-A second invitation to Marcus might come with no wager attached. Leave the answer and the viewpoint in the [park](../creative/ending.md) open.
+Over lunch in the early 2040s Marcus asks whether he would do it again. David has had years to think about the answer. He would. He regrets hurting his friend, stands by the allocation of money and knows another choice was available. Let him answer without hiding behind inevitability. The two men keep their Mondays through the [park](../creative/ending.md).
 
 ## The life he expected
 
@@ -134,4 +134,4 @@ Without the singularity, David at 54 imagines he has sold Meridian, endowed a re
 
 ## Leave open
 
-Rebecca's answer after the divorce request, the children's adult loyalties, a possible reunion with Marcus and David's final public position all need scenes. The ultimatum does not require him to lose his fortune. Do not use a financial sacrifice to settle the question of his motives.
+Rebecca's answer after the divorce request, the children's adult loyalties, the occasion for calling Marcus and David's final public position all need scenes. The ultimatum does not require him to lose his fortune. Do not use a financial sacrifice to settle the question of his motives.
