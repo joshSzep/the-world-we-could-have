@@ -10,6 +10,8 @@ Use chronological close third person, past tense. One viewpoint per chapter. Cha
 
 The [supporting cast](../characters/README.md) is available when a relationship or consequence warrants it. Keep chance encounters rare. Someone can benefit from a stranger's work without meeting them. A compelling life in the notes earns no automatic introduction, chapter or invitation to the park.
 
+The [chapter outline](outline.md) tests this structure across 50 chapters. Chapter 1 is drafted. The rest is a working sequence.
+
 ## Four parts
 
 These are working proportions for 120,000 words. The calendar midpoint arrives well before the midpoint in pages. Move fast through familiar ground and spend roughly 40% of the book in the 2040s.

@@ -18,6 +18,7 @@ The notes below contain spoilers.
 
 - [Manifesto](creative/manifesto.md) describes the optimism we want the novel to earn.
 - [Narrative design](creative/experience.md) sets out the two viewpoints, four parts and the choices still open.
+- [Chapter outline](creative/outline.md) follows Marcus and David through 50 chapters, from the poker game to their Monday lunch in Griffith Park. Only Chapter 1 has been drafted.
 - [Character studies](characters/README.md) follow Marcus and David through both decades and preserve the supporting cast. Spoilers.
 - [Editorial principles](creative/editorial-principles.md) guide character, point of view and scene work.
 - [Ending](creative/ending.md) preserves the final scene and exact closing line. Spoilers.
