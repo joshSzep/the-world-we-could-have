@@ -38,6 +38,12 @@ Check routes, travel times, work schedules, housing costs and local institutions
 
 Explore interdependence, impermanence, compassion and attachment through choices. Two people in the same meditation group can come to opposite conclusions. A wealthy character can be generous and frightened of becoming unimportant. No one owes the reader a verdict on the [ultimatum](../world/ultimatum.md).
 
+## When outlining or revising a chapter
+
+Ask [who gets to do it now](manifesto.md#who-gets-to-do-it-now). What has this person wanted to do? What kept it out of reach? Once they get the chance, what do they try that nobody thought to suggest?
+
+Follow the answer across chapters when it takes time. One chapter might establish the price someone can't pay. Another might show them teaching a friend how to do it.
+
 ## Before keeping a scene
 
 - Whose experience shapes the language? What do they want before the scene begins?

@@ -14,6 +14,16 @@ Make acceleration tangible. A robot comes off an assembly line. Later, robots he
 
 Give wonder room on the page. A medical discovery can be astonishing on the day it happens, even if the person we most want it to help will wait years to find out whether it works. Let us share the exhilaration of the people who figured it out. Stay with the person waiting, too.
 
+## Who gets to do it now?
+
+One of the central pleasures of this novel is watching ordinary people gain abilities that used to take money, years of training, a team of specialists or an institution willing to let them try.
+
+In [Chapter 1](../manuscript/01.md), Caleb wants a piece of software that costs six hundred dollars. His father helps him build the part he needs. Then Marcus leaves the room. By the time he comes back, Caleb has added a stairwell and taught the program how it should sound using a video he already had on his phone. Give us that second discovery. What does someone do with a new ability once they're free to follow their own curiosity?
+
+Let the scale grow over the decade. Early on, a reader might put the book down to try something that very evening. As robotics brings the same possibilities into the physical world, let them imagine what they could build, where they could go or what they could help restore. Show how the equipment gets into their hands and who still has to wait.
+
+We want readers to catch themselves making plans for their own lives.
+
 ## Live through the transition
 
 Start with a person who wants the future badly enough to spend a lifetime building it and lies awake wondering how to keep a home through the transition. Take both desires seriously. Follow the lost income all the way to the eviction notice. Remember the address when the recovery comes.
