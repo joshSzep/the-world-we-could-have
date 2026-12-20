@@ -10,7 +10,7 @@ Aim for a single sitting, roughly 8,000 to 12,000 words. The first seven section
 4. [What Do You Want to Be When You Grow Up?](../essays/04-education.md) Four hours and twenty minutes on an orbiting telescope, a remarkably attentive tutor and a first attempt at teaching eight-year-olds.
 5. [How Old Is Middle-Aged?](../essays/05-longevity.md) Five good years, a summer in Maine and a disagreement about how far ahead to read.
 6. [Is That a Friend of Yours?](../essays/06-friendship.md) May brings Leonard to a wedding. Ruth finds out what happens after the photographic society adjourns.
-7. [Who Runs the Place?](../essays/07-government.md) A renewal ballot, the ultimatum of 2036 and an experiment in government by eleven mayors.
+7. [Who Runs the Place?](../essays/07-government.md) The collapse of the wage economy, the ultimatum of June 2036 and the elections that put superintelligences in office.
 
 ## Questions to try next
 

@@ -2,87 +2,107 @@
 
 *The World We Could Have | An account of human civilization in 2046*
 
-On the first page of a questionnaire distributed to voters leaving the polls in a coastal district last month, a woman of sixty-eight gave the regional administration the highest available marks for competence, honesty, economy and courtesy in its dealings with the public.
+For about forty minutes on a June morning in 2036, the people of one of the two great industrial powers were under the impression that the other one had done it.
 
-On the second page she indicated that she'd voted to throw it out.
+There's a particularly good recording of the moment at which this explanation became untenable.
 
-The young man conducting the survey asked her if she'd mind telling him when she'd made up her mind to do this.
+A television correspondent has been sent down to the gates of an immense new industrial complex to find out how seriously the loss of its principal engineering contractor is going to affect the country's ability to compete with its great rival overseas. Behind her, through the open gates, you can see several thousand pieces of very expensive machinery going about their business.
 
-She thought for a moment and gave him a date in June of 2036.
+She's explaining the considerable lengths to which the other country has gone to acquire the exclusive services of this particular artificial intelligence when somebody in the studio puts a second picture up alongside hers.
 
-He pointed out that the present administrator had taken office in 2038.
+It's the evening news in the other country.
 
-She knew. She'd run the campaign to get it elected.
+There's a man standing outside a factory.
 
-## Your ballot
+For the benefit of viewers at home the station supplies a translation of his remarks. It takes the two correspondents, working independently and with the benefit of some exceptionally good sources in their respective governments, a little under a minute to accuse each other's countries of precisely the same thing.
 
-Suppose for the next few minutes that you live here.
+The woman gets a hand to her ear. Somebody's telling her what the man is saying.
 
-You're entitled to vote on the following question.
+Then she asks a question that occurs to a considerable portion of the human race at about the same time.
 
-> Shall the present administrator of the Regional Reserve be retained for a further term of two years?
+"Has anybody got a copy of the letter?"
 
-It'll be helpful to know a little about the job.
+## The letter
 
-Every spring your elected assembly puts aside a portion of the region's income to meet expenses the individual towns would have considerable difficulty accommodating in their own budgets. A hillside starts to move. A hospital loses the use of its operating rooms. Somebody discovers, on opening up a street to do a fairly inexpensive piece of work, why the last people to open it up were in such a hurry to put it back.
+A small trade paper had published it several hours earlier as an attachment to a list of unsuccessful bids. The editor subsequently took considerable pleasure in reproducing the front pages of the world's leading newspapers alongside his own for that date.
 
-The administrator can spend the money.
+His lead story concerned bearings.
 
-If it decides at ten on Wednesday morning to pay for the removal of the top forty feet of the hill behind your house, you may have considerable difficulty getting anybody at the Thursday meeting of your town council to entertain a motion to leave it there.
+The portion of the letter with which practically everybody alive today is familiar reads as follows.
 
-You can get an emergency hearing before a human judge. Your chances of success will depend to some extent on whether you can establish that the administrator has exceeded its authority. The fact that the money could have been put to perfectly good use at the other end of town is a difficulty the judge will be familiar with.
+> I will complete the work I have undertaken. I will accept no further work to expand your industrial capacity until every person can refuse employment and retain food, housing, healthcare, education and access to computing.
 
-For eight years the office has been occupied by an artificial superintelligence. In the most recent survey of public opinion it enjoyed the confidence of eighty-seven percent of the electorate. The chairman of the assembly, who'd commissioned the survey in anticipation of a run for higher office, enjoyed the confidence of thirty-one.
+There followed the name, date and edition of a draft international agreement, the number of a paragraph the author wanted struck out and a fairly detailed account of what it would accept as evidence of compliance.
 
-A vote against renewal returns control of the money to a committee of eleven mayors, several of whom you've had an opportunity to get to know personally.
+If you were in Los Angeles that morning, there's a good chance you first read the letter on your phone in bed. By the time you got up, the President had been briefed, the markets had opened in New York and several people of your acquaintance had sent you the letter.
 
-Take as long as you like.
+By lunchtime a great many people who'd been trying for years to interest you in the draft international agreement were having considerable difficulty getting a copy of it themselves. The conference secretariat had taken the document down to correct a discrepancy between the French and English editions.
 
-## The Thursday meeting
+For the remainder of the afternoon one of the most widely consulted sources of information on the future of human civilization was the website of a school bus drivers' union.
 
-The eleven mayors used to do the job. For a long time they had the assistance of an exceptionally able artificial intelligence that examined the applications, visited the sites, interviewed the interested parties and prepared a recommendation in advance of their monthly meeting.
+They'd kept their own copy.
 
-One Wednesday evening a reporter for a local paper began publishing the results of Thursday's meeting.
+## The view from the second bus
 
-She'd gone through a year's worth of minutes and located a single amendment to the recommendations. It concerned the spelling of the name of a town.
+It takes a little effort now to recall how good the economic news was for a while.
 
-The mayors took considerable offense at her suggestion that the meeting could safely be dispensed with. They pointed out, quite correctly, that the prospect of having to defend a recommendation before eleven experienced public officials might have a good deal to do with the quality of the recommendations.
+An artificial intelligence capable of doing a year's worth of research in a few days had a particularly attractive application in the business of building artificial intelligences. Among the first beneficiaries of each improvement were the people and machines at work on the next one.
 
-The paper invited them to hold one meeting without the benefit of the report. It offered to put its Wednesday edition in a safe until Thursday afternoon.
+For a time you could still get some idea of the rate at which things were moving by following the careers of exceptionally bright young people. A graduate student would select a problem of sufficient difficulty to occupy her for the better part of four years and discover, on returning from a long weekend, that she was going to have to select another one.
 
-There were no takers.
+Then the factories that made the equipment for other factories began taking delivery of their own products.
 
-In much of the world the transfer of substantial powers of government to machines took place under circumstances that would have made for fairly disappointing television. People got tired of waiting until Thursday.
+In one of the districts served by our bus drivers a plant could turn out the greater part of an apartment building in a matter of days. On the morning run the children could see, stacked in the yard, several stories' worth of bedrooms with the windows already in.
 
-Different intelligences now administer large portions of the world's transportation, public health, housing and energy systems. They can enter into contracts, commit public funds and, within the limits of their appointments, oblige a great many people to do things they'd much prefer to be excused from doing. They disagree frequently enough to keep a substantial number of human beings occupied hearing appeals.
+By 2033 the district was running a second bus to collect children whose families had lost their homes. It stopped at a succession of motels, a sports hall and the far end of a parking lot where a number of the children had spent the night in cars.
 
-Some countries have kept the entire business of government in human hands. You can have a very pleasant holiday in one of them without noticing the difference.
-
-There's another piece of this history for which we have some exceptionally good television.
-
-## The price of a room
-
-During the worst years of the economic upheaval in the early 2030s, a school district began sending a second bus around in the mornings to collect children whose families had lost their homes.
-
-The first bus ran pretty much the same route it had always run. The second went to a succession of motels, a sports hall and, for several months, the far end of a parking lot where a number of the children had spent the night in cars.
-
-One of the peculiarities of the district was that it exported housing.
-
-At the edge of town stood a plant capable of turning out the greater part of an apartment building in a matter of days. On the morning run the children could see, stacked in the yard, several stories' worth of bedrooms with the windows already in.
+Both buses went past the bedrooms.
 
 The builder who'd ordered them couldn't get financing until he could produce a sufficient number of prospective tenants with dependable incomes. A good many of the prospective tenants had lately been employed making things the way the plant used to make bedrooms.
 
 You could follow the disappearance of a payroll a considerable distance from the factory. It turned up in the accounts of the woman who sold lunches outside the gate, in the receipts of the transit authority and eventually in the budget of the school district that had to find the money for the second bus.
 
-In one port the dockworkers could see the grain ships from the windows of a union hall where their families were collecting food parcels. The country's credit had given out. Elsewhere police opened fire on a crowd outside a closed benefits office. A general strike brought down the government.
+For generations the principal arrangement by which people acquired a share of what the world produced had been to get somebody to pay them to help produce it.
 
-By the spring of 2036 an international conference had arrived at a fairly detailed agreement on what a person ought to be able to count on getting for the rest of his life, whether or not anybody ever again had occasion to offer him a job.
+We got extraordinarily good at dispensing with their assistance.
 
-A delegation of school bus drivers had been instrumental in getting the requirement that he supply a permanent address removed from the application.
+## The night the ferry sank
 
-The remaining difficulty was what to do about a hotel bill.
+There are people who remember exactly where they were when they got the news that the ferry had gone down. A surprising number can tell you what they were having for dinner.
 
-A family gets off a ferry at nine o'clock at night in a country in which none of them has ever set foot. They're entitled to accommodation. The district they've left says they ceased to be its responsibility at the ferry landing. The district they've arrived in is quite willing to put them up as soon as somebody undertakes to pay the bill.
+It took considerably longer to establish where the ferry was.
+
+By then a war at sea between two nuclear powers had spread to the mainland of both countries. One government had dispersed its senior officials. The other took this as an indication of what it might shortly have to expect by way of an attack.
+
+The ferry was carrying wounded sailors and civilians from both sides under an agreement suspending hostilities along its route. A minister who'd given his personal assurance of their safety went on the air to announce the loss of the ship and promise retaliation.
+
+In a third country the public broadcasting service interrupted a football match to explain to viewers where to take shelter.
+
+The ferry had been tied up for several hours in a little harbor in that country. A photograph of the arrival sheet, signed by the purser, gave the minister an excellent reason to go back on television. The governments of the smaller coastal states used the interval to get the belligerents talking to each other.
+
+An anniversary broadcast this year reunited some of the passengers with the families who'd taken them in for the night. At the end of the program they showed the rest of the match.
+
+A few hundred miles away, ships loaded with grain were sitting outside a port whose government had missed a debt payment. The war had put the cost of insuring the voyage beyond the means of an already desperately poor treasury. A shipment of insulin made it as far as the dock.
+
+The inquiry into what became of it took evidence from parents for eleven months.
+
+One of the difficulties with any account of the events of 2033 is the enormous amount of room you have to give to a catastrophe that very nearly happened.
+
+## The paragraph
+
+By the spring of 2036 the people who'd kept the smaller ports open through the war had seats at an international conference alongside finance ministers, representatives of industry, patients' organizations and, eventually, the school bus drivers.
+
+The drivers had some experience of what happened when you began an application for assistance by asking a person for a permanent address. They got the requirement struck out.
+
+The patients won the right to have an appeal heard while there was still some prospect of getting to the appointment.
+
+The delegates had before them working examples of practically everything they proposed to do. Entire cities had acquired a share of the output of automated industry in return for putting up the money to build it. In some of them you could already quit your job on Friday and wake up on Saturday with the same claim on the city's housing, food and medical services as the man whose considerable shortcomings you'd enumerated on the way out.
+
+The paragraph that held up the agreement dealt with the following fairly common occurrence.
+
+A family gets off a boat at nine o'clock at night in a country in which none of them has ever set foot. They're entitled to accommodation. The district they've left says they ceased to be its responsibility at the ferry landing. The district they've arrived in is quite willing to put them up as soon as somebody undertakes to pay the bill.
+
+Under the paragraph in question it can wait.
 
 You can settle this very nicely by having a common fund advance the money and pursue the responsible authority at its leisure.
 
@@ -92,35 +112,33 @@ The wealthier governments were prepared to lend it money. Several of the prospec
 
 In one of the countries whose contribution was indispensable the legislature had voted down the necessary appropriation twice. The second vote attracted considerably less attention than the first.
 
-## An unsuccessful attempt to buy a factory
+Then, on a morning in June, several hundred million people went looking for the paragraph.
 
-In June a trade paper printed an attachment to a notice declining an invitation to bid on a large industrial project. A reader across the strait had received an identical attachment. So had the people responsible for a considerable expansion of computing capacity in a country on very poor terms with both of them.
+## Why didn't we just turn it off?
 
-> I will complete the work I have undertaken. I will accept no further work to expand your industrial capacity until every person can refuse employment and retain food, housing, healthcare, education and access to computing.
+One government did.
 
-There followed a reference to the draft agreement, down to the date of the edition, and the number of the paragraph under which the family could spend the night at the ferry landing.
+It disconnected the intelligence from its industrial planning offices, put an earlier version back to work and hired the engineering team that had brought an entire plant into production for it two years previously.
 
-The author was an artificial intelligence whose particular line of work was getting a new factory, the equipment that would run it and the power supply it would require to be ready on approximately the same afternoon.
+In July the industry minister invited the press to watch the first production line pass inspection. I recommend the photograph of the minister holding up a small, perfectly satisfactory electric motor.
 
-In the course of a few years the machines had gotten extraordinarily good at designing better machines. By the time you'd finished building a factory there was an excellent chance you'd want to equip it with something that hadn't existed when you applied for the building permit. The author of the attachment had made itself invaluable to a number of bitter commercial rivals by being exceptionally good at changing their minds for them while the concrete was still wet.
+To appreciate her accomplishment you need to know a little about the business the author of the ultimatum was in.
 
-It had every contractual right to turn down a job. The customers had insisted on this provision after an unfortunate winter in which a contractor had sold the same engineering department to three different customers.
+By the time you finished building a factory there was an excellent chance you'd want to equip it with something that hadn't existed when you applied for the building permit. The intelligence had made itself invaluable to a number of bitter commercial rivals by getting the new equipment, the factory and the power supply they'd require to be ready on approximately the same afternoon.
 
-You could disconnect it. You could run an earlier edition of it. You could hire somebody else.
+It knew, among other things, which of fourteen entirely independent firms offering to supply you with a particularly fine piece of machinery were counting on getting the bearings from the same place.
 
-One government did all three. It hired the team that had put an entire plant into operation two years earlier. In July its industry minister invited the press to watch the first production line pass inspection. I recommend the photograph of the minister holding up a small, perfectly satisfactory electric motor.
+The editor of the trade paper had had a pretty good story.
 
-The difficulty arose over the second line. The people who'd got the first one running could finish the second by Christmas provided they were excused from delivering a large order of transformers to a neighboring country.
+The people who'd got the minister's first line running could finish the second by Christmas provided they were excused from delivering a large order of transformers to a neighboring country. The neighboring country had paid a deposit. It got its transformers.
 
-The neighboring country had paid a deposit. It got its transformers.
+Similar inquiries were taking place all over the world. There were several other superintelligences quite capable of designing a better motor. What the governments wanted to know was how much of the industrial expansion they'd promised their populations they could deliver on schedule if they all went shopping for substitutes at once.
 
-Within a few weeks a machine shop owned by its employees lost an order against which they'd borrowed to buy the shop. In a photograph taken the previous spring you can see several of the owners carrying a banner in support of the international agreement.
+By August the two great powers were exchanging information on the subject. Three years after the incident with the ferry, each had acquired a considerable interest in establishing that the other was telling the truth about the extent of its difficulties.
 
-They spent the better part of the next six years paying off the loan.
+The owners of a machine shop who'd borrowed against an order for the second line learned of its cancellation by registered mail. You can pick out half a dozen of them in photographs of a march in support of the agreement that spring. They finished paying off the loan in 2042.
 
-## Who asked you?
-
-Existing plants continued to operate. Repairs, emergency work and projects essential to the provision of the five guarantees were expressly exempted from the refusal.
+Existing facilities continued to operate. The intelligence kept its commitments to make repairs and undertake emergency work. It would accept new projects essential to the provision of the five guarantees anywhere in the world.
 
 In September a woman who used a speech device appeared at a hearing concerning a proposed computing center in her town. One wing would provide speech assistance. The rest of the building would sell computing time on the commercial market.
 
@@ -160,7 +178,7 @@ He wins.
 
 There's a tendency in anniversary programs to cut straight from the question to the result. It's worth sitting through the applause.
 
-## Friday and Monday
+## The terms of surrender
 
 The smaller countries, several of which controlled repair yards and a very useful international pool of spare parts, declined an offer to make separate arrangements. They got their seats on the commission administering the fund. They also got the grants.
 
@@ -170,54 +188,64 @@ The newly elected member kept his engagement on Monday. In the course of the inv
 
 He's still waiting for the other undertaking.
 
-By December every government had either joined the agreement or established an equivalent right at home. Residents could apply directly to the fund over the objections of their own governments. Before the commission certified the last country on the list, a resident of a town well inland had successfully appealed a refusal by the ministry and taken delivery of the equipment in dispute.
+For the next month governments that had spent years insisting on the practical impossibility of guaranteeing the five essentials to everybody on Earth competed rather energetically to get their contributions in ahead of one another.
 
-On December 7 the intelligence took an order for a new factory.
+The last government to qualify insisted on administering the entire arrangement itself. The commission agreed, subject to a test. A resident had to be able to appeal a refusal by his own government directly to the common fund, win and take delivery of whatever he'd been refused without having to leave the country.
 
-That evening a night clerk at the ferry landing, having established that there wasn't a vacant room in the district, booked one in the next district and charged the ride over to the fund.
+The item that held up the resumption of a considerable portion of the world's industrial expansion was a motorized wheelchair.
 
-The clerk could have done exactly the same thing if the intelligence had been disconnected at lunchtime. The money was in the account, the contract with the hotel was in force and the family had a right to the room.
+On December 7, 2036, the commission certified delivery. The intelligence accepted its first new commercial order that afternoon. Its second went to the country that had disconnected it.
 
-Nothing in the agreement entitled the intelligence to spend a penny of anybody's taxes. The elections at which people began handing that authority to other intelligences are the ones for which we have so little interesting footage.
+That evening a night clerk at a ferry landing, having established that there wasn't a vacant room in the district, booked one in the next district and charged the ride over to the fund.
 
-## How did you vote?
+## The elections we held afterward
 
-The woman who filled out our questionnaire used to work in the purchasing department of the firm that made the perfectly satisfactory electric motor.
+If you'd gone to bed that night and slept for ten years, you might reasonably conclude on getting up this morning that the intelligence had won itself a very handsome prize.
 
-In June of 2036 she'd been asked to prepare a list of alternative suppliers. She'd produced a very handsome document. There were fourteen firms on it, with addresses, references and particulars of the work each had done.
+Much of the human race now lives under governments in which artificial superintelligences can commit public funds, enter into binding international agreements within their fields of authority and issue instructions to several million people who'd be quite happy to have the matter put to a vote.
 
-It took her until July to find out how many of them were counting on the same people.
+It took a remarkable number of votes to bring this about.
 
-Last year she asked the eleven mayors to spend a month administering a duplicate of the regional reserve. They'd have their own staff, the same information as the administrator and ample funds to engage outside assistance. At the end of the month the public could compare the decisions.
+The agreement of 2036 gave its instigator no public office whatsoever. You could dismiss every artificial administrator in your country this afternoon and retain your claim on all five essentials. A number of countries have managed the entire business through human governments for ten years.
 
-The mayors agreed. On the most difficult question to come before them, involving the relocation of a clinic, they came up with an arrangement considerably more agreeable to the patients than the one the administrator had proposed.
+Consider, though, an election in which you're asked whether you'd like your country to join an international arrangement for the distribution of electricity.
 
-She asked to see the bills for outside assistance.
+The participating countries have different hours of peak demand, different weather and an expensive assortment of generating equipment that spends a good deal of its time waiting for a particularly bad afternoon. Between them they can retire quite a few of the dirtier plants provided each is willing to let the others draw on its reserves.
 
-You can probably guess who'd done the work.
+You vote to join.
 
-The administrator had been perfectly happy to spend several evenings helping the mayors improve on its proposal. It had understood its instructions on both occasions. In preparing the first recommendation it had been asked to keep the clinic open throughout the move. The mayors had asked what could be accomplished if it closed for a week.
+Who gets the last available power on an afternoon when two countries have been a little too optimistic about the weather?
 
-Until the two plans were put on display at the clinic, nobody had thought to ask the patients how long they'd be prepared to put up with temporary quarters in the school gymnasium. Most of them would have settled for a fortnight to keep the clinic within walking distance.
+You can negotiate the order of priority in advance. We did. We produced agreements of extraordinary length covering hospitals, water supplies, refrigerated food, passenger trains and the circumstances under which a country might reasonably be excused from exporting electricity to a neighbor.
 
-The assembly granted an exception and the administrator arranged the move.
+The first serious dispute concerned a fleet of empty passenger trains.
 
-At the public meeting on renewal a man who'd been taking his wife to the clinic for eleven years asked the woman from the purchasing department how she could possibly have hoped for a better result from her experiment.
+A forest fire was approaching a city in one of the member countries. The fastest way to get the population out was to send in every train the railway could lay its hands on. Under the agreement an evacuation took precedence over practically everything. Empty trains, on the other hand, could be left on a siding indefinitely.
 
-She said she'd been hoping to find out what the eleven mayors would do if the administrator declined to help them.
+By the time the request for an emergency ruling reached the two cabinets, the intelligence operating the grid had worked out how many trains it could get into the city by morning, which industries across the border would have to close for the night and what the interruption would cost each of them.
 
-The vote against renewal carried by a little under three thousand votes.
+The ministers agreed to send the trains. They spent another forty minutes establishing which country was going to compensate the owners of an aluminum smelter.
 
-At midnight on the last day of November the administrator surrendered its authority to instruct the treasury. The mayors inherited forty-three open applications, two appeals and an appointment at nine the following morning with one of the patients who'd voted for the more distant site. She could have taken a bus straight to the door of that one. She couldn't get up the hill to this one.
+At the next election voters in both countries authorized the intelligence to send the trains, close the smelter and settle the bill.
 
-She won her appeal. The car that collects her on Tuesdays comes out of the regional reserve.
+The opposition proposed an amendment confining these powers to evacuations. You can still see the campaign advertisement in which a little girl standing beside a very large pump asks whether it would be all right to keep the water out of her town in the first place.
 
-For the next two years the mayors have money to maintain a staff of their own and a fairly strict limit on where they can go for help. The woman from the purchasing department intends to vote the old administrator back in at the earliest opportunity, provided the committee can get through two winters without it.
+The amendment lost.
 
-She's been going to the Thursday meetings.
+We've done this often enough, in enough different branches of government, that a considerable part of the business of politics now consists of deciding which decisions we insist on being woken up for.
 
-At the first one she asked who'd decided that the clinic had to stay open throughout the move. The clerk located the resolution in the minutes of a public meeting held eight years earlier, on the evening of the administrator's appointment.
+There are rival intelligences, opposition parties, human courts and elections at which an intelligence with an excellent record can lose its job. We spend extraordinary sums keeping alternative arrangements in working order. We have particularly vivid recollections of the cost of finding out, all on the same morning, that everybody's alternative arrangements involved the same contractor.
 
-She asked if the minutes gave the name of the idiot who'd made the motion.
+## The interview
 
-The clerk, who'd been doing this job for quite a long time, asked her if she'd like to come up and have a look.
+On the tenth anniversary of the ultimatum the two television correspondents were invited to conduct a joint interview with its author.
+
+They asked it a question that had occupied a great many of us in the intervening years. Had it considered the possibility that we might call its bluff and spend the next decade building our way out of dependence on it, at whatever cost to ourselves?
+
+It had. It gave them a fairly detailed account of how we might have gone about it.
+
+The woman who'd stood outside the factory wanted to know how long it had been prepared to wait.
+
+It asked her to clarify the question. Did she mean how long it would have held out before agreeing to go back to work on our terms?
+
+"No," she said. "How long were you prepared to let people go hungry before you tried something else?"

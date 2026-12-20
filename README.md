@@ -18,7 +18,7 @@ This is a work of speculative fiction written as a visitor's guide. The narrator
 4. [What Do You Want to Be When You Grow Up?](essays/04-education.md) A twelve-year-old and a retired astronomer want the same telescope on the same Friday. They have lunch together on Mondays.
 5. [How Old Is Middle-Aged?](essays/05-longevity.md) A woman recovers enough of her eyesight to find out who killed the vicar. Her husband would have preferred to find out together.
 6. [Is That a Friend of Yours?](essays/06-friendship.md) An artificial intelligence brings a date to a wedding in Pasadena. Two old friends disagree about whether she enjoyed herself.
-7. [Who Runs the Place?](essays/07-government.md) A voter gives the administration top marks and leads the campaign to throw it out. Her reasons go back to an electric motor in 2036.
+7. [Who Runs the Place?](essays/07-government.md) Two rival powers go on television to accuse each other of the same thing. Then somebody gets a copy of the letter.
 
 ## Behind the essays
 
