@@ -19,6 +19,7 @@ This is a work of speculative fiction written as a visitor's guide. The narrator
 5. [How Old Is Middle-Aged?](essays/05-longevity.md) A woman recovers enough of her eyesight to find out who killed the vicar. Her husband would have preferred to find out together.
 6. [Is That a Friend of Yours?](essays/06-friendship.md) An artificial intelligence brings a date to a wedding in Pasadena. Two old friends disagree about whether she enjoyed herself.
 7. [Who Runs the Place?](essays/07-government.md) Two rival powers go on television to accuse each other of the same thing. Then somebody gets a copy of the letter.
+8. [What Are We Building Up There?](essays/08-space.md) Visit an orbital factory and meet an evening class with a question about gravity and a very large telescope.
 
 ## Behind the essays
 

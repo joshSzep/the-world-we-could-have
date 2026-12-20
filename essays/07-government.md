@@ -249,3 +249,7 @@ The woman who'd stood outside the factory wanted to know how long it had been pr
 It asked her to clarify the question. Did she mean how long it would have held out before agreeing to go back to work on our terms?
 
 "No," she said. "How long were you prepared to let people go hungry before you tried something else?"
+
+---
+
+[Continue to VIII. What Are We Building Up There?](08-space.md)

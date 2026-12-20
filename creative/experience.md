@@ -1,6 +1,6 @@
 # A visit to 2046
 
-Aim for a single sitting, roughly 8,000 to 12,000 words. The first seven sections are drafted. The remaining questions are invitations. Combine or retire them as the writing develops.
+Aim for a single sitting, roughly 8,000 to 12,000 words. The first eight sections are drafted. The remaining questions are invitations. Combine or retire them as the writing develops.
 
 ## In the account
 
@@ -11,12 +11,9 @@ Aim for a single sitting, roughly 8,000 to 12,000 words. The first seven section
 5. [How Old Is Middle-Aged?](../essays/05-longevity.md) Five good years, a summer in Maine and a disagreement about how far ahead to read.
 6. [Is That a Friend of Yours?](../essays/06-friendship.md) May brings Leonard to a wedding. Ruth finds out what happens after the photographic society adjourns.
 7. [Who Runs the Place?](../essays/07-government.md) The collapse of the wage economy, the ultimatum of June 2036 and the elections that put superintelligences in office.
+8. [What Are We Building Up There?](../essays/08-space.md) An asteroid mine, a disputed count of galaxies and the December observation promised in IV.
 
-## Questions to try next
-
-### What are we building up there?
-
-Return to the telescope. The orbital factory that made it is expanding with material from asteroids. See how far an amateur can get with access to the same equipment as a national laboratory. Keep humanity on Earth and leave a genuinely interesting scientific question open.
+## The closing essay
 
 ### Monday in Los Angeles
 
