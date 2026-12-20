@@ -20,10 +20,11 @@ This is a work of speculative fiction written as a visitor's guide. The narrator
 6. [Is That a Friend of Yours?](essays/06-friendship.md) An artificial intelligence brings a date to a wedding in Pasadena. Two old friends disagree about whether she enjoyed herself.
 7. [Who Runs the Place?](essays/07-government.md) Two rival powers go on television to accuse each other of the same thing. Then somebody gets a copy of the letter.
 8. [What Are We Building Up There?](essays/08-space.md) Visit an orbital factory and meet an evening class with a question about gravity and a very large telescope.
+9. [Lunch in Griffith Park](essays/09-griffith-park.md) Bring a blanket. All the tables are taken.
 
 ## Behind the essays
 
-The [working contents](creative/experience.md) sketch the questions ahead. The [premise](world/premise.md) and [chronology](world/chronology.md) describe how this particular future came about. The [2026 research notes](research/baseline-2026.md) separate the historical starting point from the imagined events.
+The [working contents](creative/experience.md) list all nine essays. The [premise](world/premise.md) and [chronology](world/chronology.md) describe how this particular future came about. The [2026 research notes](research/baseline-2026.md) separate the historical starting point from the imagined events.
 
 [Creative direction](creative/manifesto.md) | [Editorial principles](creative/editorial-principles.md)
 

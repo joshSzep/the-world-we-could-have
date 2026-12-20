@@ -179,3 +179,7 @@ By the time she got back there was a queue.
 The second question was still a penciled addition to the form in those days. The library kept his answer.
 
 "I only knew two of them when we started."
+
+---
+
+[Continue to IX. Lunch in Griffith Park](09-griffith-park.md)

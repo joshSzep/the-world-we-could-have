@@ -1,6 +1,6 @@
 # A visit to 2046
 
-Aim for a single sitting, roughly 8,000 to 12,000 words. The first eight sections are drafted. The remaining questions are invitations. Combine or retire them as the writing develops.
+The complete account runs to roughly 16,000 words across nine essays. The original target was 8,000 to 12,000 words.
 
 ## In the account
 
@@ -12,9 +12,4 @@ Aim for a single sitting, roughly 8,000 to 12,000 words. The first eight section
 6. [Is That a Friend of Yours?](../essays/06-friendship.md) May brings Leonard to a wedding. Ruth finds out what happens after the photographic society adjourns.
 7. [Who Runs the Place?](../essays/07-government.md) The collapse of the wage economy, the ultimatum of June 2036 and the elections that put superintelligences in office.
 8. [What Are We Building Up There?](../essays/08-space.md) An asteroid mine, a disputed count of galaxies and the December observation promised in IV.
-
-## The closing essay
-
-### Monday in Los Angeles
-
-Bring the scale back to [an afternoon in Griffith Park](ending.md). Leave the reader enough room to imagine a life of their own.
+9. [Lunch in Griffith Park](../essays/09-griffith-park.md) Two sisters, a disputed window and an old friend under an umbrella. See the [ending notes](ending.md).
