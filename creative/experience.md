@@ -1,6 +1,6 @@
 # A visit to 2046
 
-Aim for a single sitting, roughly 8,000 to 12,000 words. The first six sections are drafted. The remaining questions are invitations. Combine or retire them as the writing develops.
+Aim for a single sitting, roughly 8,000 to 12,000 words. The first seven sections are drafted. The remaining questions are invitations. Combine or retire them as the writing develops.
 
 ## In the account
 
@@ -10,12 +10,9 @@ Aim for a single sitting, roughly 8,000 to 12,000 words. The first six sections 
 4. [What Do You Want to Be When You Grow Up?](../essays/04-education.md) Four hours and twenty minutes on an orbiting telescope, a remarkably attentive tutor and a first attempt at teaching eight-year-olds.
 5. [How Old Is Middle-Aged?](../essays/05-longevity.md) Five good years, a summer in Maine and a disagreement about how far ahead to read.
 6. [Is That a Friend of Yours?](../essays/06-friendship.md) May brings Leonard to a wedding. Ruth finds out what happens after the photographic society adjourns.
+7. [Who Runs the Place?](../essays/07-government.md) A renewal ballot, the ultimatum of 2036 and an experiment in government by eleven mayors.
 
 ## Questions to try next
-
-### Who runs the place?
-
-Start with a ballot to dismiss a wildly popular administrator. Let the reader try to vote it out. Reconstruct the upheaval and the 2036 ultimatum when the reader understands exactly what citizens stand to lose. Who decided which alternatives appeared on the ballot?
 
 ### What are we building up there?
 

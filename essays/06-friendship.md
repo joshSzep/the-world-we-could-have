@@ -131,3 +131,7 @@ Ruth thanked him and said she'd love to. She was curious about one thing, though
 He'd wondered about that himself. Eventually he'd asked her.
 
 "She didn't," he told Ruth. "She was hoping somebody would stay with her."
+
+---
+
+[Continue to VII. Who Runs the Place?](07-government.md)
