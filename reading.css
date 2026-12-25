@@ -1,0 +1,98 @@
+:root {
+    --ink: #112f31;
+    --soft: #4c5c55;
+    --rust: #99421f;
+    --line: #d6ccba;
+    --paper: #fcf7ec;
+}
+* { box-sizing: border-box }
+body {
+    margin: auto;
+    padding: 0 6vw;
+    color: var(--ink);
+    background: var(--paper);
+    font: 1.25rem/1.55 Georgia, 'Times New Roman', serif;
+}
+a { color: inherit; text-decoration: none }
+a:hover, a:focus-visible { color: var(--rust) }
+:focus-visible { outline: 2px solid var(--rust); outline-offset: 5px }
+header, nav { display: flex; justify-content: space-between; align-items: center; gap: 1rem }
+header {
+    margin: auto;
+    padding: 1.25rem 0;
+    border-bottom: 1px solid var(--line);
+    max-width: 72rem;
+    letter-spacing: -.025em;
+}
+.label {
+    display: block;
+    font: 600 .72rem/1.6 Arial, sans-serif;
+    letter-spacing: .15em;
+    text-transform: uppercase;
+    color: var(--rust);
+}
+header span { padding-left: .4rem; font-size: 1rem }
+.opening {
+    max-width: 65rem;
+    display: grid;
+    grid-template-columns: 36% 1fr;
+    align-items: center;
+    gap: 9%;
+    margin: clamp(3rem, 6vw, 6rem) auto;
+}
+.opening img {
+    width: 100%; height: auto;
+    box-shadow: 0 2px 4px #2e201846, 0 15px 30px -10px #41291255;
+}
+h1, h2, strong { font-weight: 400 }
+h1 { font-size: clamp(2.65rem, 6vw, 4.95rem); letter-spacing: -.055em; line-height: 1.02; margin: .28em 0 }
+em, .number, .arrow { color: var(--rust) }
+.subtitle { margin: 1rem 0; font-size: clamp(1.2rem, 2vw, 1.55rem); font-style: italic }
+.question { color: var(--soft); max-width: 27rem; margin: 1.65em 0; font-size: 1.23rem }
+.start {
+    display: inline-flex; align-items: center; gap: 1.6rem;
+    padding: .75rem 1.45rem;
+    background: var(--ink); color: var(--paper); border-radius: 3rem;
+    font: 600 .95rem Arial, sans-serif;
+}
+.start:hover, .start:focus-visible { background: var(--rust); color: var(--paper) }
+.start span, .arrow { font: 1.55rem Georgia, serif }
+#contents { max-width: 55rem; margin: 0 auto 6rem; padding-top: 1rem }
+h2 { font-size: 2.6rem; letter-spacing: -.045em; margin: 0 0 1rem }
+ol { margin: 0; list-style: none; padding: 0; border-bottom: 1px solid var(--line) }
+li a {
+    display: grid; grid-template-columns: 3rem 1fr auto; gap: 1.5rem;
+    padding: 1.5rem 0; border-top: 1px solid var(--line);
+}
+li a:hover strong { text-decoration: underline; text-underline-offset: .16em; text-decoration-thickness: 1px }
+li strong { font-size: 1.6rem; line-height: 1.25; letter-spacing: -.02em }
+small { display: block; color: var(--soft); font-size: 1.1rem; margin-top: .4rem; max-width: 38rem }
+article { max-width: 40rem; margin: 3.5rem auto 6rem }
+.title { text-align: center; font-style: italic }
+.title span { display: block; font-size: 1rem; color: var(--soft) }
+article .number { text-align: center; margin: 2.8rem auto .5rem }
+article h1 { text-align: center; font-size: clamp(2.5rem, 5vw, 3.75rem); margin: 0 auto 3rem; text-wrap: balance }
+.prose { font-size: clamp(1.18rem, 2.2vw, 1.35rem); line-height: 1.7 }
+.prose h2 { margin: 2em 0 .65em; font-size: 1.6em; line-height: 1.17; text-wrap: balance; letter-spacing: -.035em }
+.prose strong { font-weight: bold }
+.prose em { color: inherit }
+blockquote { margin: 2rem 0; border-left: 2px solid var(--rust); padding-left: 1.5rem; font-style: italic }
+nav { border-top: 1px solid var(--line); margin-top: 4rem; padding-top: 1.75rem }
+nav a:last-child { text-align: right; max-width: 65%; line-height: 1.35 }
+nav .label { white-space: nowrap }
+@media (max-width: 760px) {
+    header { font-size: 1.05rem }
+    header .label { letter-spacing: .08em; font-size: .65rem }
+    header span { padding: 0 }
+    .opening { display: flex; flex-direction: column; text-align: center; margin: 2.25rem auto; gap: 1.55rem }
+    .opening img { width: min(55vw, 14rem) }
+    .opening h1 { font-size: clamp(2.4rem, 9.5vw, 3.8rem) }
+    .question { font-size: 1.1rem; margin: 1.1rem auto 1.5rem }
+    li a { grid-template-columns: 2rem 1fr; gap: .6rem }
+    li strong { font-size: 1.35rem }
+    .number { font-size: 1rem }
+    .arrow { display: none }
+    article { margin-top: 2rem }
+    article .number { margin-top: 2rem }
+    nav { font-size: 1.05rem }
+}
